@@ -1,0 +1,32 @@
+{
+ "step": "04-fd",
+ "not_blind": true,
+ "checks": [
+  {
+   "name": "step 5 L FD d/ddiel_cte vs stored adjoint",
+   "got": 88.88772101352585,
+   "ref": 88.88764832327938,
+   "rel": 8.177766859664735e-07,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "step 5 S FD d/ddiel_cte vs stored adjoint",
+   "got": 121.134365186222,
+   "ref": 121.13432594199053,
+   "rel": 3.239728389802849e-07,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "step 5 D FD d/ddiel_cte vs stored adjoint",
+   "got": 210.90095790568458,
+   "ref": 210.9008862180898,
+   "rel": 3.3991130178994085e-07,
+   "tol": 1e-06,
+   "ok": true
+  }
+ ],
+ "all_pass": true,
+ "wall_s": 133.4826508340193
+}

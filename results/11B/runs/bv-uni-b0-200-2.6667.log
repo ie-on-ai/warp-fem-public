@@ -1,0 +1,1 @@
+p 200 hp 2.67 bend 0 uniform: nodes 100590 tets 549564; window q_up vs section 1.48e-03, dT 6.15e-03; uniform water; fp 0 cg 375 solve 0 s

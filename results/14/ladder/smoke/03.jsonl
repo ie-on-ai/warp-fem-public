@@ -1,0 +1,2 @@
+{"id": "smoke03-a", "x": {}, "vehicles": ["TV1"], "n": 4}
+{"id": "smoke03-b", "x": {"E_si": 140.0, "emc_TV1": 431.0}, "vehicles": ["TV1", "TV2"], "n": 4}

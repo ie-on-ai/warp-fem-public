@@ -1,0 +1,14 @@
+spec                 dofs  h_max mm       W um  dW vs prev       s
+aligned:8:1         21675    1.0667    93.6179                 6.5
+aligned:12:1        46875    0.6800    92.7561     -0.8618    26.3
+aligned:16:1        81675    0.4857    92.3093     -0.4468    73.7
+aligned:24:1       180075    0.3200    91.9459     -0.3635   357.9
+aligned:32:1:w     316875    0.2412    91.7758     -0.1701   519.9
+compat:12:1         46875    0.6250   102.0422 (not in the in-plane series)    25.7 s
+aligned:12:2        91875    0.6800    92.7562 (not in the in-plane series)    95.3 s
+observed order p = 1.05 (three finest levels); Richardson W_inf = 91.281 um; finest level is +0.54 % from it, N=12 level +1.62 %
+   aligned:8:1      +2.56 % from W_inf
+   aligned:12:1     +1.62 % from W_inf
+   aligned:16:1     +1.13 % from W_inf
+   aligned:24:1     +0.73 % from W_inf
+   aligned:32:1:w   +0.54 % from W_inf

@@ -1,0 +1,617 @@
+17:51:15 start L03-TV1-fwd free=84% :: cheng_forward aligned:12:1 baseline TV1
+17:51:36 done L03-TV1-fwd rc=0 rss=3.21GB :: W=92.7561 um, 16.5 s
+17:51:36 start L04-P-h25-fwd free=84% :: hu_run forward P 25
+17:53:13 done L04-P-h25-fwd rc=0 rss=2.87GB :: step5 D=12661.9 um, 43.7 s
+18:00:55 start V03-ad free=84% :: uq14_verify 03-ad (TV1-3 forward+adjoint N=12)
+18:02:00 done V03-ad rc=0 rss=3.85GB :: 27 checks pass, 60 s
+18:02:00 start V03-fd free=84% :: uq14_verify 03-fd (FD checks TV1, 8 forward runs)
+18:04:27 done V03-fd rc=0 rss=3.75GB :: see ladder/verify-03-fd.log
+18:04:35 start V04-fwd free=84% :: uq14_verify 04-fwd
+18:05:20 done V04-fwd rc=1 rss=2.91GB :: 04-fwd: FAILURES (18 checks, 45 s)
+18:05:20 start V04-ad free=84% :: uq14_verify 04-ad
+18:05:38 done V04-ad rc=1 rss=2.28GB :: 04-ad: FAILURES (21 checks, 18 s)
+18:05:38 start V04-fd free=84% :: uq14_verify 04-fd
+18:07:52 done V04-fd rc=0 rss=2.91GB :: 04-fd: ALL PASS (3 checks, 133 s)
+18:07:59 start V04-fwd-run2 free=84% :: uq14_verify 04-fwd
+18:08:45 done V04-fwd-run2 rc=0 rss=2.87GB :: 04-fwd: ALL PASS (18 checks, 45 s)
+18:08:45 start V04-ad-run2 free=84% :: uq14_verify 04-ad
+18:09:03 done V04-ad-run2 rc=0 rss=2.28GB :: 04-ad: ALL PASS (21 checks, 18 s)
+18:09:03 start V04-ad35-run2 free=84% :: uq14_verify 04-ad35
+18:09:35 done V04-ad35-run2 rc=1 rss=4.18GB :: 04-ad35: FAILURES (21 checks, 32 s)
+18:09:35 start V04-fd-run2 free=84% :: uq14_verify 04-fd
+18:11:48 done V04-fd-run2 rc=0 rss=2.87GB :: 04-fd: ALL PASS (3 checks, 133 s)
+18:11:48 start V03-ad-run2 free=84% :: uq14_verify 03-ad
+18:12:48 done V03-ad-run2 rc=0 rss=3.80GB :: 03-ad: ALL PASS (27 checks, 59 s)
+18:12:48 start V03-fd-run2 free=84% :: uq14_verify 03-fd
+18:14:59 done V03-fd-run2 rc=0 rss=3.80GB :: 03-fd: ALL PASS (5 checks, 131 s)
+18:15:07 start V04-ad-run3 free=84% :: uq14_verify 04-ad (tolerances as written in the docstring)
+18:15:25 done V04-ad-run3 rc=0 rss=2.28GB :: 04-ad: ALL PASS (21 checks, 18 s)
+18:15:25 start V04-ad35-run3 free=83% :: uq14_verify 04-ad35 (tolerances as written in the docstring)
+18:15:57 done V04-ad35-run3 rc=0 rss=4.18GB :: 04-ad35: ALL PASS (21 checks, 32 s)
+18:22:30 start 03-emc_E-lo free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:22:30 start 03-emc_cte-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:22:30 start 03-emc_cte-lo free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:23:20 done 03-emc_E-lo rc=0 rss=3.79GB :: w2 50.1 s TV1=128.0596 TV2=114.4759 TV3=104.1149
+18:23:20 start 03-pp_cte-hi free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:23:21 done 03-emc_cte-hi rc=0 rss=3.78GB :: w1 50.4 s TV1=3.7669 TV2=-10.6606 TV3=-29.9687
+18:23:21 start 03-pp_cte-lo free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:23:21 done 03-emc_cte-lo rc=0 rss=3.78GB :: w0 50.7 s TV1=181.7454 TV2=168.6352 TV3=163.9496
+18:23:21 start 03-emc_E-hi free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:24:12 done 03-emc_E-hi rc=0 rss=3.79GB :: w0 50.6 s TV1=67.4018 TV2=54.1660 TV3=42.3000
+18:24:12 start 03-pp_E-lo free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:24:12 done 03-pp_cte-hi rc=0 rss=3.79GB :: w2 51.7 s TV1=106.4337 TV2=92.0734 TV3=80.4283
+18:24:12 start 03-sm_cte-lo free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:24:12 done 03-pp_cte-lo rc=0 rss=3.79GB :: w1 51.5 s TV1=79.0785 TV2=65.9011 TV3=53.5526
+18:24:12 start 03-pp_E-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:25:06 done 03-pp_E-lo rc=0 rss=3.79GB :: w0 54.4 s TV1=94.8508 TV2=80.6092 TV3=68.5138
+18:25:06 start 03-sm_cte-hi free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:25:06 done 03-sm_cte-lo rc=0 rss=3.79GB :: w2 54.2 s TV1=88.8250 TV2=75.2845 TV3=63.2315
+18:25:06 start 03-sm_E-hi free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:25:07 done 03-pp_E-hi rc=0 rss=3.79GB :: w1 54.5 s TV1=90.8672 TV2=77.5236 TV3=65.6059
+18:25:07 start 03-sm_E-lo free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:25:59 done 03-sm_cte-hi rc=0 rss=3.79GB :: w0 52.6 s TV1=96.6873 TV2=82.6900 TV3=70.7494
+18:25:59 done 03-sm_E-hi rc=0 rss=3.79GB :: w2 52.3 s TV1=96.5548 TV2=82.6301 TV3=70.6966
+18:25:59 start 03-phi-lo free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:25:59 start 03-T_bond-lo free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:26:00 done 03-sm_E-lo rc=0 rss=3.79GB :: w1 52.9 s TV1=88.4584 TV2=74.8462 TV3=62.7782
+18:26:00 start 03-phi-hi free=83% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:26:49 done 03-T_bond-lo rc=0 rss=3.79GB :: w2 50.0 s TV1=62.7212 TV2=48.9682 TV3=34.1933
+18:26:49 start 03-E_si-hi free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:26:49 done 03-phi-lo rc=0 rss=3.79GB :: w0 50.3 s TV1=15.8465 TV2=2.1416 TV3=-16.5921
+18:26:49 start 03-T_bond-hi free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:26:49 done 03-phi-hi rc=0 rss=3.79GB :: w1 49.7 s TV1=96.0278 TV2=82.2397 TV3=70.0634
+18:26:49 start 03-E_si-lo free=83% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:27:38 done 03-E_si-hi rc=0 rss=3.79GB :: w2 49.2 s TV1=95.9807 TV2=81.7959 TV3=70.2062
+18:27:38 start 03-cte_si-lo free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:27:39 done 03-E_si-lo rc=0 rss=3.80GB :: w1 50.0 s TV1=86.9765 TV2=73.9911 TV3=61.8706
+18:27:39 start 03-E_cu-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:27:40 done 03-T_bond-hi rc=0 rss=3.80GB :: w0 50.5 s TV1=169.1332 TV2=155.3244 TV3=150.3548
+18:27:40 start 03-E_cu-lo free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:28:28 done 03-cte_si-lo rc=0 rss=3.82GB :: w2 50.4 s TV1=102.6320 TV2=87.9822 TV3=75.4764
+18:28:28 start 03-cte_cu-hi free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:28:30 done 03-E_cu-lo rc=0 rss=3.82GB :: w0 50.6 s TV1=67.6645 TV2=53.7624 TV3=41.8326
+18:28:30 start 03-cte_si-hi free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:28:30 done 03-E_cu-hi rc=0 rss=3.82GB :: w1 51.1 s TV1=110.0392 TV2=96.5038 TV3=84.4065
+18:28:30 start 03-cte_cu-lo free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:29:19 done 03-cte_cu-hi rc=0 rss=3.82GB :: w2 50.6 s TV1=199.5763 TV2=182.2349 TV3=172.8227
+18:29:19 start 03-T_emc-lo free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:29:21 done 03-cte_si-hi rc=0 rss=3.82GB :: w0 50.8 s TV1=82.8802 TV2=69.9923 TV3=58.5044
+18:29:21 start 03-T_sub-lo free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:29:21 done 03-cte_cu-lo rc=0 rss=3.82GB :: w1 51.0 s TV1=-14.0641 TV2=-24.2604 TV3=-38.8419
+18:29:21 start 03-T_sub-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:30:10 done 03-T_emc-lo rc=0 rss=3.82GB :: w2 50.8 s TV1=168.6374 TV2=157.5436 TV3=155.5251
+18:30:10 start 03-rho_cu-lo free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:30:12 done 03-T_sub-lo rc=0 rss=3.82GB :: w0 51.0 s TV1=91.6725 TV2=78.0093 TV3=66.0716
+18:30:12 start 03-T_room-lo free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:30:13 done 03-T_sub-hi rc=0 rss=3.82GB :: w1 51.1 s TV1=97.0653 TV2=83.1094 TV3=71.1261
+18:30:13 start 03-T_room-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:31:01 done 03-rho_cu-lo rc=0 rss=3.82GB :: w2 50.6 s TV1=70.9967 TV2=57.2691 TV3=45.3150
+18:31:01 start 03-nu_cu-lo free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:31:03 done 03-T_room-lo rc=0 rss=3.82GB :: w0 51.0 s TV1=97.5469 TV2=83.3937 TV3=71.1682
+18:31:03 start 03-nu_si-lo free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:31:03 done 03-T_room-hi rc=0 rss=3.82GB :: w1 50.8 s TV1=88.3145 TV2=74.9310 TV3=63.1766
+18:31:03 start 03-nu_si-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:31:51 done 03-nu_cu-lo rc=0 rss=3.82GB :: w2 50.4 s TV1=85.3419 TV2=71.5037 TV3=59.5817
+18:31:51 start 03-nu_emc-hi free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:31:54 done 03-nu_si-hi rc=0 rss=3.82GB :: w1 50.9 s TV1=94.6324 TV2=80.6311 TV3=68.8356
+18:31:54 start 03-nu_emc-lo free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:31:54 done 03-nu_si-lo rc=0 rss=3.82GB :: w0 51.4 s TV1=90.7174 TV2=77.2153 TV3=65.1255
+18:31:54 start 03-nu_cu-hi free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:32:41 done 03-nu_emc-hi rc=0 rss=3.82GB :: w2 50.1 s TV1=81.8792 TV2=68.4190 TV3=56.5467
+18:32:41 start 03-nu_sm-lo free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:32:45 done 03-nu_cu-hi rc=0 rss=3.82GB :: w0 50.8 s TV1=101.9772 TV2=88.3247 TV3=76.2338
+18:32:45 start 03-nu_pp-lo free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:32:45 done 03-nu_emc-lo rc=0 rss=3.82GB :: w1 51.0 s TV1=102.8814 TV2=88.8743 TV3=76.8312
+18:32:45 start 03-nu_pp-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:33:31 done 03-nu_sm-lo rc=0 rss=3.82GB :: w2 50.0 s TV1=91.5219 TV2=77.8243 TV3=65.7952
+18:33:31 start 03-pkg-hi free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:33:36 done 03-nu_pp-hi rc=0 rss=3.83GB :: w1 50.5 s TV1=91.8411 TV2=78.1849 TV3=66.1991
+18:33:36 start 03-pkg-lo free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:33:36 done 03-nu_pp-lo rc=0 rss=3.83GB :: w0 50.9 s TV1=93.6044 TV2=79.7362 TV3=67.7305
+18:33:36 start 03-nu_sm-hi free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:34:22 done 03-pkg-hi rc=0 rss=3.82GB :: w2 51.1 s TV1=92.6600 TV2=78.8714 TV3=66.8429
+18:34:22 start 03-die_y-lo free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:34:27 done 03-nu_sm-hi rc=0 rss=3.83GB :: w0 50.9 s TV1=94.5831 TV2=80.7164 TV3=68.7685
+18:34:27 start 03-die_x-lo free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:34:27 done 03-pkg-lo rc=0 rss=3.83GB :: w1 51.3 s TV1=92.8484 TV2=79.0996 TV3=67.1346
+18:34:27 start 03-die_x-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:35:13 done 03-die_y-lo rc=0 rss=3.82GB :: w2 51.0 s TV1=92.0663 TV2=78.3651 TV3=66.4138
+18:35:13 start 03-bump-hi free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:35:18 done 03-die_x-hi rc=0 rss=3.83GB :: w1 50.7 s TV1=93.3929 TV2=79.5621 TV3=67.5241
+18:35:18 start 03-bump-lo free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:35:19 done 03-die_x-lo rc=0 rss=3.83GB :: w0 51.8 s TV1=92.1153 TV2=78.4088 TV3=66.4534
+18:35:19 start 03-die_y-hi free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:36:04 done 03-bump-hi rc=0 rss=3.82GB :: w2 50.8 s TV1=93.3132 TV2=79.5292 TV3=67.5159
+18:36:04 start 03-sub1-lo free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:36:09 done 03-bump-lo rc=0 rss=3.83GB :: w1 51.0 s TV1=92.1973 TV2=78.4439 TV3=66.4639
+18:36:09 start 03-sub0-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:36:10 done 03-die_y-hi rc=0 rss=3.83GB :: w0 50.9 s TV1=93.4419 TV2=79.6058 TV3=67.5637
+18:36:10 start 03-sub0-lo free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:36:55 done 03-sub1-lo rc=0 rss=3.82GB :: w2 51.2 s TV1=91.9570 TV2=78.1646 TV3=66.1669
+18:36:55 start 03-sub2-hi free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:37:00 done 03-sub0-hi rc=0 rss=3.83GB :: w1 51.1 s TV1=92.8721 TV2=79.0885 TV3=67.0989
+18:37:00 start 03-sub2-lo free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:37:01 done 03-sub0-lo rc=0 rss=3.83GB :: w0 51.4 s TV1=92.6394 TV2=78.8853 TV3=66.8812
+18:37:01 start 03-sub1-hi free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:37:47 done 03-sub2-hi rc=0 rss=3.82GB :: w2 51.8 s TV1=92.6758 TV2=78.9260 TV3=66.9271
+18:37:47 start 03-sub4-lo free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:37:51 done 03-sub2-lo rc=0 rss=3.83GB :: w1 51.3 s TV1=92.8363 TV2=79.0485 TV3=67.0537
+18:37:51 start 03-sub3-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:37:53 done 03-sub1-hi rc=0 rss=3.83GB :: w0 51.3 s TV1=93.5387 TV2=79.7936 TV3=67.7982
+18:37:53 start 03-sub3-lo free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:38:38 done 03-sub4-lo rc=0 rss=3.82GB :: w2 51.1 s TV1=92.7658 TV2=78.9762 TV3=66.9797
+18:38:38 start 03-sub5-hi free=84% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:38:42 done 03-sub3-hi rc=0 rss=3.83GB :: w1 50.9 s TV1=93.4011 TV2=79.6489 TV3=67.6585
+18:38:42 start 03-sub5-lo free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:38:44 done 03-sub3-lo rc=0 rss=3.83GB :: w0 51.0 s TV1=92.1025 TV2=78.3172 TV3=66.3139
+18:38:44 start 03-sub4-hi free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:39:29 done 03-sub5-hi rc=0 rss=3.83GB :: w2 50.3 s TV1=93.1975 TV2=79.4435 TV3=67.4389
+18:39:29 start 03-emc_TV1-lo free=84% :: w2 {"vehicles": ["TV1"], "n": 12} nx=1
+18:39:33 done 03-sub5-lo rc=0 rss=3.83GB :: w1 51.1 s TV1=92.3124 TV2=78.5289 TV3=66.5399
+18:39:33 start 03-sub6-hi free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:39:35 done 03-sub4-hi rc=0 rss=3.83GB :: w0 51.2 s TV1=92.7457 TV2=78.9976 TV3=67.0005
+18:39:35 start 03-sub6-lo free=84% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=1
+18:39:46 done 03-emc_TV1-lo rc=0 rss=3.83GB :: w2 17.5 s TV1=93.1167
+18:39:46 start 03-die_TV1-hi free=83% :: w2 {"vehicles": ["TV1"], "n": 12} nx=1
+18:40:03 done 03-die_TV1-hi rc=0 rss=3.83GB :: w2 17.4 s TV1=93.0018
+18:40:04 start 03-die_TV2-lo free=83% :: w2 {"vehicles": ["TV2"], "n": 12} nx=1
+18:40:21 done 03-die_TV2-lo rc=0 rss=3.83GB :: w2 17.5 s TV2=78.7524
+18:40:21 start 03-emc_TV3-hi free=83% :: w2 {"vehicles": ["TV3"], "n": 12} nx=1
+18:40:24 done 03-sub6-hi rc=0 rss=3.83GB :: w1 50.6 s TV1=93.0002 TV2=79.2475 TV3=67.2589
+18:40:24 start 03-die_TV1-lo free=83% :: w1 {"vehicles": ["TV1"], "n": 12} nx=1
+18:40:27 done 03-sub6-lo rc=0 rss=3.83GB :: w0 51.6 s TV1=92.5150 TV2=78.7300 TV3=66.7250
+18:40:27 start 03-emc_TV1-hi free=83% :: w0 {"vehicles": ["TV1"], "n": 12} nx=1
+18:40:38 done 03-emc_TV3-hi rc=0 rss=3.83GB :: w2 17.4 s TV3=66.6875
+18:40:41 done 03-die_TV1-lo rc=0 rss=3.83GB :: w1 17.2 s TV1=92.5098
+18:40:41 start 03-emc_TV2-hi free=83% :: w1 {"vehicles": ["TV2"], "n": 12} nx=1
+18:40:44 done 03-emc_TV1-hi rc=0 rss=3.83GB :: w0 17.5 s TV1=92.3964
+18:40:44 start 03-emc_TV2-lo free=83% :: w0 {"vehicles": ["TV2"], "n": 12} nx=1
+18:40:59 done 03-emc_TV2-hi rc=0 rss=3.83GB :: w1 17.7 s TV2=78.6595
+18:40:59 start 03-emc_TV3-lo free=83% :: w1 {"vehicles": ["TV3"], "n": 12} nx=1
+18:41:01 done 03-emc_TV2-lo rc=0 rss=3.83GB :: w0 17.2 s TV2=79.3159
+18:41:01 start 03-die_TV2-hi free=83% :: w0 {"vehicles": ["TV2"], "n": 12} nx=1
+18:41:16 done 03-emc_TV3-lo rc=0 rss=3.83GB :: w1 17.2 s TV3=67.2943
+18:41:16 start 03-die_TV3-hi free=83% :: w1 {"vehicles": ["TV3"], "n": 12} nx=1
+18:41:19 done 03-die_TV2-hi rc=0 rss=3.83GB :: w0 17.1 s TV2=79.2219
+18:41:19 start 03-die_TV3-lo free=83% :: w0 {"vehicles": ["TV3"], "n": 12} nx=1
+18:41:33 done 03-die_TV3-hi rc=0 rss=3.83GB :: w1 16.8 s TV3=67.2328
+18:41:36 done 03-die_TV3-lo rc=0 rss=3.83GB :: w0 17.0 s TV3=66.7481
+18:41:36 start 03-rv00 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:41:36 start 03-rv02 free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:41:36 start 03-rv01 free=83% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:42:29 done 03-rv02 rc=0 rss=3.78GB :: w2 53.3 s TV1=156.9211 TV2=142.1899 TV3=135.5074
+18:42:29 start 03-rv05 free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:42:30 done 03-rv01 rc=0 rss=3.78GB :: w1 54.1 s TV1=377.4265 TV2=359.5943 TV3=366.2359
+18:42:30 start 03-rv04 free=83% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:42:31 done 03-rv00 rc=0 rss=3.79GB :: w0 54.6 s TV1=184.1556 TV2=165.7511 TV3=153.7402
+18:42:31 start 03-rv03 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:43:23 done 03-rv03 rc=0 rss=3.79GB :: w0 52.3 s TV1=273.8039 TV2=259.1339 TV3=256.1749
+18:43:23 start 03-rv06 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:43:23 done 03-rv05 rc=0 rss=3.82GB :: w2 54.0 s TV1=16.7520 TV2=9.7618 TV3=1.4732
+18:43:23 start 03-rv08 free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:43:24 done 03-rv04 rc=0 rss=3.78GB :: w1 53.6 s TV1=-103.6131 TV2=-113.5882 TV3=-131.8305
+18:43:24 start 03-rv07 free=83% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:44:15 done 03-rv06 rc=0 rss=3.79GB :: w0 51.7 s TV1=175.8998 TV2=159.5297 TV3=150.6828
+18:44:15 start 03-rv09 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:44:16 done 03-rv07 rc=0 rss=3.78GB :: w1 52.5 s TV1=154.7315 TV2=134.9710 TV3=122.2001
+18:44:16 start 03-rv10 free=83% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:44:19 done 03-rv08 rc=0 rss=3.82GB :: w2 55.6 s TV1=-118.4459 TV2=-131.9514 TV3=-160.3188
+18:44:19 start 03-rv11 free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:45:06 done 03-rv09 rc=0 rss=3.79GB :: w0 50.9 s TV1=127.1390 TV2=114.9258 TV3=107.3552
+18:45:06 start 03-rv12 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:45:08 done 03-rv10 rc=0 rss=3.78GB :: w1 51.6 s TV1=-4.9653 TV2=-13.2939 TV3=-24.4854
+18:45:08 start 03-rv13 free=83% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:45:12 done 03-rv11 rc=0 rss=3.82GB :: w2 52.6 s TV1=424.9114 TV2=412.3130 TV3=427.6802
+18:45:12 start 03-rv14 free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:45:58 done 03-rv12 rc=0 rss=3.79GB :: w0 51.8 s TV1=67.2399 TV2=50.3260 TV3=29.7883
+18:45:58 start 03-rv15 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:46:01 done 03-rv13 rc=0 rss=3.78GB :: w1 52.9 s TV1=215.2214 TV2=198.3177 TV3=191.3343
+18:46:01 start 03-rv16 free=83% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:46:04 done 03-rv14 rc=0 rss=3.82GB :: w2 52.3 s TV1=76.2865 TV2=68.2338 TV3=63.3946
+18:46:04 start 03-rv17 free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:46:52 done 03-rv15 rc=0 rss=3.79GB :: w0 54.7 s TV1=167.3562 TV2=158.1274 TV3=156.6637
+18:46:52 start 03-rv18 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:46:55 done 03-rv16 rc=0 rss=3.78GB :: w1 53.9 s TV1=357.1934 TV2=342.1944 TV3=352.1348
+18:46:55 start 03-rv19 free=82% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:46:59 done 03-rv17 rc=0 rss=3.82GB :: w2 54.6 s TV1=96.7360 TV2=82.9814 TV3=62.8534
+18:46:59 start 03-rv20 free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:47:46 done 03-rv18 rc=0 rss=3.79GB :: w0 53.6 s TV1=252.5639 TV2=244.2102 TV3=248.5527
+18:47:46 start 03-rv21 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:47:49 done 03-rv19 rc=0 rss=3.78GB :: w1 53.7 s TV1=465.2142 TV2=447.7334 TV3=454.2377
+18:47:49 start 03-rv22 free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:47:52 done 03-rv20 rc=0 rss=3.82GB :: w2 53.7 s TV1=85.3327 TV2=68.4399 TV3=51.9018
+18:47:52 start 03-rv23 free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:48:38 done 03-rv21 rc=0 rss=3.79GB :: w0 52.3 s TV1=-30.9074 TV2=-39.4324 TV3=-49.6711
+18:48:38 start 03-rv24 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:48:41 done 03-rv22 rc=0 rss=3.80GB :: w1 52.5 s TV1=102.4362 TV2=93.2304 TV3=95.8827
+18:48:41 start 03-rv25 free=83% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:48:45 done 03-rv23 rc=0 rss=3.82GB :: w2 52.5 s TV1=-16.3505 TV2=-28.7161 TV3=-44.8803
+18:48:45 start 03-rv26 free=82% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:49:30 done 03-rv24 rc=0 rss=3.79GB :: w0 51.7 s TV1=-188.3105 TV2=-198.6855 TV3=-223.9225
+18:49:30 start 03-rv27 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:49:33 done 03-rv25 rc=0 rss=3.83GB :: w1 52.1 s TV1=38.7367 TV2=26.0899 TV3=13.1709
+18:49:33 start 03-rv28 free=82% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:49:36 done 03-rv26 rc=0 rss=3.82GB :: w2 51.1 s TV1=365.2334 TV2=351.0670 TV3=358.8843
+18:49:36 start 03-rv29 free=83% :: w2 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:50:22 done 03-rv27 rc=0 rss=3.79GB :: w0 52.4 s TV1=305.1784 TV2=289.0162 TV3=295.9818
+18:50:22 start 03-rv30 free=83% :: w0 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:50:25 done 03-rv28 rc=0 rss=3.85GB :: w1 52.2 s TV1=24.6943 TV2=12.1941 TV3=-5.7084
+18:50:25 start 03-rv31 free=84% :: w1 {"vehicles": ["TV1", "TV2", "TV3"], "n": 12} nx=38
+18:50:28 done 03-rv29 rc=0 rss=3.82GB :: w2 51.7 s TV1=-88.4018 TV2=-99.7740 TV3=-120.9918
+18:51:14 done 03-rv30 rc=0 rss=3.79GB :: w0 51.1 s TV1=70.7508 TV2=61.1387 TV3=56.5022
+18:51:17 done 03-rv31 rc=0 rss=3.86GB :: w1 51.1 s TV1=55.2516 TV2=46.1876 TV3=37.8156
+18:51:17 start 03-corner-W_TV1-max free=83% :: w1 {"vehicles": ["TV1"], "n": 12} nx=32
+18:51:17 start 03-corner-W_TV1-min free=83% :: w0 {"vehicles": ["TV1"], "n": 12} nx=34
+18:51:17 start 03-corner-W_TV2-min free=83% :: w2 {"vehicles": ["TV2"], "n": 12} nx=34
+18:51:34 done 03-corner-W_TV2-min rc=0 rss=3.21GB :: w2 16.9 s TV2=-167.8319
+18:51:34 done 03-corner-W_TV1-min rc=0 rss=3.21GB :: w0 16.9 s TV1=-165.1740
+18:51:34 start 03-corner-W_TV3-max free=83% :: w2 {"vehicles": ["TV3"], "n": 12} nx=32
+18:51:34 start 03-corner-W_TV2-max free=83% :: w0 {"vehicles": ["TV2"], "n": 12} nx=32
+18:51:34 done 03-corner-W_TV1-max rc=0 rss=3.21GB :: w1 17.0 s TV1=546.1312
+18:51:34 start 03-corner-W_TV3-min free=83% :: w1 {"vehicles": ["TV3"], "n": 12} nx=34
+18:51:51 done 03-corner-W_TV3-min rc=0 rss=3.78GB :: w1 16.6 s TV3=-181.8613
+18:51:51 start 03-corner-dW_EMC-max free=83% :: w1 {"vehicles": ["TV1", "TV2"], "n": 12} nx=35
+18:51:51 done 03-corner-W_TV2-max rc=0 rss=3.78GB :: w0 17.0 s TV2=527.8442
+18:51:51 done 03-corner-W_TV3-max rc=0 rss=3.78GB :: w2 17.0 s TV3=542.1651
+18:51:51 start 03-corner-dW_EMC-min free=83% :: w0 {"vehicles": ["TV1", "TV2"], "n": 12} nx=35
+18:51:51 start 03-corner-dW_die-min free=83% :: w2 {"vehicles": ["TV2", "TV3"], "n": 12} nx=36
+18:52:24 done 03-corner-dW_EMC-max rc=0 rss=3.79GB :: w1 33.3 s TV1=261.3358 TV2=236.5924
+18:52:24 done 03-corner-dW_EMC-min rc=0 rss=3.78GB :: w0 33.1 s TV1=9.9760 TV2=5.8794
+18:52:24 start 03-corner-dW_die-max free=83% :: w0 {"vehicles": ["TV2", "TV3"], "n": 12} nx=34
+18:52:24 done 03-corner-dW_die-min rc=0 rss=3.79GB :: w2 33.1 s TV2=114.9522 TV3=111.1859
+18:52:56 done 03-corner-dW_die-max rc=0 rss=3.82GB :: w0 31.8 s TV2=-155.3828 TV3=-180.0983
+18:52:57 start 04-ad-step2 free=83% :: w2 {"h": 50.0, "grad": true, "final": "step2"} nx=0
+18:52:57 start 04-nominal free=83% :: w0 {"h": 50.0} nx=0
+18:52:57 start 04-ad-step1 free=83% :: w1 {"h": 50.0, "grad": true, "final": "step1"} nx=0
+18:53:06 done 04-nominal rc=0 rss=0.81GB :: w0 9.3 s step5 D=12661.64
+18:53:06 start 04-ad-step3 free=83% :: w0 {"h": 50.0, "grad": true, "final": "step3"} nx=0
+18:53:16 done 04-ad-step1 rc=0 rss=2.28GB :: w1 19.6 s step5 D=12661.64 final=step1
+18:53:16 done 04-ad-step2 rc=0 rss=2.28GB :: w2 19.6 s step5 D=12661.64 final=step2
+18:53:16 start 04-ad-step4 free=83% :: w1 {"h": 50.0, "grad": true, "final": "step4"} nx=0
+18:53:16 start 04-ad-step5 free=83% :: w2 {"h": 50.0, "grad": true, "final": "step5"} nx=0
+18:53:25 done 04-ad-step3 rc=0 rss=2.37GB :: w0 19.2 s step5 D=12661.64 final=step3
+18:53:25 start 04-diel_cte-lo free=83% :: w0 {"h": 50.0} nx=1
+18:53:34 done 04-diel_cte-lo rc=0 rss=2.46GB :: w0 8.8 s step5 D=7389.16
+18:53:34 start 04-diel_E-hi free=83% :: w0 {"h": 50.0} nx=1
+18:53:36 done 04-ad-step5 rc=0 rss=2.67GB :: w2 19.5 s step5 D=12661.64 final=step5
+18:53:36 done 04-ad-step4 rc=0 rss=2.66GB :: w1 19.5 s step5 D=12661.64 final=step4
+18:53:36 start 04-diel_E-lo free=83% :: w2 {"h": 50.0} nx=1
+18:53:36 start 04-diel_cte-hi free=83% :: w1 {"h": 50.0} nx=1
+18:53:43 done 04-diel_E-hi rc=0 rss=2.46GB :: w0 9.2 s step5 D=16488.43
+18:53:43 start 04-cu_E-lo free=83% :: w0 {"h": 50.0} nx=1
+18:53:45 done 04-diel_cte-hi rc=0 rss=2.67GB :: w1 9.0 s step5 D=16774.17
+18:53:45 start 04-cu_cte-lo free=83% :: w1 {"h": 50.0} nx=1
+18:53:45 done 04-diel_E-lo rc=0 rss=2.68GB :: w2 9.5 s step5 D=8818.22
+18:53:45 start 04-cu_cte-hi free=83% :: w2 {"h": 50.0} nx=1
+18:53:53 done 04-cu_E-lo rc=0 rss=2.46GB :: w0 9.5 s step5 D=12713.70
+18:53:53 start 04-wal_cte-hi free=83% :: w0 {"h": 50.0} nx=1
+18:53:54 done 04-cu_cte-lo rc=0 rss=2.67GB :: w1 9.3 s step5 D=12673.74
+18:53:54 start 04-cu_E-hi free=83% :: w1 {"h": 50.0} nx=1
+18:53:54 done 04-cu_cte-hi rc=0 rss=2.68GB :: w2 9.2 s step5 D=12649.53
+18:53:54 start 04-wal_cte-lo free=83% :: w2 {"h": 50.0} nx=1
+18:54:02 done 04-wal_cte-hi rc=0 rss=2.46GB :: w0 9.5 s step5 D=12868.42
+18:54:02 start 04-rel_cte-lo free=83% :: w0 {"h": 50.0} nx=1
+18:54:03 done 04-cu_E-hi rc=0 rss=2.67GB :: w1 9.4 s step5 D=12610.28
+18:54:03 start 04-wal_E-lo free=83% :: w1 {"h": 50.0} nx=1
+18:54:04 done 04-wal_cte-lo rc=0 rss=2.68GB :: w2 9.6 s step5 D=12454.85
+18:54:04 start 04-wal_E-hi free=83% :: w2 {"h": 50.0} nx=1
+18:54:12 done 04-rel_cte-lo rc=0 rss=2.46GB :: w0 9.4 s step5 D=12652.82
+18:54:12 start 04-rel_E-hi free=83% :: w0 {"h": 50.0} nx=1
+18:54:13 done 04-wal_E-lo rc=0 rss=2.67GB :: w1 9.3 s step5 D=12744.02
+18:54:13 start 04-rel_cte-hi free=83% :: w1 {"h": 50.0} nx=1
+18:54:14 done 04-wal_E-hi rc=0 rss=2.68GB :: w2 9.5 s step5 D=12579.46
+18:54:14 start 04-rel_E-lo free=83% :: w2 {"h": 50.0} nx=1
+18:54:21 done 04-rel_E-hi rc=0 rss=2.46GB :: w0 9.5 s step5 D=12660.63
+18:54:21 start 04-glass_E-lo free=83% :: w0 {"h": 50.0} nx=1
+18:54:22 done 04-rel_cte-hi rc=0 rss=2.67GB :: w1 9.6 s step5 D=12670.45
+18:54:22 start 04-glass_cte-lo free=83% :: w1 {"h": 50.0} nx=1
+18:54:23 done 04-rel_E-lo rc=0 rss=2.68GB :: w2 9.5 s step5 D=12662.66
+18:54:23 start 04-glass_cte-hi free=83% :: w2 {"h": 50.0} nx=1
+18:54:30 done 04-glass_E-lo rc=0 rss=2.46GB :: w0 9.2 s step5 D=13891.70
+18:54:30 start 04-T_rel-lo free=83% :: w0 {"h": 50.0} nx=1
+18:54:32 done 04-glass_cte-lo rc=0 rss=2.67GB :: w1 9.4 s step5 D=13179.18
+18:54:32 start 04-glass_E-hi free=83% :: w1 {"h": 50.0} nx=1
+18:54:33 done 04-glass_cte-hi rc=0 rss=2.68GB :: w2 9.6 s step5 D=12144.09
+18:54:33 start 04-T_diel-lo free=83% :: w2 {"h": 50.0} nx=1
+18:54:40 done 04-T_rel-lo rc=0 rss=2.47GB :: w0 9.4 s step5 D=12661.73
+18:54:40 start 04-T_room-hi free=83% :: w0 {"h": 50.0} nx=1
+18:54:41 done 04-glass_E-hi rc=0 rss=2.67GB :: w1 9.4 s step5 D=11631.77
+18:54:41 start 04-T_wal-lo free=83% :: w1 {"h": 50.0} nx=1
+18:54:42 done 04-T_diel-lo rc=0 rss=2.68GB :: w2 9.7 s step5 D=2487.82
+18:54:42 start 04-T_room-lo free=83% :: w2 {"h": 50.0} nx=1
+18:54:49 done 04-T_room-hi rc=0 rss=2.47GB :: w0 9.5 s step5 D=12350.78
+18:54:49 start 04-nu_glass-lo free=83% :: w0 {"h": 50.0} nx=1
+18:54:51 done 04-T_wal-lo rc=0 rss=2.68GB :: w1 9.7 s step5 D=12745.03
+18:54:51 start 04-cov-lo free=83% :: w1 {"h": 50.0} nx=1
+18:54:52 done 04-T_room-lo rc=0 rss=2.68GB :: w2 9.8 s step5 D=12972.49
+18:54:52 start 04-cov-hi free=83% :: w2 {"h": 50.0} nx=1
+18:54:59 done 04-nu_glass-lo rc=0 rss=2.47GB :: w0 9.6 s step5 D=13706.76
+18:54:59 start 04-nu_wal-hi free=83% :: w0 {"h": 50.0} nx=1
+18:55:00 done 04-cov-lo rc=0 rss=2.68GB :: w1 9.5 s step5 D=12954.78
+18:55:00 start 04-nu_glass-hi free=83% :: w1 {"h": 50.0} nx=1
+18:55:02 done 04-cov-hi rc=0 rss=2.68GB :: w2 9.6 s step5 D=12371.74
+18:55:02 start 04-nu_wal-lo free=83% :: w2 {"h": 50.0} nx=1
+18:55:08 done 04-nu_wal-hi rc=0 rss=2.47GB :: w0 9.3 s step5 D=12632.93
+18:55:08 start 04-nu_diel-lo free=84% :: w0 {"h": 50.0} nx=1
+18:55:10 done 04-nu_glass-hi rc=0 rss=2.68GB :: w1 9.5 s step5 D=11612.81
+18:55:10 start 04-nu_rel-lo free=84% :: w1 {"h": 50.0} nx=1
+18:55:11 done 04-nu_wal-lo rc=0 rss=2.68GB :: w2 9.2 s step5 D=12685.38
+18:55:11 start 04-nu_rel-hi free=84% :: w2 {"h": 50.0} nx=1
+18:55:17 done 04-nu_diel-lo rc=0 rss=2.47GB :: w0 9.3 s step5 D=11203.96
+18:55:17 start 04-nu_cu-hi free=84% :: w0 {"h": 50.0} nx=1
+18:55:19 done 04-nu_rel-lo rc=0 rss=2.68GB :: w1 9.4 s step5 D=12661.91
+18:55:19 start 04-nu_diel-hi free=84% :: w1 {"h": 50.0} nx=1
+18:55:20 done 04-nu_rel-hi rc=0 rss=2.68GB :: w2 9.3 s step5 D=12661.29
+18:55:20 start 04-nu_cu-lo free=84% :: w2 {"h": 50.0} nx=1
+18:55:27 done 04-nu_cu-hi rc=0 rss=2.47GB :: w0 9.5 s step5 D=12626.89
+18:55:27 start 04-t_wal-lo free=84% :: w0 {"h": 50.0} nx=1
+18:55:29 done 04-nu_diel-hi rc=0 rss=2.68GB :: w1 9.6 s step5 D=14545.84
+18:55:29 start 04-t_glass-lo free=83% :: w1 {"h": 50.0} nx=1
+18:55:29 done 04-nu_cu-lo rc=0 rss=2.68GB :: w2 9.1 s step5 D=12686.55
+18:55:29 start 04-t_glass-hi free=83% :: w2 {"h": 50.0} nx=1
+18:55:36 done 04-t_wal-lo rc=0 rss=2.47GB :: w0 9.5 s step5 D=12663.02
+18:55:36 start 04-t_rel-hi free=84% :: w0 {"h": 50.0} nx=1
+18:55:38 done 04-t_glass-lo rc=0 rss=2.68GB :: w1 9.3 s step5 D=12673.58
+18:55:38 start 04-t_wal-hi free=84% :: w1 {"h": 50.0} nx=1
+18:55:39 done 04-t_glass-hi rc=0 rss=2.68GB :: w2 9.3 s step5 D=12649.99
+18:55:39 start 04-t_rel-lo free=84% :: w2 {"h": 50.0} nx=1
+18:55:46 done 04-t_rel-hi rc=0 rss=2.47GB :: w0 9.5 s step5 D=12661.75
+18:55:46 start 04-t_rm1-lo free=84% :: w0 {"h": 50.0} nx=1
+18:55:48 done 04-t_wal-hi rc=0 rss=2.68GB :: w1 9.3 s step5 D=12660.07
+18:55:48 start 04-t_rp1-lo free=84% :: w1 {"h": 50.0} nx=1
+18:55:48 done 04-t_rel-lo rc=0 rss=2.68GB :: w2 9.3 s step5 D=12661.50
+18:55:48 start 04-t_rp1-hi free=84% :: w2 {"h": 50.0} nx=1
+18:55:55 done 04-t_rm1-lo rc=0 rss=2.47GB :: w0 9.6 s step5 D=12648.37
+18:55:55 start 04-t_rp2-hi free=83% :: w0 {"h": 50.0} nx=1
+18:55:57 done 04-t_rp1-lo rc=0 rss=2.68GB :: w1 9.6 s step5 D=12644.05
+18:55:57 start 04-t_rm1-hi free=83% :: w1 {"h": 50.0} nx=1
+18:55:58 done 04-t_rp1-hi rc=0 rss=2.68GB :: w2 9.6 s step5 D=12679.21
+18:55:58 start 04-t_rp2-lo free=84% :: w2 {"h": 50.0} nx=1
+18:56:05 done 04-t_rp2-hi rc=0 rss=2.47GB :: w0 9.4 s step5 D=12679.03
+18:56:05 start 04-t_rp3-lo free=84% :: w0 {"h": 50.0} nx=1
+18:56:06 done 04-t_rm1-hi rc=0 rss=2.68GB :: w1 9.1 s step5 D=12674.91
+18:56:06 start 04-t_rm2-lo free=84% :: w1 {"h": 50.0} nx=1
+18:56:07 done 04-t_rp2-lo rc=0 rss=2.68GB :: w2 9.3 s step5 D=12644.40
+18:56:07 start 04-t_rm2-hi free=84% :: w2 {"h": 50.0} nx=1
+18:56:14 done 04-t_rp3-lo rc=0 rss=2.47GB :: w0 9.3 s step5 D=12644.45
+18:56:14 start 04-t_rm3-hi free=83% :: w0 {"h": 50.0} nx=1
+18:56:16 done 04-t_rm2-lo rc=0 rss=2.68GB :: w1 9.1 s step5 D=12645.79
+18:56:16 start 04-t_rp3-hi free=83% :: w1 {"h": 50.0} nx=1
+18:56:16 done 04-t_rm2-hi rc=0 rss=2.68GB :: w2 9.4 s step5 D=12677.50
+18:56:16 start 04-t_rm3-lo free=84% :: w2 {"h": 50.0} nx=1
+18:56:23 done 04-t_rm3-hi rc=0 rss=2.47GB :: w0 9.1 s step5 D=12678.25
+18:56:23 start 04-panel_x-lo free=84% :: w0 {"h": 50.0} nx=1
+18:56:25 done 04-t_rp3-hi rc=0 rss=2.68GB :: w1 9.1 s step5 D=12679.00
+18:56:25 start 04-t_rp4-lo free=84% :: w1 {"h": 50.0} nx=1
+18:56:26 done 04-t_rm3-lo rc=0 rss=2.68GB :: w2 9.5 s step5 D=12645.06
+18:56:26 start 04-t_rp4-hi free=84% :: w2 {"h": 50.0} nx=1
+18:56:32 done 04-panel_x-lo rc=0 rss=2.47GB :: w0 9.1 s step5 D=12660.95
+18:56:32 start 04-panel_y-hi free=84% :: w0 {"h": 50.0} nx=1
+18:56:34 done 04-t_rp4-lo rc=0 rss=2.68GB :: w1 9.1 s step5 D=12644.49
+18:56:34 start 04-panel_x-hi free=83% :: w1 {"h": 50.0} nx=1
+18:56:35 done 04-t_rp4-hi rc=0 rss=2.68GB :: w2 9.3 s step5 D=12679.00
+18:56:35 start 04-panel_y-lo free=83% :: w2 {"h": 50.0} nx=1
+18:56:42 done 04-panel_y-hi rc=0 rss=2.47GB :: w0 9.4 s step5 D=12662.74
+18:56:42 start 04-d_139p4-lo free=83% :: w0 {"h": 50.0} nx=1
+18:56:43 done 04-panel_x-hi rc=0 rss=2.68GB :: w1 9.5 s step5 D=12662.62
+18:56:43 start 04-d_30p9-lo free=84% :: w1 {"h": 50.0} nx=1
+18:56:45 done 04-panel_y-lo rc=0 rss=2.68GB :: w2 9.6 s step5 D=12660.43
+18:56:45 start 04-d_30p9-hi free=83% :: w2 {"h": 50.0} nx=1
+18:56:51 done 04-d_139p4-lo rc=0 rss=2.47GB :: w0 9.5 s step5 D=12661.30
+18:56:51 start 04-d_170p5-hi free=84% :: w0 {"h": 50.0} nx=1
+18:56:53 done 04-d_30p9-lo rc=0 rss=2.68GB :: w1 9.1 s step5 D=12660.87
+18:56:53 start 04-d_139p4-hi free=83% :: w1 {"h": 50.0} nx=1
+18:56:54 done 04-d_30p9-hi rc=0 rss=2.68GB :: w2 9.1 s step5 D=12661.55
+18:56:54 start 04-d_170p5-lo free=83% :: w2 {"h": 50.0} nx=1
+18:57:01 done 04-d_170p5-hi rc=0 rss=2.47GB :: w0 9.5 s step5 D=12662.00
+18:57:01 start 04-d_64p7-lo free=84% :: w0 {"h": 50.0} nx=1
+18:57:02 done 04-d_139p4-hi rc=0 rss=2.68GB :: w1 9.1 s step5 D=12661.01
+18:57:02 start 04-d_25p3-lo free=84% :: w1 {"h": 50.0} nx=1
+18:57:03 done 04-d_170p5-lo rc=0 rss=2.68GB :: w2 9.2 s step5 D=12661.59
+18:57:03 start 04-d_25p3-hi free=83% :: w2 {"h": 50.0} nx=1
+18:57:10 done 04-d_64p7-lo rc=0 rss=2.47GB :: w0 9.4 s step5 D=12661.81
+18:57:10 start 04-d_78p5-hi free=83% :: w0 {"h": 50.0} nx=1
+18:57:11 done 04-d_25p3-lo rc=0 rss=2.68GB :: w1 9.2 s step5 D=12661.69
+18:57:11 start 04-d_64p7-hi free=84% :: w1 {"h": 50.0} nx=1
+18:57:12 done 04-d_25p3-hi rc=0 rss=2.68GB :: w2 9.3 s step5 D=12661.76
+18:57:12 start 04-d_78p5-lo free=83% :: w2 {"h": 50.0} nx=1
+18:57:20 done 04-d_78p5-hi rc=0 rss=2.47GB :: w0 9.3 s step5 D=12661.56
+18:57:20 start 04-gap-lo free=83% :: w0 {"h": 50.0} nx=1
+18:57:20 done 04-d_64p7-hi rc=0 rss=2.68GB :: w1 9.0 s step5 D=12661.81
+18:57:20 start 04-d_341p6-lo free=83% :: w1 {"h": 50.0} nx=1
+18:57:22 done 04-d_78p5-lo rc=0 rss=2.68GB :: w2 9.6 s step5 D=12661.52
+18:57:22 start 04-d_341p6-hi free=84% :: w2 {"h": 50.0} nx=1
+18:57:29 done 04-gap-lo rc=0 rss=2.47GB :: w0 9.4 s step5 D=12661.73
+18:57:30 done 04-d_341p6-lo rc=0 rss=2.68GB :: w1 9.6 s step5 D=12661.62
+18:57:30 start 04-gap-hi free=84% :: w1 {"h": 50.0} nx=1
+18:57:31 done 04-d_341p6-hi rc=0 rss=2.68GB :: w2 9.4 s step5 D=12661.37
+18:57:38 done 04-gap-hi rc=0 rss=2.68GB :: w1 8.6 s step5 D=12661.88
+18:57:39 start 04-corner-s1L-min free=83% :: w0 {"h": 50.0} nx=35
+18:57:39 start 04-corner-s1S-min free=83% :: w2 {"h": 50.0} nx=35
+18:57:39 start 04-corner-s1L-max free=83% :: w1 {"h": 50.0} nx=37
+18:57:48 done 04-corner-s1S-min rc=0 rss=0.81GB :: w2 9.5 s step5 D=11379.83
+18:57:48 start 04-corner-s1D-max free=83% :: w2 {"h": 50.0} nx=37
+18:57:48 done 04-corner-s1L-min rc=0 rss=0.81GB :: w0 9.6 s step5 D=11377.58
+18:57:48 start 04-corner-s1S-max free=84% :: w0 {"h": 50.0} nx=37
+18:57:49 done 04-corner-s1L-max rc=0 rss=0.81GB :: w1 9.8 s step5 D=12199.17
+18:57:49 start 04-corner-s1D-min free=84% :: w1 {"h": 50.0} nx=35
+18:57:58 done 04-corner-s1D-max rc=0 rss=0.81GB :: w2 9.2 s step5 D=12196.43
+18:57:58 start 04-corner-s2S-min free=84% :: w2 {"h": 50.0} nx=37
+18:57:58 done 04-corner-s1D-min rc=0 rss=0.81GB :: w1 9.3 s step5 D=11378.80
+18:57:58 start 04-corner-s2L-max free=84% :: w1 {"h": 50.0} nx=38
+18:57:58 done 04-corner-s1S-max rc=0 rss=0.81GB :: w0 9.6 s step5 D=12194.87
+18:57:58 start 04-corner-s2L-min free=84% :: w0 {"h": 50.0} nx=37
+18:58:07 done 04-corner-s2S-min rc=0 rss=0.82GB :: w2 9.2 s step5 D=-152.30
+18:58:07 start 04-corner-s2D-max free=84% :: w2 {"h": 50.0} nx=38
+18:58:07 done 04-corner-s2L-max rc=0 rss=0.81GB :: w1 9.3 s step5 D=32101.98
+18:58:07 start 04-corner-s2D-min free=84% :: w1 {"h": 50.0} nx=37
+18:58:07 done 04-corner-s2L-min rc=0 rss=0.81GB :: w0 9.3 s step5 D=-151.09
+18:58:07 start 04-corner-s2S-max free=84% :: w0 {"h": 50.0} nx=38
+18:58:16 done 04-corner-s2D-max rc=0 rss=0.82GB :: w2 9.1 s step5 D=32023.14
+18:58:16 start 04-corner-s3S-min free=84% :: w2 {"h": 50.0} nx=38
+18:58:16 done 04-corner-s2D-min rc=0 rss=0.81GB :: w1 9.1 s step5 D=-149.16
+18:58:16 start 04-corner-s3L-max free=84% :: w1 {"h": 50.0} nx=39
+18:58:17 done 04-corner-s2S-max rc=0 rss=0.81GB :: w0 9.2 s step5 D=32023.31
+18:58:17 start 04-corner-s3L-min free=84% :: w0 {"h": 50.0} nx=38
+18:58:25 done 04-corner-s3S-min rc=0 rss=0.82GB :: w2 9.3 s step5 D=-157.49
+18:58:25 start 04-corner-s3D-max free=83% :: w2 {"h": 50.0} nx=39
+18:58:25 done 04-corner-s3L-max rc=0 rss=0.81GB :: w1 9.2 s step5 D=32271.24
+18:58:25 start 04-corner-s3D-min free=83% :: w1 {"h": 50.0} nx=38
+18:58:26 done 04-corner-s3L-min rc=0 rss=0.81GB :: w0 9.4 s step5 D=-159.16
+18:58:26 start 04-corner-s3S-max free=83% :: w0 {"h": 50.0} nx=39
+18:58:34 done 04-corner-s3D-max rc=0 rss=0.82GB :: w2 9.4 s step5 D=32271.24
+18:58:34 start 04-corner-s4S-min free=83% :: w2 {"h": 50.0} nx=38
+18:58:35 done 04-corner-s3D-min rc=0 rss=0.81GB :: w1 9.4 s step5 D=-159.16
+18:58:35 start 04-corner-s4L-max free=84% :: w1 {"h": 50.0} nx=39
+18:58:35 done 04-corner-s3S-max rc=0 rss=0.81GB :: w0 9.3 s step5 D=32186.66
+18:58:35 start 04-corner-s4L-min free=84% :: w0 {"h": 50.0} nx=38
+18:58:44 done 04-corner-s4S-min rc=0 rss=0.82GB :: w2 9.1 s step5 D=-164.68
+18:58:44 start 04-corner-s4D-max free=84% :: w2 {"h": 50.0} nx=39
+18:58:44 done 04-corner-s4L-max rc=0 rss=0.81GB :: w1 9.2 s step5 D=32522.80
+18:58:44 start 04-corner-s4D-min free=83% :: w1 {"h": 50.0} nx=38
+18:58:45 done 04-corner-s4L-min rc=0 rss=0.81GB :: w0 9.6 s step5 D=-164.71
+18:58:45 start 04-corner-s4S-max free=83% :: w0 {"h": 50.0} nx=39
+18:58:53 done 04-corner-s4D-max rc=0 rss=0.82GB :: w2 9.3 s step5 D=32522.80
+18:58:53 start 04-corner-s5S-min free=84% :: w2 {"h": 50.0} nx=38
+18:58:53 done 04-corner-s4D-min rc=0 rss=0.81GB :: w1 9.4 s step5 D=-164.71
+18:58:53 start 04-corner-s5L-max free=84% :: w1 {"h": 50.0} nx=39
+18:58:54 done 04-corner-s4S-max rc=0 rss=0.81GB :: w0 9.5 s step5 D=32517.02
+18:58:54 start 04-corner-s5L-min free=83% :: w0 {"h": 50.0} nx=38
+18:59:02 done 04-corner-s5S-min rc=0 rss=0.82GB :: w2 9.4 s step5 D=-164.68
+18:59:02 start 04-corner-s5D-max free=83% :: w2 {"h": 50.0} nx=39
+18:59:03 done 04-corner-s5L-max rc=0 rss=0.81GB :: w1 9.6 s step5 D=32522.80
+18:59:03 start 04-corner-s5D-min free=83% :: w1 {"h": 50.0} nx=38
+18:59:04 done 04-corner-s5L-min rc=0 rss=0.81GB :: w0 9.6 s step5 D=-164.71
+18:59:04 start 04-corner-s5S-max free=82% :: w0 {"h": 50.0} nx=39
+18:59:12 done 04-corner-s5D-max rc=0 rss=0.82GB :: w2 9.2 s step5 D=32523.01
+18:59:12 done 04-corner-s5D-min rc=0 rss=0.81GB :: w1 9.3 s step5 D=-164.70
+18:59:13 done 04-corner-s5S-max rc=0 rss=0.81GB :: w0 9.2 s step5 D=32517.02
+18:59:14 start 04-A1-T_rel-lo free=83% :: w1 {"h": 50.0} nx=1
+18:59:14 start 04-A1-T_diel-lo free=83% :: w0 {"h": 50.0} nx=1
+18:59:23 done 04-A1-T_rel-lo rc=0 rss=0.80GB :: w1 9.1 s step5 D=12661.73
+18:59:23 done 04-A1-T_diel-lo rc=0 rss=0.81GB :: w0 9.1 s step5 D=2487.82
+18:59:23 start 04-A1-corner-s1L-max free=83% :: w1 {"h": 50.0} nx=37
+18:59:23 start 04-A1-corner-s1S-min free=83% :: w2 {"h": 50.0} nx=35
+18:59:23 start 04-A1-corner-s1L-min free=83% :: w0 {"h": 50.0} nx=35
+18:59:33 done 04-A1-corner-s1S-min rc=0 rss=0.81GB :: w2 9.2 s step5 D=11379.83
+18:59:33 start 04-A1-corner-s1D-max free=83% :: w2 {"h": 50.0} nx=37
+18:59:33 done 04-A1-corner-s1L-min rc=0 rss=0.81GB :: w0 9.4 s step5 D=11377.58
+18:59:33 start 04-A1-corner-s1S-max free=83% :: w0 {"h": 50.0} nx=37
+18:59:33 done 04-A1-corner-s1L-max rc=0 rss=0.80GB :: w1 9.5 s step5 D=12203.81
+18:59:33 start 04-A1-corner-s1D-min free=83% :: w1 {"h": 50.0} nx=35
+18:59:42 done 04-A1-corner-s1D-max rc=0 rss=0.81GB :: w2 9.2 s step5 D=12201.08
+18:59:42 start 04-A1-corner-s2S-min free=83% :: w2 {"h": 50.0} nx=37
+18:59:42 done 04-A1-corner-s1D-min rc=0 rss=0.81GB :: w1 9.1 s step5 D=11378.80
+18:59:42 start 04-A1-corner-s2L-max free=83% :: w1 {"h": 50.0} nx=38
+18:59:42 done 04-A1-corner-s1S-max rc=0 rss=0.81GB :: w0 9.3 s step5 D=12199.52
+18:59:42 start 04-A1-corner-s2L-min free=83% :: w0 {"h": 50.0} nx=37
+18:59:51 done 04-A1-corner-s2S-min rc=0 rss=0.81GB :: w2 9.0 s step5 D=1686.53
+18:59:51 start 04-A1-corner-s2D-max free=83% :: w2 {"h": 50.0} nx=38
+18:59:51 done 04-A1-corner-s2L-max rc=0 rss=0.81GB :: w1 9.3 s step5 D=32108.63
+18:59:51 start 04-A1-corner-s2D-min free=83% :: w1 {"h": 50.0} nx=37
+18:59:51 done 04-A1-corner-s2L-min rc=0 rss=0.81GB :: w0 9.3 s step5 D=1691.29
+18:59:51 start 04-A1-corner-s2S-max free=83% :: w0 {"h": 50.0} nx=38
+19:00:00 done 04-A1-corner-s2D-max rc=0 rss=0.81GB :: w2 9.1 s step5 D=32029.79
+19:00:00 start 04-A1-corner-s3S-min free=83% :: w2 {"h": 50.0} nx=38
+19:00:01 done 04-A1-corner-s2D-min rc=0 rss=0.81GB :: w1 9.3 s step5 D=1697.96
+19:00:01 start 04-A1-corner-s3L-max free=83% :: w1 {"h": 50.0} nx=39
+19:00:01 done 04-A1-corner-s2S-max rc=0 rss=0.81GB :: w0 9.3 s step5 D=32029.96
+19:00:01 start 04-A1-corner-s3L-min free=83% :: w0 {"h": 50.0} nx=38
+19:00:09 done 04-A1-corner-s3S-min rc=0 rss=0.81GB :: w2 9.2 s step5 D=1667.93
+19:00:09 start 04-A1-corner-s3D-max free=83% :: w2 {"h": 50.0} nx=39
+19:00:10 done 04-A1-corner-s3L-max rc=0 rss=0.81GB :: w1 9.2 s step5 D=32277.89
+19:00:10 start 04-A1-corner-s3D-min free=83% :: w1 {"h": 50.0} nx=38
+19:00:10 done 04-A1-corner-s3L-min rc=0 rss=0.81GB :: w0 9.4 s step5 D=1661.53
+19:00:10 start 04-A1-corner-s3S-max free=83% :: w0 {"h": 50.0} nx=39
+19:00:18 done 04-A1-corner-s3D-max rc=0 rss=0.81GB :: w2 9.3 s step5 D=32277.89
+19:00:18 start 04-A1-corner-s4S-min free=83% :: w2 {"h": 50.0} nx=38
+19:00:19 done 04-A1-corner-s3D-min rc=0 rss=0.81GB :: w1 9.0 s step5 D=1661.53
+19:00:19 start 04-A1-corner-s4L-max free=83% :: w1 {"h": 50.0} nx=39
+19:00:20 done 04-A1-corner-s3S-max rc=0 rss=0.81GB :: w0 9.5 s step5 D=32193.31
+19:00:20 start 04-A1-corner-s4L-min free=83% :: w0 {"h": 50.0} nx=38
+19:00:28 done 04-A1-corner-s4S-min rc=0 rss=0.81GB :: w2 9.3 s step5 D=1641.69
+19:00:28 start 04-A1-corner-s4D-max free=83% :: w2 {"h": 50.0} nx=39
+19:00:28 done 04-A1-corner-s4L-max rc=0 rss=0.81GB :: w1 9.1 s step5 D=32529.45
+19:00:28 start 04-A1-corner-s4D-min free=83% :: w1 {"h": 50.0} nx=38
+19:00:29 done 04-A1-corner-s4L-min rc=0 rss=0.81GB :: w0 9.1 s step5 D=1641.29
+19:00:29 start 04-A1-corner-s4S-max free=83% :: w0 {"h": 50.0} nx=39
+19:00:37 done 04-A1-corner-s4D-min rc=0 rss=0.81GB :: w1 9.0 s step5 D=1641.29
+19:00:37 start 04-A1-corner-s5L-max free=83% :: w1 {"h": 50.0} nx=39
+19:00:37 done 04-A1-corner-s4D-max rc=0 rss=0.81GB :: w2 9.2 s step5 D=32529.45
+19:00:37 start 04-A1-corner-s5S-min free=83% :: w2 {"h": 50.0} nx=38
+19:00:38 done 04-A1-corner-s4S-max rc=0 rss=0.81GB :: w0 9.3 s step5 D=32523.67
+19:00:38 start 04-A1-corner-s5L-min free=83% :: w0 {"h": 50.0} nx=38
+19:00:46 done 04-A1-corner-s5L-max rc=0 rss=0.81GB :: w1 8.9 s step5 D=32529.45
+19:00:46 start 04-A1-corner-s5D-min free=83% :: w1 {"h": 50.0} nx=38
+19:00:46 done 04-A1-corner-s5S-min rc=0 rss=0.81GB :: w2 9.3 s step5 D=1641.69
+19:00:46 start 04-A1-corner-s5D-max free=83% :: w2 {"h": 50.0} nx=39
+19:00:47 done 04-A1-corner-s5L-min rc=0 rss=0.81GB :: w0 9.2 s step5 D=1641.29
+19:00:47 start 04-A1-corner-s5S-max free=83% :: w0 {"h": 50.0} nx=39
+19:00:55 done 04-A1-corner-s5D-min rc=0 rss=0.81GB :: w1 9.1 s step5 D=1641.36
+19:00:56 done 04-A1-corner-s5D-max rc=0 rss=0.81GB :: w2 9.3 s step5 D=32529.67
+19:00:56 done 04-A1-corner-s5S-max rc=0 rss=0.81GB :: w0 9.1 s step5 D=32523.67
+19:00:57 phase2 complete
+23:45:51 start 04-A2-T_diel-lo free=78% :: w0 {"h": 50.0} nx=1
+23:45:51 start 04-A2-T_rel-lo free=78% :: w1 {"h": 50.0} nx=1
+23:46:00 done 04-A2-T_rel-lo rc=0 rss=0.80GB :: w1 8.8 s step5 D=12661.67
+23:46:00 done 04-A2-T_diel-lo rc=0 rss=0.80GB :: w0 8.8 s step5 D=8798.64
+23:46:06 start 04-A2-corner-s1L-max free=78% :: w1 {"h": 50.0} nx=37
+23:46:06 start 04-A2-corner-s1S-min free=78% :: w2 {"h": 50.0} nx=35
+23:46:06 start 04-A2-corner-s1L-min free=78% :: w0 {"h": 50.0} nx=35
+23:46:14 done 04-A2-corner-s1L-min rc=0 rss=0.80GB :: w0 8.7 s step5 D=11377.58
+23:46:14 start 04-A2-corner-s1S-max free=78% :: w0 {"h": 50.0} nx=37
+23:46:15 done 04-A2-corner-s1S-min rc=0 rss=0.80GB :: w2 9.2 s step5 D=11379.83
+23:46:15 start 04-A2-corner-s1D-max free=78% :: w2 {"h": 50.0} nx=37
+23:46:15 done 04-A2-corner-s1L-max rc=0 rss=0.80GB :: w1 9.3 s step5 D=12203.81
+23:46:15 start 04-A2-corner-s1D-min free=78% :: w1 {"h": 50.0} nx=35
+23:46:24 done 04-A2-corner-s1S-max rc=0 rss=0.80GB :: w0 9.1 s step5 D=12199.52
+23:46:24 start 04-A2-corner-s2L-min free=78% :: w0 {"h": 50.0} nx=37
+23:46:24 done 04-A2-corner-s1D-min rc=0 rss=0.81GB :: w1 9.0 s step5 D=11378.80
+23:46:24 start 04-A2-corner-s2L-max free=78% :: w1 {"h": 50.0} nx=38
+23:46:24 done 04-A2-corner-s1D-max rc=0 rss=0.82GB :: w2 9.3 s step5 D=12201.08
+23:46:24 start 04-A2-corner-s2S-min free=78% :: w2 {"h": 50.0} nx=37
+23:46:33 done 04-A2-corner-s2L-min rc=0 rss=0.80GB :: w0 9.2 s step5 D=1691.29
+23:46:33 start 04-A2-corner-s2S-max free=78% :: w0 {"h": 50.0} nx=38
+23:46:33 done 04-A2-corner-s2L-max rc=0 rss=0.81GB :: w1 9.0 s step5 D=32108.63
+23:46:33 start 04-A2-corner-s2D-min free=78% :: w1 {"h": 50.0} nx=37
+23:46:34 done 04-A2-corner-s2S-min rc=0 rss=0.82GB :: w2 9.4 s step5 D=1686.53
+23:46:34 start 04-A2-corner-s2D-max free=78% :: w2 {"h": 50.0} nx=38
+23:46:42 done 04-A2-corner-s2S-max rc=0 rss=0.80GB :: w0 9.3 s step5 D=32029.96
+23:46:42 start 04-A2-corner-s3L-min free=78% :: w0 {"h": 50.0} nx=38
+23:46:42 done 04-A2-corner-s2D-min rc=0 rss=0.81GB :: w1 9.1 s step5 D=1697.96
+23:46:42 start 04-A2-corner-s3L-max free=78% :: w1 {"h": 50.0} nx=39
+23:46:43 done 04-A2-corner-s2D-max rc=0 rss=0.82GB :: w2 9.0 s step5 D=32029.79
+23:46:43 start 04-A2-corner-s3S-min free=78% :: w2 {"h": 50.0} nx=38
+23:46:51 done 04-A2-corner-s3L-min rc=0 rss=0.80GB :: w0 9.1 s step5 D=1661.53
+23:46:51 start 04-A2-corner-s3S-max free=78% :: w0 {"h": 50.0} nx=39
+23:46:51 done 04-A2-corner-s3L-max rc=0 rss=0.81GB :: w1 9.1 s step5 D=32277.89
+23:46:51 start 04-A2-corner-s3D-min free=78% :: w1 {"h": 50.0} nx=38
+23:46:52 done 04-A2-corner-s3S-min rc=0 rss=0.82GB :: w2 9.1 s step5 D=1667.93
+23:46:52 start 04-A2-corner-s3D-max free=78% :: w2 {"h": 50.0} nx=39
+23:47:00 done 04-A2-corner-s3S-max rc=0 rss=0.80GB :: w0 9.1 s step5 D=32193.31
+23:47:00 start 04-A2-corner-s4L-min free=78% :: w0 {"h": 50.0} nx=38
+23:47:01 done 04-A2-corner-s3D-min rc=0 rss=0.81GB :: w1 9.3 s step5 D=1661.53
+23:47:01 start 04-A2-corner-s4L-max free=78% :: w1 {"h": 50.0} nx=39
+23:47:01 done 04-A2-corner-s3D-max rc=0 rss=0.82GB :: w2 9.2 s step5 D=32277.89
+23:47:01 start 04-A2-corner-s4S-min free=78% :: w2 {"h": 50.0} nx=38
+23:47:09 done 04-A2-corner-s4L-min rc=0 rss=0.80GB :: w0 9.1 s step5 D=1641.29
+23:47:09 start 04-A2-corner-s4S-max free=78% :: w0 {"h": 50.0} nx=39
+23:47:10 done 04-A2-corner-s4L-max rc=0 rss=0.81GB :: w1 9.2 s step5 D=32529.45
+23:47:10 start 04-A2-corner-s4D-min free=78% :: w1 {"h": 50.0} nx=38
+23:47:10 done 04-A2-corner-s4S-min rc=0 rss=0.82GB :: w2 9.1 s step5 D=1641.69
+23:47:10 start 04-A2-corner-s4D-max free=78% :: w2 {"h": 50.0} nx=39
+23:47:19 done 04-A2-corner-s4S-max rc=0 rss=0.80GB :: w0 9.1 s step5 D=32523.67
+23:47:19 start 04-A2-corner-s5L-min free=78% :: w0 {"h": 50.0} nx=38
+23:47:19 done 04-A2-corner-s4D-min rc=0 rss=0.81GB :: w1 9.1 s step5 D=1641.29
+23:47:19 start 04-A2-corner-s5L-max free=78% :: w1 {"h": 50.0} nx=39
+23:47:19 done 04-A2-corner-s4D-max rc=0 rss=0.82GB :: w2 9.4 s step5 D=32529.45
+23:47:19 start 04-A2-corner-s5S-min free=78% :: w2 {"h": 50.0} nx=38
+23:47:28 done 04-A2-corner-s5L-min rc=0 rss=0.80GB :: w0 9.2 s step5 D=1641.29
+23:47:28 start 04-A2-corner-s5S-max free=78% :: w0 {"h": 50.0} nx=39
+23:47:28 done 04-A2-corner-s5L-max rc=0 rss=0.81GB :: w1 9.1 s step5 D=32529.45
+23:47:28 start 04-A2-corner-s5D-min free=78% :: w1 {"h": 50.0} nx=38
+23:47:29 done 04-A2-corner-s5S-min rc=0 rss=0.82GB :: w2 9.1 s step5 D=1641.69
+23:47:29 start 04-A2-corner-s5D-max free=78% :: w2 {"h": 50.0} nx=39
+23:47:37 done 04-A2-corner-s5S-max rc=0 rss=0.80GB :: w0 9.2 s step5 D=32523.67
+23:47:37 done 04-A2-corner-s5D-min rc=0 rss=0.81GB :: w1 9.2 s step5 D=1641.36
+23:47:38 done 04-A2-corner-s5D-max rc=0 rss=0.82GB :: w2 9.2 s step5 D=32529.67

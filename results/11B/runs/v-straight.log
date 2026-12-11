@@ -1,0 +1,4 @@
+straight p=0.10 3-D vs 2-D (h 10, 5, 3.3 mm): q_up 5.65e-03 2.34e-03 3.46e-03 dT_floor 6.60e-02 4.49e-02 8.82e-04
+straight p=0.20 3-D vs 2-D (h 10, 5, 3.3 mm): q_up 8.76e-03 4.17e-03 6.42e-03 dT_floor 1.07e-02 7.88e-03 4.79e-03
+straight p=0.25 3-D vs 2-D (h 10, 5, 3.3 mm): q_up 9.31e-03 4.46e-03 6.70e-03 dT_floor 7.52e-03 4.76e-03 5.67e-03
+done straight 0s

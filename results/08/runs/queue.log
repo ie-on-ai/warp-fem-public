@@ -1,0 +1,74 @@
+16:51:11 start smoke-el-n4 free=86% :: mode=el n=4 (code smoke test)
+16:54:00 done smoke-el-n4 rc=0 rss=0.40 :: (first version, full assembly) step1 0.158215 step2 1.335283 step3 0.947699, 124 s
+16:54:01 start smoke-el-n4 free=85% :: chen_nls_run.py mode=el n=4
+16:56:04 done smoke-el-n4 rc=0 rss=0.40 :: smoke-el-n4 [el n=4 dofs=4941 123s] step1: W=+0.158215 step2: W=+1.335283 step3: W=+0.947699
+16:57:00 start t-el-n8-newton free=86% :: chen_nls_run.py mode=el n=8
+16:57:00 start t-el-n8-lag free=86% :: chen_nls_run.py mode=el n=8 lag=1
+16:59:15 done t-el-n8-newton rc=killed :: stopped by me to change the convergence measure (active dofs only); timing test, no result kept
+16:59:15 done t-el-n8-lag rc=killed :: chord iteration halved 6 times at the first step; stopped
+16:59:21 start verify-rigid free=85% :: chen_nls_verify.py rigid
+16:59:22 done verify-rigid rc=0 rss=0.13 :: {'rigid_rotation_0.35rad': {'max_E': 2.681854738284528e-12, 'max_S': 9.411714621038686e-09}, 'uniaxial_stretch_1.02': {'Sxx_err': 1.1102230246251565e-14, 'Syy_err': 1.1102230246251565e-14, 'Sxx': 3382.9261363636356, 'n_pts': 1080}, 'pass': False}
+16:59:34 start verify-tangent free=85% :: chen_nls_verify.py tangent
+16:59:38 done verify-tangent rc=0 rss=0.26 :: tangent pass True
+16:59:43 start verify-conv free=85% :: chen_nls_verify.py conv 8
+16:59:43 start verify-disc-n8 free=85% :: chen_nls_verify.py disc 8
+17:00:54 done verify-conv rc=0 rss=0.91 :: conv pass True
+17:01:33 start S-el-n8 free=85% :: chen_nls_run.py mode=el n=8
+17:01:33 start S-ve-n8 free=85% :: chen_nls_run.py mode=ve n=8
+17:01:40 done verify-disc-n8 rc=1 rss=0.71 :: 
+17:04:50 start verify-disc-n8 free=85% :: chen_nls_verify.py disc 8
+17:06:41 done verify-disc-n8 rc=0 rss=0.98 :: disc n=8 dofs=12999: e_bar_cr = 1.47358  vs plate 1.474 (-0.03%), Ritz 1.479 (-0.37%), M-S/Freund 1.381 (+6.70%)  eig below [5.045598218107796e-10, 0.0005072138517651772, 0.004408765986313078]
+17:08:31 done S-el-n8 rc=0 rss=1.15 :: S-el-n8 [el n=8 dofs=16713 418s] step1: W=+0.158187 step2: W=+1.333441 step3: W=+0.946262
+17:09:13 start S-ve-n16 free=84% :: chen_nls_run.py mode=ve n=16
+17:28:24 done S-ve-n8 rc=0 rss=1.18 :: S-ve-n8 [ve n=8 dofs=16713 1610s] step1: W=+0.174101 step2: W=+1.447256 step3: W=+1.070535
+17:28:35 start S-ve-n12 free=84% :: chen_nls_run.py mode=ve n=12
+17:29:10 done S-ve-n16 rc=killed :: stopped by me: S-ve-n8 step 1 = 0.1741 vs 05 linear 0.1284, VE path under investigation (scheduler stopped)
+17:29:10 done S-ve-n12 rc=killed :: same reason
+17:31:47 note S-ve-n8 (0.1741/1.4473/1.0705) invalid: sign error of the viscoelastic history stress in stress_form, found by step 1 against 05 (0.1284); fixed; files kept as bug-histsign-*; the killed S-ve-n12/n16 had the same bug
+17:31:47 start verify-tangent free=84% :: chen_nls_verify.py tangent
+17:31:47 start S-ve-n16 free=84% :: chen_nls_run.py mode=ve n=16
+17:31:51 done verify-tangent rc=0 rss=0.26 :: tangent pass True
+17:32:07 start S-ve-n12 free=84% :: chen_nls_run.py mode=ve n=12
+17:41:55 start S-el-n12 free=85% :: chen_nls_run.py mode=el n=12
+17:58:42 done S-el-n12 rc=0 rss=2.86 :: S-el-n12 [el n=12 dofs=38043 1006s] step1: W=+0.158181 step2: W=+1.333800 step3: W=+0.946343
+17:58:47 start S-el-n16 free=85% :: chen_nls_run.py mode=el n=16
+18:29:53 done S-el-n16 rc=0 rss=5.61 :: S-el-n16 [el n=16 dofs=68013 1865s] step1: W=+0.158179 step2: W=+1.334183 step3: W=+0.946496
+18:30:10 start C-ve-n12-c240 free=83% :: chen_nls_run.py mode=ve n=12 ncool=240
+18:34:34 done S-ve-n12 rc=0 rss=2.89 :: S-ve-n12 [ve n=12 dofs=38043 3746s] step1: W=+0.127495 step2: W=+1.189670 step3: W=+0.849233
+18:35:01 start C-el-n8-dT5 free=83% :: chen_nls_run.py mode=el n=8 dTmax=5
+18:47:01 done C-el-n8-dT5 rc=0 rss=1.15 :: C-el-n8-dT5 [el n=8 dofs=16713 720s] step1: W=+0.158187 step2: W=+1.333441 step3: W=+0.946262
+18:47:22 start C-el-n12-z2 free=83% :: chen_nls_run.py mode=el n=12 nel_mould=2
+19:03:23 note S-el-n24 and S-ve-n24 are started by the main session (not the scheduler) under amendment A1 (results/08-amendment-A1.md, the author 18:56: 16 GB per-solve budget for these two runs) and the author's 18:30 limits (6 workers, 36 GB summed, two runs above 8 GB at once, guard 44 GB); the agent's inbox messages saying so were not delivered mid-run. Estimates: S-el-n24 14.5 GB from EL peaks 1.15/2.86/5.61 GB at n=8/12/16; S-ve-n24 after S-ve-n16's peak. Do not stop them.
+19:03:26 start S-el-n24 free=82% :: chen_nls_run.py mode=el n=24
+19:16:38 done C-el-n12-z2 rc=0 rss=4.99 :: C-el-n12-z2 [el n=12 dofs=54951 1755s] step1: W=+0.158181 step2: W=+1.333795 step3: W=+0.946334
+19:27:08 done S-ve-n16 rc=0 rss=5.29 :: S-ve-n16 [ve n=16 dofs=68013 6920s] step1: W=+0.127494 step2: W=+1.190054 step3: W=+0.849391
+19:27:17 start L-el-n8-a1e-3 free=79% :: chen_nls_run.py mode=el n=8 alpha_scale=1e-3
+19:27:28 note S-ve-n24 estimate (main session, amendment A1): peak 14.5 GB (VE peaks 2.89 / 5.29 GB at n=12/16, observed exponent 2.1 gives 12.4 GB; 05's VE ratio n24/n16 2.75 gives 14.5 GB; the larger is used) <= 16 GB; wall 4.6 h (time ratio n16/n12 1.85, exponent 2.1), estimated end about 00:05 on 2026-11-28, before 05:00; running beside S-el-n24 (14.5) and C-ve-n12-c240 (3.5): estimated sum 32.5 GB <= 36
+19:27:30 start S-ve-n24 free=80% :: chen_nls_run.py mode=ve n=24
+19:27:47 start S-el-n12 free=80% :: chen_nls_run.py mode=el n=12
+19:28:07 start S-el-n16 free=80% :: chen_nls_run.py mode=el n=16
+19:28:33 note duplicate starts of S-el-n12 and S-el-n16 by my restarted scheduler (queue lines not marked) killed within 30 s; results files of the real runs untouched (json written only at the end; log/time files of those two rewritten)
+19:28:36 start L-el-n8-lin free=79% :: chen_nls_run.py mode=el n=8 alpha_scale=1e-3 linear=1
+19:28:43 done L-el-n8-lin rc=0 rss=0.50 :: L-el-n8-lin {'step1': 0.00015998, 'step2': 0.00175909, 'step3': 0.0011585}
+19:28:56 start L-ve-n8-a1e-3 free=79% :: chen_nls_run.py mode=ve n=8 alpha_scale=1e-3
+19:29:16 start L-ve-n8-lin free=80% :: chen_nls_run.py mode=ve n=8 alpha_scale=1e-3 linear=1
+19:29:32 note main session holds C-ve-n12-z2 and verify-disc-n16 in queue.txt until S-el-n24 is done: the scheduler counts the two external n=24 runs as 3 GB each, their estimates are 14.5 GB each, so with them running the true estimated sum must leave the scheduler's own runs <= 7 GB to stay within 36 GB. C-ve-n12-z2 comes back at 5.7 GB (C-el-n12-z2 measured 4.99 GB against 3.5, +43 %, 30 % rule). The S-el-n12/n16 json and npz are intact (records, stab, timings); only their .log/.time were overwritten (peaks 2.86 / 5.61 GB and times remain in this log).
+19:30:28 done L-ve-n8-lin rc=0 rss=0.84 :: L-ve-n8-lin {'step1': 0.00012844, 'step2': 0.0014922, 'step3': 0.00100554}
+19:30:36 start verify-disc-n12 free=74% :: chen_nls_verify.py disc 12
+19:31:06 done L-el-n8-a1e-3 rc=0 rss=1.20 :: L-el-n8-a1e-3 [el n=8 dofs=16713 229s] step1: W=+0.000160 step2: W=+0.001759 step3: W=+0.001159
+19:35:08 done verify-disc-n12 rc=0 rss=2.39 :: disc n=12 dofs=29589: e_bar_cr = 1.47214  vs plate 1.474 (-0.13%), Ritz 1.479 (-0.46%), M-S/Freund 1.381 (+6.60%)  eig below [1.187128545006038e-08, 0.0005023275429003215, 0.004376479477803785]
+19:48:04 done L-ve-n8-a1e-3 rc=0 rss=1.08 :: L-ve-n8-a1e-3 [ve n=8 dofs=16713 1148s] step1: W=+0.000128 step2: W=+0.001492 step3: W=+0.001006
+20:20:05 done C-ve-n12-c240 rc=0 rss=2.88 :: C-ve-n12-c240 [ve n=12 dofs=38043 6594s] step1: W=+0.127499 step2: W=+1.189748 step3: W=+0.849281
+20:20:12 done S-el-n24 rc=0 rss=14.66 :: S-el-n24 [el n=24 dofs=148635 4604s] step1: W=+0.158178 step2: W=+1.334610 step3: W=+0.946706
+20:20:12 note main session releases verify-disc-n16 at 4.0 GB (verify-disc-n12 measured 2.39 GB against 1.5, +59 %, 30 % rule); estimated sum with S-el-n24 and S-ve-n24 (14.5 each) 33 GB <= 36; C-ve-n12-z2 stays held until S-el-n24 is done
+20:20:31 start verify-disc-n16 free=70% :: chen_nls_verify.py disc 16
+20:20:31 note main session releases C-ve-n12-z2 at 5.7 GB (30 % rule, from C-el-n12-z2 4.99 GB against 3.5); S-el-n24 done, peak 14.66 GB against its 14.5 GB estimate (A1 budget 16 GB); estimated sum S-ve-n24 14.5 + verify-disc-n16 4.0 + C-ve-n12-z2 5.7 = 24.2 GB <= 36
+20:20:51 start C-ve-n12-z2 free=70% :: chen_nls_run.py mode=ve n=12 nel_mould=2
+20:29:39 done verify-disc-n16 rc=0 rss=3.55 :: disc n=16 dofs=52899: e_bar_cr = 1.47161  vs plate 1.474 (-0.16%), Ritz 1.479 (-0.50%), M-S/Freund 1.381 (+6.56%)  eig below [4.396618322249065e-09, 0.0005005118929831904, 0.004364921210818687]
+21:06:52 note run limits since 18:30 (the author): 6 workers, summed estimates <= 36 GB, free >= 30 %, guard cap 44 GB; amendment A1 (16 GB for n = 24 only); my scheduler restarted with these at 19:27
+21:57:16 done C-ve-n12-z2 rc=0 rss=5.23 :: C-ve-n12-z2 [ve n=12 dofs=54951 5784s] step1: W=+0.127495 step2: W=+1.189665 step3: W=+0.849224
+23:39:34 done S-ve-n24 rc=0 rss=15.08 :: S-ve-n24 [ve n=24 dofs=148635 15124s] step1: W=+0.127494 step2: W=+1.190499 step3: W=+0.849600
+01:50:35 start diag-eig-el-n8 free=75% :: chen_nls_diag.py eig (main session, 08 diagnosis)
+01:56:06 start diag-plate-el-h7.5 free=76% :: chen_nls_diag_plate.py (main session, 08 diagnosis; est 3.2 GB)
+01:57:24 done diag-eig-el-n8 rc=0 rss=1.40 :: see results/08/diag/eig-el-n8.json
+01:59:46 done diag-plate-el-h7.5 rc=0 rss=2.92 :: see results/08/diag/plate-el-h7.5.json

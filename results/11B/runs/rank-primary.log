@@ -1,0 +1,6 @@
+primary f0 16.395 l/h/m2; q_up order ['100', '150', '200', '250']; dT_s order ['100', '150', '200', '250']
+ 100 mm: q_up 109.86 W/m2 (10.99 W/m pipe), q_down 12.95, dT_s 2.939 K, dT_pitch 2.902 K, Ts mean 30.99 max 33.30 C, drop 6.48 K, L 50.0 m
+ 150 mm: q_up 97.28 W/m2 (14.59 W/m pipe), q_down 11.46, dT_s 4.314 K, dT_pitch 4.296 K, Ts mean 29.73 max 32.86 C, drop 5.74 K, L 33.3 m
+ 200 mm: q_up 84.72 W/m2 (16.94 W/m pipe), q_down 9.98, dT_s 5.849 K, dT_pitch 5.843 K, Ts mean 28.47 max 32.53 C, drop 5.00 K, L 25.0 m
+ 250 mm: q_up 73.75 W/m2 (18.44 W/m pipe), q_down 8.69, dT_s 7.240 K, dT_pitch 7.238 K, Ts mean 27.37 max 32.33 C, drop 4.35 K, L 20.0 m
+done primary 0s

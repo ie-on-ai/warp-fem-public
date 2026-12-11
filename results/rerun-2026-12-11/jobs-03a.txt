@@ -1,0 +1,14 @@
+03|timing-n12-TV1|3|4|c03n12|-|.venv/bin/python scripts/cheng_timing.py {out}/timing-n12-TV1.json aligned:12:1 TV1
+03|skfem-ref-n12|3|4|c03sk|-|../physicsnemo/.venv/bin/python scripts/cheng_skfem_reference.py 12 0.15 {out}/skfem-ref-n12.npz
+03|crosscheck-n12|3|4|c03n12|skfem-ref-n12|.venv/bin/python scripts/cheng_crosscheck.py 12 {out}/skfem-ref-n12.npz {out}/crosscheck-n12.json
+03|solver-roundoff-n12|3|4|c03n12|-|.venv/bin/python scripts/cheng_solver_roundoff.py 12
+03|staged-check|2|4|c03n12|-|.venv/bin/python scripts/cheng_staged_check.py {out}/staged-check.json
+03|poisson-edge|2|4|c03n12|-|.venv/bin/python scripts/cheng_poisson_edge.py
+03|check-field-grad|1|4|c03n12|-|.venv/bin/python scripts/check_field_grad.py
+03|gradients-n12-TV1|3|4|c03n12|timing-n12-TV1|.venv/bin/python scripts/cheng_gradients.py {out}/gradients-n12-TV1.json aligned:12:1 TV1
+03|gradients-n12-TV2|3|4|c03n12|timing-n12-TV1|.venv/bin/python scripts/cheng_gradients.py {out}/gradients-n12-TV2.json aligned:12:1 TV2
+03|gradients-n12-TV3|3|4|c03n12|timing-n12-TV1|.venv/bin/python scripts/cheng_gradients.py {out}/gradients-n12-TV3.json aligned:12:1 TV3
+03|struct-pitfall|3|4|c03n12|timing-n12-TV1|.venv/bin/python scripts/cheng_struct_pitfall.py
+03|calib-A|3|4|c03n12|timing-n12-TV1|.venv/bin/python scripts/cheng_calibrate.py {out}/calib-A.json A emc_cte,emc_E 0.7 1.3
+03|calib-B|3|4|c03n12|timing-n12-TV1|.venv/bin/python scripts/cheng_calibrate.py {out}/calib-B.json B emc_cte,emc_E 0.7 1.3
+03|valley-posthoc|2|4|c03n12|calib-A,calib-B|.venv/bin/python scripts/rerun_cheng_valley_posthoc.py {out}/valley-posthoc.json

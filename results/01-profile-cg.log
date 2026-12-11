@@ -1,0 +1,54 @@
+Warp 1.19.0 initialized:
+   CUDA not enabled in this build
+   Devices:
+     "cpu"      : "arm"
+   Kernel cache:
+     ~/Library/Caches/warp/1.19.0
+Module warp.fem.utils 72d338f load on device 'cpu' took 0.81 ms  (cached)
+Module warp.fem.geometry.quadmesh 1c06d69 load on device 'cpu' took 0.18 ms  (cached)
+Module warp.fem.geometry.quadmesh d8ca022 load on device 'cpu' took 0.16 ms  (cached)
+Module warp.fem.space.quadmesh_function_space ea4590f load on device 'cpu' took 0.14 ms  (cached)
+Module warp._src.fem.space.restriction.dyn.fill_element_node_indices_b6136a5f 204ff89 load on device 'cpu' took 0.20 ms  (cached)
+Module warp.fem.space.restriction c8c4e6f load on device 'cpu' took 0.14 ms  (cached)
+Module bilayer_timoshenko.stiffness_form_6765dff7 8da1330 load on device 'cpu' took 0.23 ms  (cached)
+Module warp._src.fem.field.virtual.dyn.dispatch_bilinear_kernel_fn_c8d330f8 f4e1376 load on device 'cpu' took 0.17 ms  (cached)
+Module _bsr_accumulate_triplet_values_89c51218 d2d3ccc load on device 'cpu' took 0.17 ms  (cached)
+nrow 3417 nnz blocks 52065
+Module make_bsr_mv_kernel__locals__bsr_mv_kernel_38b1241f b822d24 load on device 'cpu' took 4.86 ms  (cached)
+bsr_mv: 0.15 ms
+Module _bsr_get_diag_kernel_5fe2732f 44880c7 load on device 'cpu' took 0.63 ms  (cached)
+Module _extract_inverse_diagonal_blocked_5f616e6e cb25394 load on device 'cpu' took 0.45 ms  (cached)
+array_inner: 0.02 ms
+scipy csr matvec: 0.074 ms
+Module _create_tiled_dot_kernels__locals__block_dot_kernel_ade8352a 99b7d9c load on device 'cpu' took 0.56 ms  (cached)
+Module _create_tiled_dot_kernels__locals__block_sum_kernel_04a92477 a1f2e59 load on device 'cpu' took 0.51 ms  (cached)
+Module warp.optim.linear 547bb1a load on device 'cpu' took 0.21 ms  (cached)
+Module _diag_mv_kernel_55845888 ee2ff8f load on device 'cpu' took 0.38 ms  (cached)
+Module _create_update_condition_kernel__locals___update_condition_c7211a04 abd8ac4 load on device 'cpu' took 0.57 ms  (cached)
+Module warp.optim.linear 76458a7 load on device 'cpu' took 0.67 ms  (cached)
+Module warp.optim.linear a0cd0e6 load on device 'cpu' took 0.72 ms  (cached)
+cg check_every=0: 18.81 ms/iter, ret iters [400]
+cg check_every=10: 18.49 ms/iter, ret iters 400
+cg check_every=100: 17.37 ms/iter, ret iters 400
+         615977 function calls (609560 primitive calls) in 3.903 seconds
+
+   Ordered by: cumulative time
+   List reduced from 166 to 14 due to restriction <14>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    3.903    3.903 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1611(cg)
+        1    0.000    0.000    3.903    3.903 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1401(__call__)
+        1    0.000    0.000    3.903    3.903 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1510(_run)
+        1    0.000    0.000    3.885    3.885 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:2694(_run_capturable_loop)
+        1    0.000    0.000    3.885    3.885 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:2758(_run_solver_loop)
+      200    0.001    0.000    3.885    0.019 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1553(do_iteration)
+     1607    3.775    0.002    3.778    0.002 .venv/lib/python3.12/site-packages/warp/_src/context.py:11241(invoke)
+      402    0.002    0.000    3.775    0.009 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1082(compute)
+      804    0.001    0.000    3.742    0.005 .venv/lib/python3.12/site-packages/warp/_src/context.py:11664(launch)
+      201    0.000    0.000    2.531    0.013 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1542(update_rr_rz)
+      805    0.004    0.000    0.108    0.000 .venv/lib/python3.12/site-packages/warp/_src/context.py:11935(launch)
+      201    0.000    0.000    0.052    0.000 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:178(bsr_mv)
+      201    0.001    0.000    0.052    0.000 .venv/lib/python3.12/site-packages/warp/_src/sparse.py:5051(bsr_mv)
+      805    0.000    0.000    0.032    0.000 .venv/lib/python3.12/site-packages/warp/_src/context.py:1412(_add_normalized_overload)
+
+

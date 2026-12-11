@@ -1,0 +1,29 @@
+Warp 1.19.0 initialized:
+   CUDA not enabled in this build
+   Devices:
+     "cpu"      : "arm"
+   Kernel cache:
+     ~/Library/Caches/warp/1.19.0
+warp 1.19.0, device cpu
+Timoshenko kappa [plane_stress] = +7.137344e-04 1/mm
+Timoshenko kappa [plane_strain] = +9.392842e-04 1/mm
+Timoshenko kappa [biaxial] = +7.246544e-04 1/mm
+Module warp.fem.utils 72d338f load on device 'cpu' took 0.89 ms  (cached)
+Module warp.fem.geometry.quadmesh 1c06d69 load on device 'cpu' took 0.20 ms  (cached)
+Module warp.fem.geometry.quadmesh d8ca022 load on device 'cpu' took 0.19 ms  (cached)
+Module warp.fem.space.quadmesh_function_space ea4590f load on device 'cpu' took 0.19 ms  (cached)
+Module warp._src.fem.space.restriction.dyn.fill_element_node_indices_b6136a5f 204ff89 load on device 'cpu' took 0.23 ms  (cached)
+Module warp.fem.space.restriction c8c4e6f load on device 'cpu' took 0.13 ms  (cached)
+Module __main__.stiffness_form_8d6d57d0 e31f0e5 load on device 'cpu' took 0.33 ms  (cached)
+Module warp._src.fem.field.virtual.dyn.dispatch_bilinear_kernel_fn_c8d330f8 f4e1376 load on device 'cpu' took 0.21 ms  (cached)
+Module _bsr_accumulate_triplet_values_89c51218 d2d3ccc load on device 'cpu' took 0.15 ms  (cached)
+Module __main__.thermal_form_02beda3d f30dccd load on device 'cpu' took 0.28 ms  (cached)
+Module warp._src.fem.field.virtual.dyn.dispatch_linear_kernel_fn_eb9dfd00 6f1ed6e load on device 'cpu' took 0.29 ms  (cached)
+Module warp._src.fem.space.basis_space.dyn.fill_node_positions_5847afd3 1b664dc load on device 'cpu' took 0.23 ms  (cached)
+warm-up solve (incl. JIT compile or cache load): 0.12 s
+k=  1 nx=   5 cells=    10 dofs=    110 | kappa_bot=+7.133220e-04 err=-5.7790e-02% | top err=-6.5326e-02% | mid80 kappa=+7.127080e-04 | fit rms=4.97e-09 | w_peak/h=0.0445 | asm 0.00s direct 0.00s total 0.03s | res 1.8e-13 asym 7.2e-17
+k=  1 nx=  10 cells=    20 dofs=    210 | kappa_bot=+7.137341e-04 err=-4.4078e-05% | top err=+1.0593e-04% | mid80 kappa=+7.136292e-04 | fit rms=5.63e-09 | w_peak/h=0.0445 | asm 0.00s direct 0.00s total 0.00s | res 1.3e-13 asym 7.1e-17
+k=  1 nx=  25 cells=    50 dofs=    510 | kappa_bot=+7.137344e-04 err=+1.1942e-08% | top err=+3.0190e-08% | mid80 kappa=+7.137344e-04 | fit rms=3.40e-13 | w_peak/h=0.0446 | asm 0.00s direct 0.00s total 0.00s | res 1.2e-13 asym 7.9e-17
+k=  1 nx=  50 cells=   100 dofs=   1010 | kappa_bot=+7.137344e-04 err=-1.8607e-08% | top err=-1.8636e-08% | mid80 kappa=+7.137344e-04 | fit rms=7.54e-15 | w_peak/h=0.0445 | asm 0.00s direct 0.00s total 0.00s | res 1.6e-13 asym 9.4e-17
+k=  1 nx= 100 cells=   200 dofs=   2010 | kappa_bot=+7.137344e-04 err=-2.4219e-09% | top err=-2.4518e-09% | mid80 kappa=+7.137344e-04 | fit rms=1.20e-14 | w_peak/h=0.0445 | asm 0.00s direct 0.00s total 0.01s | res 3.3e-13 asym 1.1e-16
+process wall time (after imports): 0.19 s

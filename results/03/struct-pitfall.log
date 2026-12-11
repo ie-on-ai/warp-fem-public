@@ -1,0 +1,5 @@
+FD h=1e-3        emc_cte=-2.87324e+02 emc_E=-9.46455e+01 pp_cte=+4.46882e+01 pp_E=-6.12589e+00 sm_cte=+1.27789e+01 phi=+2.51626e+01 T_bond=+1.83707e+00
+snapshot=False run 0: max |AD-FD|/|FD| = 1.0e+00  emc_cte=-4.4e-11 emc_E=-6.8e-05 pp_cte=-2.9e-01 pp_E=+2.3e-01 sm_cte=+1.5e-01 phi=-2.0e-01 T_bond=-1.0e+00
+snapshot=False run 1: max |AD-FD|/|FD| = 1.0e+00  emc_cte=-4.4e-11 emc_E=-6.8e-05 pp_cte=-2.9e-01 pp_E=+2.3e-01 sm_cte=+1.5e-01 phi=-2.0e-01 T_bond=-1.0e+00
+snapshot=True  run 0: max |AD-FD|/|FD| = 2.7e-05  emc_cte=-4.4e-11 emc_E=-1.6e-07 pp_cte=-6.7e-08 pp_E=-2.5e-05 sm_cte=+9.5e-08 phi=-2.7e-05 T_bond=+1.2e-07
+snapshot=True  run 1: max |AD-FD|/|FD| = 2.7e-05  emc_cte=-4.4e-11 emc_E=-1.6e-07 pp_cte=-6.7e-08 pp_E=-2.5e-05 sm_cte=+9.5e-08 phi=-2.7e-05 T_bond=+1.2e-07

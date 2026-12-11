@@ -1,0 +1,4 @@
+TV1: ptp warp 102.042230 skfem 102.042246 rel -1.64e-07; W warp 102.042230 skfem 102.042246; max |du| 1.67e-05 um of 103.7
+TV2: ptp warp 87.361403 skfem 87.361420 rel -1.89e-07; W warp 87.361403 skfem 87.361420; max |du| 1.65e-05 um of 89.1
+TV3: ptp warp 74.754894 skfem 74.754912 rel -2.49e-07; W warp 74.754894 skfem 74.754912; max |du| 1.86e-05 um of 76.5
+CROSSCHECK worst rel ptp 2.49e-07 (accept 1e-05) -> PASS

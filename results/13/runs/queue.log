@@ -1,0 +1,24 @@
+11:37:05 start truth-n16-d0 free=80% :: est=8GB .venv/bin/python scripts/twin13_truth.py results/13/runs/truth-n16-d0.json 16 0
+11:39:32 done truth-n16-d0 rc=0 rss=7.36 :: design 0 (0.43, 0.2) T=150: W=+29.721530 ptp=36.564240 (47 s, rss 7.36 GB)
+11:39:37 start truth-n16-d123 free=80% :: est=8GB .venv/bin/python scripts/twin13_truth.py results/13/runs/truth-n16-d123.json 16 1,2,3
+11:39:37 start truth-n16-d456 free=80% :: est=8GB .venv/bin/python scripts/twin13_truth.py results/13/runs/truth-n16-d456.json 16 4,5,6
+11:46:39 done truth-n16-d123 rc=0 rss=7.56 :: design 3 (0.4, 0.2) T=150: W=+34.212974 ptp=40.603953 (48 s, rss 7.56 GB)
+11:46:43 done truth-n16-d456 rc=0 rss=7.55 :: design 6 (0.45, 0.225) T=150: W=+27.055409 ptp=34.078987 (48 s, rss 7.55 GB)
+11:46:45 start truth-n16-d9 free=81% :: est=8GB .venv/bin/python scripts/twin13_truth.py results/13/runs/truth-n16-d9.json 16 9
+11:46:45 start truth-n16-d78 free=81% :: est=8GB .venv/bin/python scripts/twin13_truth.py results/13/runs/truth-n16-d78.json 16 7,8
+11:49:13 done truth-n16-d9 rc=0 rss=7.45 :: design 9 (0.465, 0.16) T=150: W=+23.177937 ptp=31.199576 (48 s, rss 7.45 GB)
+11:51:28 done truth-n16-d78 rc=0 rss=7.36 :: design 8 (0.48, 0.225) T=150: W=+23.241026 ptp=30.680611 (45 s, rss 7.36 GB)
+11:53:29 start zshift-n8-nz2 free=81% :: est=3GB .venv/bin/python scripts/twin13_zshift.py results/13/runs/zshift-n8-nz2.json 8 2
+11:54:05 done zshift-n8-nz2 rc=0 rss=2.78 :: N=8 nz=2 dofs=42483 T=150: W=+30.962648 ptp=36.962357 (12 s, rss 2.78 GB)
+11:54:13 start strat13-rand free=81% :: est=0.3GB .venv/bin/python scripts/twin13_strategies.py results/13/runs/strat13-rand.json rand 1.0 1.0
+11:54:13 start strat13-seq free=81% :: est=0.3GB .venv/bin/python scripts/twin13_strategies.py results/13/runs/strat13-seq.json seq 1.0 1.0
+11:54:13 start strat13-all free=81% :: est=0.3GB .venv/bin/python scripts/twin13_strategies.py results/13/runs/strat13-all.json all 1.0 1.0
+11:54:13 start s2-all free=81% :: est=0.3GB .venv/bin/python scripts/twin13_strategies.py results/13/runs/s2-all.json all 2.0 1.0
+11:54:13 start s2-seq free=81% :: est=0.3GB .venv/bin/python scripts/twin13_strategies.py results/13/runs/s2-seq.json seq 2.0 1.0
+11:54:13 start s2-rand free=81% :: est=0.3GB .venv/bin/python scripts/twin13_strategies.py results/13/runs/s2-rand.json rand 2.0 1.0
+11:54:13 done strat13-all rc=0 rss=0.07 :: all: sigma=1.0 tolscale=1.0 median 27.0 q25 27.0 q75 27.0 min 27 max 28 not-reached(28) 1/100 (0 s)
+11:54:13 done s2-all rc=0 rss=0.07 :: all: sigma=2.0 tolscale=1.0 median 27.0 q25 27.0 q75 27.0 min 27 max 28 not-reached(28) 13/100 (0 s)
+11:54:16 done s2-rand rc=0 rss=0.07 :: rand: sigma=2.0 tolscale=1.0 median 14.0 q25 7.0 q75 22.0 min 3 max 28 not-reached(28) 13/100 (3 s)
+11:54:16 done s2-seq rc=0 rss=0.07 :: seq: sigma=2.0 tolscale=1.0 median 6.0 q25 4.0 q75 15.0 min 3 max 28 not-reached(28) 13/100 (3 s)
+11:54:16 done strat13-seq rc=0 rss=0.07 :: seq: sigma=1.0 tolscale=1.0 median 3.0 q25 3.0 q75 4.2 min 3 max 28 not-reached(28) 1/100 (3 s)
+11:54:17 done strat13-rand rc=0 rss=0.07 :: rand: sigma=1.0 tolscale=1.0 median 6.0 q25 4.0 q75 10.2 min 3 max 28 not-reached(28) 1/100 (3 s)

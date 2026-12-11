@@ -1,0 +1,11 @@
+Rtop 0.0800 model 75.481 kWh measured 71.547 kWh ratio 1.0550
+Rtop 0.1700 model 64.810 kWh measured 71.547 kWh ratio 0.9058
+Rtop 0.1000 model 72.636 kWh measured 71.547 kWh ratio 1.0152
+Rtop 0.0800 model 75.481 kWh measured 71.547 kWh ratio 1.0550
+Rtop 0.1700 model 64.810 kWh measured 71.547 kWh ratio 0.9058
+Rtop 0.1132 model 70.943 kWh measured 71.547 kWh ratio 0.9916
+Rtop 0.1088 model 71.496 kWh measured 71.547 kWh ratio 0.9993
+Rtop 0.1084 model 71.547 kWh measured 71.547 kWh ratio 1.0000
+Rtop 0.1084 model 71.546 kWh measured 71.547 kWh ratio 1.0000
+Rtop 0.1084 model 71.547 kWh measured 71.547 kWh ratio 1.0000
+done calibration Rtop=0.1084 flag=interior physical=True check ratio primary 1.0152 fitted 1.0000

@@ -1,0 +1,12 @@
+max |d log lambda| printed vs linear over 25-175 C: 18.457546564502024
+PASS relaxation at 147 C, worst of 57 times             got +1.0000000000e+00 ref +1.0000000000e+00 rel 2.22e-14 (tol 1e-09)
+PASS relaxation at 107 C, worst of 57 times             got +1.0000000000e+00 ref +1.0000000000e+00 rel 2.22e-14 (tol 1e-09)
+cooling n =   15: end error 2.414e-02 (sigma 22.2208 MPa, closed form 22.7704)
+cooling n =   30: end error 7.615e-03 (sigma 22.5970 MPa, closed form 22.7704)
+cooling n =   60: end error 2.041e-03 (sigma 22.7239 MPa, closed form 22.7704)
+cooling n =  120: end error 5.219e-04 (sigma 22.7585 MPa, closed form 22.7704)
+cooling n =  240: end error 1.312e-04 (sigma 22.7674 MPa, closed form 22.7704)
+observed order: [1.664362078146253, 1.89939789511349, 1.9675707864868401, 1.9916428884621282]
+PASS cooling end error at 120 steps                     got +1.0005218799e+00 ref +1.0000000000e+00 rel 5.22e-04 (tol 0.001)
+PASS observed order (last pair) >= 1.8                  got +1.0000000000e+00 ref +1.0000000000e+00 rel 0.00e+00 (tol 1e-12)
+block: ALL PASS (4 checks)

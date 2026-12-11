@@ -1,0 +1,4 @@
+design 0 done; max |dW| so far 2.212e-03 um
+design 5 done; max |dW| so far 5.685e-03 um
+design 9 done; max |dW| so far 5.685e-03 um
+EMULATOR CHECK max|dW| 5.685e-03 um (rms 2.27e-03); Jacobian column rel err [1.50e-05 8.36e-04 4.31e-07 1.50e-05] -> PASS

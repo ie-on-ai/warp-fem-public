@@ -1,0 +1,1 @@
+P-whole h=25.0 nzg=1 deg=2 thin_et=1.0 {} dofs 51975 45.9 s (factor 32.2 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.7 D +2849.5 um (w/h 2.49) | step3: L +2709.6 S +3688.1 D +6397.7 um (w/h 5.60) | step4: L +3937.7 S +5359.8 D +9297.5 um (w/h 8.14) | step5: L +5215.7 S +7099.2 D +12314.9 um (w/h 10.78)

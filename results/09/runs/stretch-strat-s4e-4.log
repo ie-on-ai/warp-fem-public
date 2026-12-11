@@ -1,0 +1,6 @@
+seq: sigma=1.0 tolscale=1.0 median 3.0 q25 3.0 q75 6.0 min 3 max 28 not-reached(28) 7/100 (3 s)
+rand: sigma=1.0 tolscale=1.0 median 7.0 q25 4.0 q75 15.0 min 3 max 28 not-reached(28) 7/100 (4 s)
+all: sigma=1.0 tolscale=1.0 median 27.0 q25 27.0 q75 27.0 min 27 max 28 not-reached(28) 7/100 (0 s)
+s2=0.0004 seq: counts median 3.0 IQR 3.0-6.0 not reached 7/100; k=27 error median [ 2.1243e-02 -5.2400e-02  1.2460e+00 -5.0152e-05] (tol [5.0e-02 1.1e-01 9.0e+00 2.1e-04]); chi2 flagged at k=27 2/100; at the count step (dof>0 only) 2/31
+s2=0.0004 rand: counts median 7.0 IQR 4.0-15.0 not reached 7/100; k=27 error median [ 2.1243e-02 -5.2400e-02  1.2460e+00 -5.0152e-05] (tol [5.0e-02 1.1e-01 9.0e+00 2.1e-04]); chi2 flagged at k=27 2/100; at the count step (dof>0 only) 4/74
+s2=0.0004 all: counts median 27.0 IQR 27.0-27.0 not reached 7/100; k=27 error median [ 2.1243e-02 -5.2400e-02  1.2460e+00 -5.0152e-05] (tol [5.0e-02 1.1e-01 9.0e+00 2.1e-04]); chi2 flagged at k=27 2/100; at the count step (dof>0 only) 2/100

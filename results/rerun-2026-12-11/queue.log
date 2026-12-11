@@ -1,0 +1,453 @@
+13:28:36 start run-diffusion free=83% est=1.0GB workers=1 :: .venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_diffusion.py --headless --device cpu --resolution 50 --degree 2
+13:28:36 start run-mixed-elast free=83% est=1.0GB workers=2 :: .venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_mixed_elasticity.py --headless --device cpu --resolution 25 --degree 2 --quiet
+13:28:36 start run-contact-2 free=83% est=1.0GB workers=3 :: .venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_nonconforming_contact.py --headless --device cpu --resolution 32 --num-steps 2
+13:28:51 done run-diffusion rc=0 rss=0.13GB est=1.0GB wall=15s :: cg: terminated after 70 iterations with error = 	 0.006426174012224164 (OK)
+13:28:51 start run-diffusion-warm free=83% est=1.0GB workers=3 :: .venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_diffusion.py --headless --device cpu --resolution 50 --degree 2
+13:29:06 done run-diffusion-warm rc=0 rss=0.13GB est=1.0GB wall=15s :: cg: terminated after 70 iterations with error = 	 0.006426174012224164 (OK)
+13:29:06 start sketch-thermal-rhs free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/sketch_thermal_rhs.py
+13:29:21 done run-mixed-elast rc=0 rss=0.14GB est=1.0GB wall=45s :: Area gain: 1.0063642945908773  (using Poisson ratio=0.9900000000237227)
+13:29:21 done sketch-thermal-rhs rc=0 rss=0.11GB est=1.0GB wall=15s :: K (2754, 2754) nnz blocks 25920 | f norm 0.5190760493278503
+13:29:21 start run-mixed-elast-warm free=83% est=1.0GB workers=2 :: .venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_mixed_elasticity.py --headless --device cpu --resolution 25 --degree 2 --quiet
+13:29:21 start 01-main-ps-q2 free=83% est=2.0GB workers=3 :: .venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4,8,16 --nx-per-k 25 --degree 2 --model plane_stress --cg-max-k 4 --kernel-cache results-rerun/01/warp-cache-cold --out results-rerun/01/01-main-ps-q2.json
+13:29:36 done run-contact-2 rc=0 rss=0.15GB est=1.0GB wall=60s :: Step 1
+13:29:36 start run-contact-5 free=83% est=1.0GB workers=3 :: .venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_nonconforming_contact.py --headless --device cpu --resolution 32 --num-steps 5
+13:30:06 done run-mixed-elast-warm rc=0 rss=0.14GB est=1.0GB wall=45s :: Area gain: 1.0063642945908773  (using Poisson ratio=0.9900000000237227)
+13:30:06 start 01-check-roundoff free=83% est=2.0GB workers=3 :: .venv/bin/python scripts/check_roundoff.py
+13:30:21 done 01-check-roundoff rc=0 rss=0.69GB est=2.0GB wall=15s ::    diag(K) max/min 8.2e+01, condest(Kf) 4.6e+09
+13:30:21 start 01-profile-cg free=83% est=2.0GB workers=3 :: .venv/bin/python scripts/profile_cg.py
+13:30:36 done 01-main-ps-q2 rc=0 rss=0.80GB est=2.0GB wall=75s :: process wall time (after imports): 63.27 s
+13:30:36 start 01-plane-strain-q2 free=83% est=2.0GB workers=3 :: .venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4,8,16 --degree 2 --model plane_strain --no-cg --out results-rerun/01/01-plane-strain-q2.json
+13:30:51 done 01-profile-cg rc=0 rss=0.14GB est=2.0GB wall=30s ::       805    0.000    0.000    0.032    0.000 .venv/lib/python3.12/site-packages/warp/_src/context.py:1412(_add_normalized_overload)
+13:30:51 done 01-plane-strain-q2 rc=0 rss=0.75GB est=2.0GB wall=15s :: process wall time (after imports): 1.34 s
+13:30:51 start 01-q1-locking free=83% est=2.0GB workers=2 :: .venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4,8,16,32 --degree 1 --model plane_stress --no-cg --out results-rerun/01/01-q1-locking.json
+13:30:51 start 01-q1-sweep-length free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/bilayer_timoshenko.py --levels 1,1,1,1,1 --nx 5,10,25,50,100 --degree 1 --model plane_stress --no-cg --out results-rerun/01/01-q1-sweep-length.json
+13:31:06 done 01-q1-locking rc=0 rss=0.68GB est=2.0GB wall=15s :: process wall time (after imports): 0.90 s
+13:31:06 done 01-q1-sweep-length rc=0 rss=0.14GB est=1.0GB wall=15s :: process wall time (after imports): 0.08 s
+13:31:06 start 01-q1-sweep-thickness free=83% est=1.0GB workers=2 :: .venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4,8 --nx 50,50,50,50 --degree 1 --model plane_stress --no-cg --out results-rerun/01/01-q1-sweep-thickness.json
+13:31:06 start 01-q2-nonaligned free=83% est=2.0GB workers=3 :: .venv/bin/python scripts/bilayer_timoshenko.py --levels 3,5,9,17,33 --nx 25,50,100,200,400 --degree 2 --model plane_stress --no-cg --uniform --out results-rerun/01/01-q2-nonaligned.json
+13:31:21 done 01-q1-sweep-thickness rc=0 rss=0.14GB est=1.0GB wall=15s :: process wall time (after imports): 0.07 s
+13:31:21 done 01-q2-nonaligned rc=0 rss=0.76GB est=2.0GB wall=15s :: process wall time (after imports): 1.51 s
+13:31:21 start 01-q2-sweep-length free=83% est=1.0GB workers=2 :: .venv/bin/python scripts/bilayer_timoshenko.py --levels 1,1,1,1,1 --nx 5,10,25,50,100 --degree 2 --model plane_stress --no-cg --out results-rerun/01/01-q2-sweep-length.json
+13:31:21 start 01-q2-sweep-thickness free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4,8 --nx 50,50,50,50 --degree 2 --model plane_stress --no-cg --out results-rerun/01/01-q2-sweep-thickness.json
+13:31:36 done 01-q2-sweep-length rc=0 rss=0.14GB est=1.0GB wall=15s :: process wall time (after imports): 0.19 s
+13:31:36 done 01-q2-sweep-thickness rc=0 rss=0.17GB est=1.0GB wall=15s :: process wall time (after imports): 0.32 s
+13:31:36 start 01-thin free=83% est=2.0GB workers=2 :: .venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4 --nx 250,500,1000 --degree 2 --model plane_stress --thin 0.1 --no-cg --out results-rerun/01/01-thin.json
+13:31:36 start 01-check-fp64-literals free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/check_fp64_literals.py
+13:31:51 done 01-thin rc=0 rss=0.38GB est=2.0GB wall=15s :: process wall time (after imports): 0.81 s
+13:31:51 done 01-check-fp64-literals rc=0 rss=0.08GB est=1.0GB wall=15s :: wp.float64(2.0) * float64: OK [0.5]
+13:31:51 start 02-main free=83% est=2.0GB workers=2 :: .venv/bin/python scripts/bilayer_gradients.py --levels 1,2,3,4,5 --fd-steps 1e-3,1e-5 --cg-level1 --newton-level 3 --out results-rerun/02/02-main.json
+13:31:51 start 02-check-log-quiet-none free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/check_log_quiet.py none
+13:32:06 done 02-check-log-quiet-none rc=0 rss=0.08GB est=1.0GB wall=15s :: Module __main__ 668b91a load on device 'cpu' took 3.61 ms  (cached)
+13:32:06 start 02-check-log-quiet-quiet free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/check_log_quiet.py quiet
+13:32:21 done 02-check-log-quiet-quiet rc=0 rss=0.08GB est=1.0GB wall=15s :: Module __main__ 668b91a load on device 'cpu' took 0.82 ms  (cached)
+13:32:21 start 02-check-log-quiet-log free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/check_log_quiet.py log
+13:32:36 done 02-check-log-quiet-log rc=0 rss=0.08GB est=1.0GB wall=15s :: 
+13:32:51 done run-contact-5 rc=0 rss=0.16GB est=1.0GB wall=195s :: Step 4
+13:33:36 done 02-main rc=0 rss=0.88GB est=2.0GB wall=105s ::    final t_EMC - exact root = +1.512e-10 mm
+13:33:36 start 02-fd-step-sweep free=83% est=2.0GB workers=1 :: .venv/bin/python scripts/bilayer_gradients.py --levels 2,3 --fd-steps 1e-2,1e-3,1e-4,1e-5,1e-6,1e-7 --out results-rerun/02/02-fd-step-sweep.json
+13:33:36 start 02-cold-compile free=83% est=2.0GB workers=2 :: .venv/bin/python scripts/bilayer_gradients.py --levels 1 --kernel-cache results-rerun/02/warp-cache-cold2 --out results-rerun/02/02-cold-compile.json
+13:33:36 start 02-cg-adjoint-timing free=83% est=2.0GB workers=3 :: .venv/bin/python scripts/time_cg_adjoint.py
+13:33:51 done 02-fd-step-sweep rc=0 rss=0.22GB est=2.0GB wall=15s ::    final t_EMC - exact root = +1.512e-10 mm
+13:34:06 done 02-cold-compile rc=0 rss=0.27GB est=2.0GB wall=30s ::    final t_EMC - exact root = +1.512e-10 mm
+13:34:06 done 02-cg-adjoint-timing rc=0 rss=0.17GB est=2.0GB wall=30s :: run 2: fwd 2.651 s (700 it), adj 2.558 s (700 it), backward kernels 0.0010 s, kappa +7.137344208785e-04
+13:34:21 sched jobs-00-02.txt finished; failed=[]
+13:34:27 start timing-n12-TV1 free=83% est=3.0GB workers=1 :: .venv/bin/python scripts/cheng_timing.py results-rerun/03/timing-n12-TV1.json aligned:12:1 TV1
+13:34:27 start skfem-ref-n12 free=83% est=3.0GB workers=2 :: ../physicsnemo/.venv/bin/python scripts/cheng_skfem_reference.py 12 0.15 results-rerun/03/skfem-ref-n12.npz
+13:34:27 start solver-roundoff-n12 free=83% est=3.0GB workers=3 :: .venv/bin/python scripts/cheng_solver_roundoff.py 12
+13:38:28 done solver-roundoff-n12 rc=0 rss=9.65GB est=3.0GB wall=240s :: {"stage": "S4", "symmetric_mmd": 102.04222975545461, "default_colamd": 102.0422310204383, "rel": -1.2396668201206473e-08, "rel_residual": [1.1250066365075508e-12, 1.5641046519510356e-12]}
+13:38:28 note solver-roundoff-n12 peak 9.6 GB exceeds estimate by >30 %; family c03n12 estimates x3.22
+13:40:43 done skfem-ref-n12 rc=0 rss=12.79GB est=3.0GB wall=375s :: {"tv": "TV3", "rounded": {"S0": 25.1, "S0_corner": -25.1, "S1": 3.5, "S1_corner": 3.5, "S2": 386.2, "S2_corner": -386.2, "S3": 83.7, "S3_corner": -83.7, "S4": 74.8, "S4_corner": -74.8}, "wall_s": 85.4
+13:40:43 note skfem-ref-n12 peak 12.8 GB exceeds estimate by >30 %; family c03sk estimates x4.26
+13:42:28 done timing-n12-TV1 rc=0 rss=3.78GB est=3.0GB wall=480s :: }
+13:42:28 start crosscheck-n12 free=78% est=9.6GB workers=1 :: .venv/bin/python scripts/cheng_crosscheck.py 12 results-rerun/03/skfem-ref-n12.npz results-rerun/03/crosscheck-n12.json
+13:45:58 done crosscheck-n12 rc=0 rss=5.76GB est=3.0GB wall=210s :: {"tv": "TV3", "mode": "exact", "S0": [25.107441, 25.107456, "-5.91e-07", "maxdu 1.48e-05 um"], "S1": [3.456753, 3.456756, "-9.80e-07", "maxdu 3.39e-06 um"], "S2": [386.182972, 386.183004, "-8.34e-08",
+13:45:58 note crosscheck-n12 peak 5.8 GB exceeds estimate by >30 %; family c03n12 estimates x1.92
+13:45:58 start staged-check free=79% est=6.4GB workers=1 :: .venv/bin/python scripts/cheng_staged_check.py results-rerun/03/staged-check.json
+13:45:58 start poisson-edge free=79% est=6.4GB workers=2 :: .venv/bin/python scripts/cheng_poisson_edge.py
+13:45:58 start check-field-grad free=79% est=3.2GB workers=3 :: .venv/bin/python scripts/check_field_grad.py
+13:46:13 done poisson-edge rc=0 rss=0.83GB est=2.0GB wall=15s :: nu_a=0.2 nu_b=0.28 n=12 lx=7.5 nz=3 fit<=0.5: kappa fem +1.17842089e-03 closed +1.17780985e-03 rel +5.19e-04
+13:46:13 done check-field-grad rc=0 rss=0.14GB est=1.0GB wall=15s :: u grad rel err vs -K^T lam: 7.703159656824193e-16
+13:46:43 done staged-check rc=0 rss=2.89GB est=2.0GB wall=45s ::    n=24 nz=1 B: kappa fit (inner quarter) +2.3005041089e-03 vs closed +2.2951124975e-03 rel +2.35e-03 | W corner  129.9133 um vs closed  129.1001 um rel +6.30e-03 | fit rms 9.5e-04 um
+13:46:43 note staged-check peak 2.9 GB exceeds estimate by >30 %; family c03n12 estimates x1.45
+13:46:43 start gradients-n12-TV1 free=79% est=9.6GB workers=1 :: .venv/bin/python scripts/cheng_gradients.py results-rerun/03/gradients-n12-TV1.json aligned:12:1 TV1
+13:55:13 done gradients-n12-TV1 rc=0 rss=3.72GB est=3.0GB wall=510s ::    T_bond    +1.76519830e+00  +1.76519687e+00  +8.1e-07  +1.76519799e+00  +1.8e-07    +3.6539
+13:55:13 start gradients-n12-TV2 free=79% est=9.6GB workers=1 :: .venv/bin/python scripts/cheng_gradients.py results-rerun/03/gradients-n12-TV2.json aligned:12:1 TV2
+14:04:13 done gradients-n12-TV2 rc=0 rss=3.71GB est=3.0GB wall=540s ::    T_bond    +1.76427241e+00  +1.76427101e+00  +8.0e-07  +1.76427220e+00  +1.2e-07    +4.2885
+14:04:13 start gradients-n12-TV3 free=80% est=9.6GB workers=1 :: .venv/bin/python scripts/cheng_gradients.py results-rerun/03/gradients-n12-TV3.json aligned:12:1 TV3
+14:13:13 done gradients-n12-TV3 rc=0 rss=3.83GB est=3.0GB wall=540s ::    T_bond    +1.92724776e+00  +1.92724612e+00  +8.5e-07  +1.92724761e+00  +8.1e-08    +5.5236
+14:13:13 start struct-pitfall free=79% est=9.6GB workers=1 :: .venv/bin/python scripts/cheng_struct_pitfall.py
+14:13:28 done struct-pitfall rc=0 rss=0.32GB est=3.0GB wall=15s :: snapshot=True  run 1: max |AD-FD|/|FD| = 2.7e-05  emc_cte=-4.4e-11 emc_E=-1.6e-07 pp_cte=-6.7e-08 pp_E=-2.5e-05 sm_cte=+9.5e-08 phi=-2.7e-05 T_bond=+1.2e-07
+14:13:28 start calib-A free=79% est=9.6GB workers=1 :: .venv/bin/python scripts/cheng_calibrate.py results-rerun/03/calib-A.json A emc_cte,emc_E 0.7 1.3
+14:15:39 start probe-n8 free=79% est=2.0GB workers=1 :: .venv/bin/python scripts/cheng_mesh_study.py results-rerun/03/probe-n8.json TV1 aligned:8:1
+14:15:54 done probe-n8 rc=0 rss=1.63GB est=2.0GB wall=15s :: {"spec": "aligned:8:1", "dofs": 21675, "W": 93.6179, "stages": {"S0": 25.109, "S1": 3.4553, "S2": 343.6713, "S3": 73.5139, "S4": 93.6179}, "s": 7.7, "factor_s": 4.2}
+14:15:54 start probe-n16 free=79% est=6.0GB workers=1 :: .venv/bin/python scripts/cheng_mesh_study.py results-rerun/03/probe-n16.json TV1 aligned:16:1
+14:17:24 done probe-n16 rc=0 rss=10.70GB est=6.0GB wall=90s :: {"spec": "aligned:16:1", "dofs": 81675, "W": 92.3093, "stages": {"S0": 25.111, "S1": 3.4602, "S2": 340.0696, "S3": 72.3362, "S4": 92.3093}, "s": 77.8, "factor_s": 64.8}
+14:17:24 note probe-n16 peak 10.7 GB exceeds estimate by >30 %; family c03p estimates x1.78
+14:17:39 sched jobs-03probe.txt finished; failed=[]
+14:25:13 done calib-A rc=0 rss=3.71GB est=3.0GB wall=705s :: }
+14:25:13 start calib-B free=79% est=9.6GB workers=1 :: .venv/bin/python scripts/cheng_calibrate.py results-rerun/03/calib-B.json B emc_cte,emc_E 0.7 1.3
+14:37:44 done calib-B rc=0 rss=3.83GB est=3.0GB wall=750s :: }
+14:37:44 start valley-posthoc free=79% est=6.4GB workers=1 :: .venv/bin/python scripts/rerun_cheng_valley_posthoc.py results-rerun/03/valley-posthoc.json
+14:39:29 done valley-posthoc rc=0 rss=3.78GB est=2.0GB wall=105s :: B {"eval": "final", "x": [1.030284260848494, 1.299999999999995], "fit_ssr_um2": 44.005067117936726, "hold_W": 59.359306002984724, "hold_error_um": 9.959306002984725}
+14:39:29 note valley-posthoc peak 3.8 GB exceeds estimate by >30 %; family c03n12 estimates x1.89
+14:39:44 sched jobs-03a.txt finished; failed=[]
+14:39:45 start nl-q-h5 free=79% est=6.5GB workers=1 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-q-h5.json h=5 supports=1 supsteps=5 eig=0
+14:39:45 start nl-q-h10 free=79% est=2.0GB workers=2 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-q-h10.json h=10 supports=1 save=results-rerun/06/nl-q-h10.npz
+14:39:45 start 02-fd-step-sweep-b free=79% est=2.0GB workers=3 :: .venv/bin/python scripts/bilayer_gradients.py --levels 2,3 --fd-steps 1e-2,1e-3,1e-4,1e-5,1e-6,1e-7 --fd-params alpha_EMC,E_EMC,dT,t_EMC --out results-rerun/02/02-fd-step-sweep-b.json
+14:40:00 done 02-fd-step-sweep-b rc=0 rss=0.20GB est=2.0GB wall=15s ::    final t_EMC - exact root = +1.512e-10 mm
+14:40:00 start 02-cold-compile-b free=80% est=2.0GB workers=3 :: .venv/bin/python scripts/bilayer_gradients.py --levels 1 --fd-params dT --kernel-cache results-rerun/02/warp-cache-cold3 --out results-rerun/02/02-cold-compile-b.json
+14:40:15 done 02-cold-compile-b rc=0 rss=0.25GB est=2.0GB wall=15s ::    final t_EMC - exact root = +1.512e-10 mm
+14:40:15 start cheng-export-render free=80% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_cheng_export_render.py
+14:41:00 done cheng-export-render rc=0 rss=4.90GB est=3.0GB wall=45s :: results-rerun/03/viz/cheng-field.npz (2006, 3) 2576 [{"name": "S0", "T": 25.0, "W": 25.10779836848648}, {"name": "S1", "T": 217.0, "W": 3.4567389148016563}
+14:41:00 note cheng-export-render peak 4.9 GB exceeds estimate by >30 %; family c03e estimates x1.63
+14:41:00 start ve-verify free=80% est=1.0GB workers=3 :: .venv/bin/python scripts/chen_ve_verify.py results-rerun/05/ve-verify.json
+14:41:15 done ve-verify rc=0 rss=0.14GB est=1.0GB wall=15s :: pi observed order: [1.932521556212918, 1.9542252449115725, 1.9542533513511524, 1.949949948522386]
+14:41:15 start smoke-check-n4 free=79% est=1.0GB workers=3 :: .venv/bin/python scripts/chen_staged_check.py results-rerun/05/smoke-check-n4.json 4
+14:41:31 done smoke-check-n4 rc=0 rss=0.22GB est=1.0GB wall=15s :: {"nu": "native", "phi": "0.000000e+00", "n": 4, "record": "step3", "kappa_fem": "-1.581221e-04", "kappa_cf": "-1.581179e-04", "rel_err_kappa": "2.652526e-05", "W_edge_fem": "1.778787e+00", "W_cf": "1.
+14:41:31 start check-n8 free=80% est=1.5GB workers=3 :: .venv/bin/python scripts/chen_staged_check.py results-rerun/05/check-n8.json 8
+14:42:01 done check-n8 rc=0 rss=0.54GB est=1.5GB wall=30s :: {"nu": "native", "phi": "0.000000e+00", "n": 8, "record": "step3", "kappa_fem": "-1.581219e-04", "kappa_cf": "-1.581179e-04", "rel_err_kappa": "2.478030e-05", "W_edge_fem": "1.778797e+00", "W_cf": "1.
+14:42:01 start check-n12 free=80% est=2.0GB workers=3 :: .venv/bin/python scripts/chen_staged_check.py results-rerun/05/check-n12.json 12
+14:43:16 done check-n12 rc=0 rss=1.12GB est=2.0GB wall=75s :: {"nu": "native", "phi": "0.000000e+00", "n": 12, "record": "step3", "kappa_fem": "-1.581219e-04", "kappa_cf": "-1.581179e-04", "rel_err_kappa": "2.532177e-05", "W_edge_fem": "1.778810e+00", "W_cf": "1
+14:43:16 start timing-n12 free=80% est=3.0GB workers=3 :: .venv/bin/python scripts/chen_timing.py results-rerun/05/timing-n12.json 12 60
+14:45:31 done timing-n12 rc=0 rss=2.11GB est=3.0GB wall=135s :: {"n": 12, "n_cool": 60, "dofs": 38043, "nqp": 120960, "setup_s": 0.06909633288159966, "run_s": 129.16726429201663, "timings": {"assemble": 33.37447483302094, "factor": 36.34846508363262, "solve": 45.1
+14:45:31 start patch-h3 free=77% est=3.5GB workers=3 :: .venv/bin/python scripts/chen_patch_check.py results-rerun/05/patch-h3.json 3
+14:47:16 done patch-h3 rc=0 rss=2.64GB est=3.5GB wall=105s :: {"pi_hot/centre_pkg": 1.0000026364878973, "pi_hot/whole": 0.9999974795079066, "step1/centre_pkg": 1.0000001568504575, "step1/whole": 0.9999998574956123, "mould_hot/centre_pkg": 1.0000025600640539, "mo
+14:47:16 start patch-h2 free=80% est=3.5GB workers=3 :: .venv/bin/python scripts/chen_patch_check.py results-rerun/05/patch-h2.json 2
+14:49:01 done patch-h2 rc=0 rss=2.65GB est=3.5GB wall=105s :: {"pi_hot/centre_pkg": 1.0000026364878973, "pi_hot/whole": 0.9999974795079066, "step1/centre_pkg": 1.0000001568504575, "step1/whole": 0.9999998574956123, "mould_hot/centre_pkg": 1.0000025600640539, "mo
+14:49:01 start patch-h1.5 free=80% est=6.0GB workers=3 :: .venv/bin/python scripts/chen_patch_check.py results-rerun/05/patch-h1.5.json 1.5
+14:52:31 done patch-h1.5 rc=0 rss=4.81GB est=6.0GB wall=210s :: {"pi_hot/centre_pkg": 1.0000029966596469, "pi_hot/whole": 0.9999973536648096, "step1/centre_pkg": 1.00000017843176, "step1/whole": 0.9999998505851816, "mould_hot/centre_pkg": 1.0000029095655447, "moul
+14:52:31 start P-el-n16 free=80% est=2.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-el-n16 mode=el n=16 keep=1
+14:53:16 done P-el-n16 rc=0 rss=1.95GB est=2.5GB wall=45s :: P-el-n16 [el n=16 dofs=68013 35s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7587 ptp=1.7596 step3: W=+1.1582 ptp=1.1587
+14:53:16 start P-ve-n16 free=80% est=5.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n16 mode=ve n=16 ncool=120 keep=1
+15:03:01 done P-ve-n16 rc=0 rss=4.04GB est=5.0GB wall=585s :: P-ve-n16 [ve n=16 dofs=68013 579s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4920 ptp=1.4927 step3: W=+1.0054 ptp=1.0058
+15:03:01 start P-el-n16-a0 free=79% est=2.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-el-n16-a0 mode=el n=16 a_emc1=0
+15:04:16 done P-el-n16-a0 rc=0 rss=1.95GB est=2.5GB wall=75s :: P-el-n16-a0 [el n=16 dofs=68013 61s] step1: W=+0.1600 ptp=0.1600 step2: W=-1.0181 ptp=1.0189 step3: W=-0.2389 ptp=0.2396
+15:04:16 start P-ve-n16-a0 free=80% est=6.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n16-a0 mode=ve n=16 ncool=120 a_emc1=0
+15:06:46 done nl-q-h10 rc=0 rss=1.38GB est=2.0GB wall=1621s :: done in 1613 s; assemble 645 s, factor 916 s, 6588 Newton iterations
+15:06:46 start R-pi-r16-el free=81% est=2.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py R-pi-r16-el mode=el n=16 hist=paper-pi stack=r16
+15:07:16 done R-pi-r16-el rc=0 rss=1.62GB est=2.0GB wall=30s :: R-pi-r16-el [el n=16 dofs=68013 16s] step1: W=+0.1749 ptp=0.1749
+15:07:16 start R-pi-r16ox-el free=81% est=2.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py R-pi-r16ox-el mode=el n=16 hist=paper-pi stack=r16ox
+15:07:46 done R-pi-r16ox-el rc=0 rss=1.62GB est=2.0GB wall=30s :: R-pi-r16ox-el [el n=16 dofs=68013 17s] step1: W=+0.1328 ptp=0.1328
+15:07:46 start R-pi-r12ox-el free=81% est=2.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py R-pi-r12ox-el mode=el n=16 hist=paper-pi stack=r12ox
+15:08:16 done R-pi-r12ox-el rc=0 rss=1.62GB est=2.0GB wall=30s :: R-pi-r12ox-el [el n=16 dofs=68013 15s] step1: W=+0.0885 ptp=0.0885
+15:08:16 start R-mould-r16-el free=81% est=2.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py R-mould-r16-el mode=el n=16 hist=paper-mould stack=r16
+15:09:01 done R-mould-r16-el rc=0 rss=1.95GB est=2.5GB wall=45s :: R-mould-r16-el [el n=16 dofs=68013 31s] step2: W=+1.9607 ptp=1.9615 step3: W=+1.3063 ptp=1.3068
+15:09:01 start R-pi-r16-ve free=81% est=4.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py R-pi-r16-ve mode=ve n=16 ncool=120 hist=paper-pi stack=r16
+15:12:01 done R-pi-r16-ve rc=0 rss=3.71GB est=4.5GB wall=180s :: R-pi-r16-ve [ve n=16 dofs=68013 174s] step1: W=+0.1404 ptp=0.1404
+15:12:01 start R-pi-r16ox-ve free=81% est=5.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py R-pi-r16ox-ve mode=ve n=16 ncool=120 hist=paper-pi stack=r16ox
+15:15:01 done R-pi-r16ox-ve rc=0 rss=3.92GB est=5.0GB wall=180s :: R-pi-r16ox-ve [ve n=16 dofs=68013 176s] step1: W=+0.0983 ptp=0.0983
+15:15:01 start R-pi-r12ox-ve free=81% est=5.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py R-pi-r12ox-ve mode=ve n=16 ncool=120 hist=paper-pi stack=r12ox
+15:15:31 done P-ve-n16-a0 rc=0 rss=4.02GB est=6.0GB wall=675s :: P-ve-n16-a0 [ve n=16 dofs=68013 672s] step1: W=+0.1284 ptp=0.1284 step2: W=-0.8117 ptp=0.8123 step3: W=-0.1479 ptp=0.1485
+15:15:31 start R-mould-r16-ve free=80% est=5.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py R-mould-r16-ve mode=ve n=16 ncool=120 hist=paper-mould stack=r16
+15:18:31 done R-pi-r12ox-ve rc=0 rss=3.79GB est=5.0GB wall=210s :: R-pi-r12ox-ve [ve n=16 dofs=68013 194s] step1: W=+0.0627 ptp=0.0627
+15:18:31 start P-ve-n16-full free=81% est=5.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n16-full mode=ve n=16 ncool=120 hist=full
+15:20:31 done R-mould-r16-ve rc=0 rss=3.84GB est=5.0GB wall=300s :: R-mould-r16-ve [ve n=16 dofs=68013 288s] step2: W=+1.6835 ptp=1.6842 step3: W=+1.1465 ptp=1.1469
+15:20:31 start P-el-n8 free=81% est=1.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-el-n8 mode=el n=8
+15:21:01 done P-el-n8 rc=0 rss=0.50GB est=1.0GB wall=30s :: P-el-n8 [el n=8 dofs=16713 20s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7582 ptp=1.7591 step3: W=+1.1580 ptp=1.1585
+15:21:01 start P-el-n12 free=80% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-el-n12 mode=el n=12
+15:21:46 done P-el-n12 rc=0 rss=1.09GB est=1.5GB wall=45s :: P-el-n12 [el n=12 dofs=38043 36s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7585 ptp=1.7593 step3: W=+1.1581 ptp=1.1586
+15:21:46 start P-el-n24 free=81% est=5.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-el-n24 mode=el n=24
+15:24:31 done P-el-n24 rc=0 rss=4.59GB est=5.5GB wall=165s :: P-el-n24 [el n=24 dofs=148635 162s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7592 ptp=1.7601 step3: W=+1.1584 ptp=1.1590
+15:24:31 start P-ve-n8 free=75% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n8 mode=ve n=8 ncool=120
+15:26:32 done P-ve-n8 rc=0 rss=0.98GB est=1.5GB wall=120s :: P-ve-n8 [ve n=8 dofs=16713 105s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4914 ptp=1.4922 step3: W=+1.0051 ptp=1.0055
+15:26:32 start P-ve-n12 free=75% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n12 mode=ve n=12 ncool=120
+15:31:02 done P-ve-n12 rc=0 rss=2.06GB est=3.0GB wall=270s :: P-ve-n12 [ve n=12 dofs=38043 265s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4917 ptp=1.4924 step3: W=+1.0053 ptp=1.0056
+15:31:02 start P-el-n12-z2 free=74% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-el-n12-z2 mode=el n=12 nel_c1=2 nel_mould=2
+15:32:17 done P-el-n12-z2 rc=0 rss=2.39GB est=3.0GB wall=75s :: P-el-n12-z2 [el n=12 dofs=63405 65s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7585 ptp=1.7593 step3: W=+1.1581 ptp=1.1586
+15:32:17 start P-el-n12-g3 free=74% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-el-n12-g3 mode=el n=12 nz_gauss=3
+15:32:47 done P-el-n12-g3 rc=0 rss=1.15GB est=1.5GB wall=30s :: P-el-n12-g3 [el n=12 dofs=38043 29s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7585 ptp=1.7593 step3: W=+1.1581 ptp=1.1586
+15:32:47 start P-ve-n12-z2 free=75% est=6.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n12-z2 mode=ve n=12 ncool=120 nel_c1=2 nel_mould=2
+15:33:02 done P-ve-n16-full rc=0 rss=4.30GB est=5.5GB wall=870s :: P-ve-n16-full [ve n=16 dofs=68013 854s] step1: W=+0.1526 ptp=0.1526 step2: W=+1.5755 ptp=1.5762 step3: W=+1.0575 ptp=1.0579
+15:33:02 start P-ve-n12-g3 free=75% est=3.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n12-g3 mode=ve n=12 ncool=120 nz_gauss=3
+15:37:32 done P-ve-n12-g3 rc=0 rss=2.89GB est=3.5GB wall=270s :: P-ve-n12-g3 [ve n=12 dofs=38043 264s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4917 ptp=1.4924 step3: W=+1.0053 ptp=1.0056
+15:37:32 start P-ve-n12-c30 free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n12-c30 mode=ve n=12 ncool=30
+15:39:17 done P-ve-n12-c30 rc=0 rss=2.10GB est=3.0GB wall=105s :: P-ve-n12-c30 [ve n=12 dofs=38043 94s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4891 ptp=1.4898 step3: W=+1.0038 ptp=1.0042
+15:39:17 start P-ve-n12-c60 free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n12-c60 mode=ve n=12 ncool=60
+15:39:47 done P-ve-n12-z2 rc=0 rss=5.44GB est=6.0GB wall=420s :: P-ve-n12-z2 [ve n=12 dofs=63405 405s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4917 ptp=1.4924 step3: W=+1.0053 ptp=1.0056
+15:39:47 start P-ve-n12-c240 free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n12-c240 mode=ve n=12 ncool=240
+15:41:32 done P-ve-n12-c60 rc=0 rss=2.11GB est=3.0GB wall=135s :: P-ve-n12-c60 [ve n=12 dofs=38043 124s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4912 ptp=1.4919 step3: W=+1.0050 ptp=1.0053
+15:41:32 start B-el-embedded free=82% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-el-embedded mode=el n=12 films=embedded
+15:42:02 done B-el-embedded rc=0 rss=1.09GB est=1.5GB wall=30s :: B-el-embedded [el n=12 dofs=38043 17s] step1: W=+0.1161 ptp=0.1161 step2: W=+1.7480 ptp=1.7488 step3: W=+1.1341 ptp=1.1346
+15:42:02 start B-el-fcu0 free=81% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-el-fcu0 mode=el n=12 f_cu=0
+15:42:32 done B-el-fcu0 rc=0 rss=1.08GB est=1.5GB wall=30s :: B-el-fcu0 [el n=12 dofs=38043 17s] step1: W=+0.1748 ptp=0.1748 step2: W=+1.9754 ptp=1.9762 step3: W=+1.3147 ptp=1.3151
+15:42:32 start B-el-fcu0.6 free=81% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-el-fcu0.6 mode=el n=12 f_cu=0.6
+15:43:02 done B-el-fcu0.6 rc=0 rss=1.09GB est=1.5GB wall=30s :: B-el-fcu0.6 [el n=12 dofs=38043 17s] step1: W=+0.1455 ptp=0.1455 step2: W=+1.5459 ptp=1.5467 step3: W=+1.0051 ptp=1.0056
+15:43:02 start B-el-ox300 free=81% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-el-ox300 mode=el n=12 ox_T=300
+15:43:32 done B-el-ox300 rc=0 rss=1.09GB est=1.5GB wall=30s :: B-el-ox300 [el n=12 dofs=38043 22s] step1: W=+0.0577 ptp=0.0577 step2: W=+1.6562 ptp=1.6570 step3: W=+1.0558 ptp=1.0563
+15:43:32 start B-el-cu120 free=81% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-el-cu120 mode=el n=12 cu_T=120
+15:44:02 done B-el-cu120 rc=0 rss=1.09GB est=1.5GB wall=30s :: B-el-cu120 [el n=12 dofs=38043 21s] step1: W=+0.4449 ptp=0.4449 step2: W=+2.0434 ptp=2.0442 step3: W=+1.4430 ptp=1.4435
+15:44:02 start B-el-grind375 free=81% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-el-grind375 mode=el n=12 grind_h=0.375
+15:44:32 done P-ve-n12-c240 rc=0 rss=2.10GB est=3.0GB wall=285s :: P-ve-n12-c240 [ve n=12 dofs=38043 279s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4919 ptp=1.4925 step3: W=+1.0053 ptp=1.0057
+15:44:32 done B-el-grind375 rc=0 rss=1.11GB est=1.5GB wall=30s :: B-el-grind375 [el n=12 dofs=38043 19s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7585 ptp=1.7593 step3: W=+1.2907 ptp=1.2915
+15:44:32 start B-ve-embedded free=81% est=3.5GB workers=2 :: .venv/bin/python scripts/rerun_chen_run.py B-ve-embedded mode=ve n=12 ncool=120 films=embedded
+15:44:32 start B-ve-fcu0 free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-ve-fcu0 mode=ve n=12 ncool=120 f_cu=0
+15:47:32 done B-ve-embedded rc=0 rss=2.75GB est=3.5GB wall=180s :: B-ve-embedded [ve n=12 dofs=38043 175s] step1: W=+0.0932 ptp=0.0932 step2: W=+1.4823 ptp=1.4830 step3: W=+0.9854 ptp=0.9857
+15:47:32 done B-ve-fcu0 rc=0 rss=2.05GB est=3.0GB wall=180s :: B-ve-fcu0 [ve n=12 dofs=38043 176s] step1: W=+0.1403 ptp=0.1403 step2: W=+1.6999 ptp=1.7005 step3: W=+1.1572 ptp=1.1575
+15:47:32 start B-ve-fcu0.6 free=81% est=2.5GB workers=2 :: .venv/bin/python scripts/rerun_chen_run.py B-ve-fcu0.6 mode=ve n=12 ncool=120 f_cu=0.6
+15:47:32 start B-ve-ox300 free=81% est=3.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-ve-ox300 mode=ve n=12 ncool=120 ox_T=300
+15:50:47 done B-ve-fcu0.6 rc=0 rss=2.10GB est=2.5GB wall=195s :: B-ve-fcu0.6 [ve n=12 dofs=38043 180s] step1: W=+0.1168 ptp=0.1168 step2: W=+1.2878 ptp=1.2885 step3: W=+0.8569 ptp=0.8573
+15:50:47 start B-ve-cu120 free=82% est=3.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-ve-cu120 mode=ve n=12 ncool=120 cu_T=120
+15:51:17 done B-ve-ox300 rc=0 rss=2.87GB est=3.5GB wall=225s :: B-ve-ox300 [ve n=12 dofs=38043 214s] step1: W=+0.0262 ptp=0.0262 step2: W=+1.3895 ptp=1.3901 step3: W=+0.9030 ptp=0.9034
+15:51:17 start B-ve-grind375 free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-ve-grind375 mode=ve n=12 ncool=120 grind_h=0.375
+15:54:17 done B-ve-cu120 rc=0 rss=2.78GB est=3.5GB wall=210s :: B-ve-cu120 [ve n=12 dofs=38043 203s] step1: W=+0.4133 ptp=0.4133 step2: W=+1.7766 ptp=1.7773 step3: W=+1.2902 ptp=1.2905
+15:54:17 start B-ve-cool10min free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py B-ve-cool10min mode=ve n=12 ncool=120 cool_emc=600
+15:54:32 done B-ve-grind375 rc=0 rss=2.19GB est=3.0GB wall=195s :: B-ve-grind375 [ve n=12 dofs=38043 189s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4917 ptp=1.4924 step3: W=+1.1004 ptp=1.1010
+15:54:32 start V-emc2 free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py V-emc2 mode=ve n=12 ncool=120 a_emc1=8e-6 a_emc2=30e-6
+15:57:17 done B-ve-cool10min rc=0 rss=2.11GB est=3.0GB wall=180s :: B-ve-cool10min [ve n=12 dofs=38043 175s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5765 ptp=1.5772 step3: W=+1.0528 ptp=1.0532
+15:57:17 start V-emc3 free=80% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py V-emc3 mode=ve n=12 ncool=120 a_emc1=10e-6 a_emc2=40e-6
+15:57:32 done V-emc2 rc=0 rss=2.11GB est=3.0GB wall=180s :: V-emc2 [ve n=12 dofs=38043 177s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.8208 ptp=1.8216 step3: W=+1.1700 ptp=1.1705
+15:57:32 start V-mould400 free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py V-mould400 mode=ve n=12 ncool=120 mould_h=0.400
+16:00:17 done V-emc3 rc=0 rss=2.10GB est=3.0GB wall=180s :: V-emc3 [ve n=12 dofs=38043 176s] step1: W=+0.1284 ptp=0.1284 step2: W=+2.4788 ptp=2.4800 step3: W=+1.4994 ptp=1.5002
+16:00:17 start V-mould450 free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py V-mould450 mode=ve n=12 ncool=120 mould_h=0.450
+16:00:32 done V-mould400 rc=0 rss=2.45GB est=3.0GB wall=180s :: V-mould400 [ve n=12 dofs=38043 175s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.1711 ptp=1.1717 step3: W=+0.9979 ptp=0.9982
+16:00:32 start V-mould550 free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py V-mould550 mode=ve n=12 ncool=120 mould_h=0.550
+16:03:17 done V-mould450 rc=0 rss=2.13GB est=3.0GB wall=180s :: V-mould450 [ve n=12 dofs=38043 177s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.3359 ptp=1.3365 step3: W=+1.0017 ptp=1.0020
+16:03:17 start V-mould700 free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py V-mould700 mode=ve n=12 ncool=120 mould_h=0.700
+16:03:32 done V-mould550 rc=0 rss=2.13GB est=3.0GB wall=180s :: V-mould550 [ve n=12 dofs=38043 179s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.6372 ptp=1.6379 step3: W=+1.0086 ptp=1.0090
+16:03:32 start D-si700 free=81% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py D-si700 mode=el n=12 hist=debond carrier2=si t_c2=0.7
+16:04:02 done D-si700 rc=0 rss=1.09GB est=1.5GB wall=30s :: D-si700 [el n=12 dofs=38043 22s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1582 ptp=1.1587 bonded: W=-2.1525 ptp=2.1537 debond: W=-5.0174 ptp=5.0194
+16:04:02 start D-si800 free=81% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py D-si800 mode=el n=12 hist=debond carrier2=si t_c2=0.8
+16:04:32 done D-si800 rc=0 rss=1.09GB est=1.5GB wall=30s :: D-si800 [el n=12 dofs=38043 22s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1582 ptp=1.1587 bonded: W=-2.2059 ptp=2.2071 debond: W=-4.4455 ptp=4.4473
+16:04:32 start D-si900 free=82% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py D-si900 mode=el n=12 hist=debond carrier2=si t_c2=0.9
+16:05:02 done D-si900 rc=0 rss=1.09GB est=1.5GB wall=30s :: D-si900 [el n=12 dofs=38043 22s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1582 ptp=1.1587 bonded: W=-2.2435 ptp=2.2447 debond: W=-4.0259 ptp=4.0275
+16:05:02 start D-si1000 free=81% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py D-si1000 mode=el n=12 hist=debond carrier2=si t_c2=1.0
+16:05:32 done D-si1000 rc=0 rss=1.09GB est=1.5GB wall=30s :: D-si1000 [el n=12 dofs=38043 22s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1582 ptp=1.1587 bonded: W=-2.2699 ptp=2.2711 debond: W=-3.7100 ptp=3.7115
+16:05:32 start D-gl700 free=82% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py D-gl700 mode=el n=12 hist=debond carrier2=glass t_c2=0.7
+16:06:02 done nl-q-h5 rc=0 rss=5.16GB est=6.5GB wall=5177s :: done in 5176 s; assemble 1217 s, factor 3820 s, 3438 Newton iterations
+16:06:02 done D-gl700 rc=0 rss=1.09GB est=1.5GB wall=30s :: D-gl700 [el n=12 dofs=38043 22s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1581 ptp=1.1586 bonded: W=+5.7436 ptp=5.7451 debond: W=+4.6846 ptp=4.6924
+16:06:02 start D-gl800 free=82% est=1.5GB workers=2 :: .venv/bin/python scripts/rerun_chen_run.py D-gl800 mode=el n=12 hist=debond carrier2=glass t_c2=0.8
+16:06:02 start D-gl900 free=82% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py D-gl900 mode=el n=12 hist=debond carrier2=glass t_c2=0.9
+16:06:17 done V-mould700 rc=0 rss=2.06GB est=3.0GB wall=180s :: V-mould700 [ve n=12 dofs=38043 176s] step1: W=+0.1284 ptp=0.1284 step2: W=+2.0016 ptp=2.0023 step3: W=+1.0172 ptp=1.0176
+16:06:17 start D-gl1000 free=81% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py D-gl1000 mode=el n=12 hist=debond carrier2=glass t_c2=1.0
+16:06:32 done D-gl800 rc=0 rss=1.09GB est=1.5GB wall=30s :: D-gl800 [el n=12 dofs=38043 21s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1581 ptp=1.1586 bonded: W=+5.4600 ptp=5.4617 debond: W=+3.5664 ptp=3.5735
+16:06:32 done D-gl900 rc=0 rss=1.09GB est=1.5GB wall=30s :: D-gl900 [el n=12 dofs=38043 21s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1581 ptp=1.1586 bonded: W=+5.1539 ptp=5.1558 debond: W=+2.6924 ptp=2.6989
+16:06:32 start S-shift+ free=81% est=3.0GB workers=2 :: .venv/bin/python scripts/rerun_chen_run.py S-shift+ mode=ve n=12 ncool=120 emc_shift=0.25
+16:06:33 start S-shift- free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py S-shift- mode=ve n=12 ncool=120 emc_shift=-0.25
+16:06:48 done D-gl1000 rc=0 rss=1.09GB est=1.5GB wall=30s :: D-gl1000 [el n=12 dofs=38043 20s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1581 ptp=1.1586 bonded: W=+4.8407 ptp=4.8427 debond: W=+1.9990 ptp=2.0050
+16:06:48 start S-shift+h free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py S-shift+h mode=ve n=12 ncool=120 emc_shift=0.125
+16:09:33 done S-shift+ rc=0 rss=2.10GB est=3.0GB wall=180s :: S-shift+ [ve n=12 dofs=38043 166s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5100 ptp=1.5107 step3: W=+1.0149 ptp=1.0153
+16:09:33 done S-shift- rc=0 rss=2.11GB est=3.0GB wall=180s :: S-shift- [ve n=12 dofs=38043 169s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4728 ptp=1.4734 step3: W=+0.9952 ptp=0.9956
+16:09:33 start S-shift-h free=81% est=3.0GB workers=2 :: .venv/bin/python scripts/rerun_chen_run.py S-shift-h mode=ve n=12 ncool=120 emc_shift=-0.125
+16:09:33 start S-slope+ free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py S-slope+ mode=ve n=12 ncool=120 emc_slope=1.05
+16:09:48 done S-shift+h rc=0 rss=2.09GB est=3.0GB wall=180s :: S-shift+h [ve n=12 dofs=38043 166s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5010 ptp=1.5016 step3: W=+1.0101 ptp=1.0105
+16:09:48 start S-slope- free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py S-slope- mode=ve n=12 ncool=120 emc_slope=0.95
+16:12:33 done S-shift-h rc=0 rss=2.10GB est=3.0GB wall=180s :: S-shift-h [ve n=12 dofs=38043 171s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4823 ptp=1.4830 step3: W=+1.0003 ptp=1.0007
+16:12:33 done S-slope+ rc=0 rss=2.11GB est=3.0GB wall=180s :: S-slope+ [ve n=12 dofs=38043 167s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5121 ptp=1.5128 step3: W=+1.0162 ptp=1.0166
+16:12:33 start S-Escale+ free=82% est=2.5GB workers=2 :: .venv/bin/python scripts/rerun_chen_run.py S-Escale+ mode=ve n=12 ncool=120 emc_Escale=1.05
+16:12:33 start S-Escale- free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py S-Escale- mode=ve n=12 ncool=120 emc_Escale=0.95
+16:12:48 done S-slope- rc=0 rss=2.10GB est=3.0GB wall=180s :: S-slope- [ve n=12 dofs=38043 171s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4696 ptp=1.4702 step3: W=+0.9934 ptp=0.9937
+16:12:48 start S-a1+ free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py S-a1+ mode=ve n=12 ncool=120 a_emc1=7.35e-6
+16:16:33 done S-Escale+ rc=0 rss=2.09GB est=2.5GB wall=240s :: S-Escale+ [ve n=12 dofs=38043 230s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5386 ptp=1.5393 step3: W=+1.0337 ptp=1.0341
+16:16:33 done S-Escale- rc=0 rss=2.20GB est=3.0GB wall=240s :: S-Escale- [ve n=12 dofs=38043 228s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4437 ptp=1.4444 step3: W=+0.9766 ptp=0.9769
+16:16:33 start S-a1- free=82% est=3.0GB workers=2 :: .venv/bin/python scripts/rerun_chen_run.py S-a1- mode=ve n=12 ncool=120 a_emc1=6.65e-6
+16:16:33 start S-diet+ free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py S-diet+ mode=ve n=12 ncool=120 die_t_scale=1.01
+16:16:48 done S-a1+ rc=0 rss=2.06GB est=3.0GB wall=240s :: S-a1+ [ve n=12 dofs=38043 230s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.6069 ptp=1.6076 step3: W=+1.0629 ptp=1.0633
+16:16:48 start S-diet- free=81% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py S-diet- mode=ve n=12 ncool=120 die_t_scale=0.99
+16:19:33 done S-a1- rc=0 rss=2.09GB est=3.0GB wall=180s :: S-a1- [ve n=12 dofs=38043 173s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.3766 ptp=1.3772 step3: W=+0.9476 ptp=0.9479
+16:19:33 done S-diet+ rc=0 rss=2.07GB est=3.0GB wall=180s :: S-diet+ [ve n=12 dofs=38043 174s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4793 ptp=1.4799 step3: W=+1.0043 ptp=1.0047
+16:19:33 start S-diet+h free=82% est=3.0GB workers=2 :: .venv/bin/python scripts/rerun_chen_run.py S-diet+h mode=ve n=12 ncool=120 die_t_scale=1.005
+16:19:33 start S-diet-h free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py S-diet-h mode=ve n=12 ncool=120 die_t_scale=0.995
+16:19:48 done S-diet- rc=0 rss=2.03GB est=3.0GB wall=180s :: S-diet- [ve n=12 dofs=38043 175s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5042 ptp=1.5049 step3: W=+1.0062 ptp=1.0066
+16:19:48 start S-pishift+ free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_run.py S-pishift+ mode=ve n=12 ncool=120 pi_shift=0.25
+16:23:33 done S-diet+h rc=0 rss=2.09GB est=3.0GB wall=240s :: S-diet+h [ve n=12 dofs=38043 238s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4855 ptp=1.4862 step3: W=+1.0048 ptp=1.0051
+16:23:33 done S-diet-h rc=0 rss=2.08GB est=3.0GB wall=240s :: S-diet-h [ve n=12 dofs=38043 237s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4980 ptp=1.4987 step3: W=+1.0057 ptp=1.0061
+16:23:33 start S-pishift- free=82% est=3.0GB workers=2 :: .venv/bin/python scripts/rerun_chen_run.py S-pishift- mode=ve n=12 ncool=120 pi_shift=-0.25
+16:23:33 start staged-check free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/hu_staged_check.py results-rerun/04/staged-check.json
+16:23:48 done S-pishift+ rc=0 rss=2.11GB est=3.0GB wall=240s :: S-pishift+ [ve n=12 dofs=38043 232s] step1: W=+0.1300 ptp=0.1300 step2: W=+1.4923 ptp=1.4930 step3: W=+1.0061 ptp=1.0065
+16:23:48 start P-h50 free=81% est=1.5GB workers=3 :: .venv/bin/python scripts/hu_run.py forward P 50 results-rerun/04/runs/P-h50.json nzg=1 degree=2 thin_et=1
+16:24:03 done P-h50 rc=0 rss=0.81GB est=1.5GB wall=15s :: P h=50.0 nzg=1 deg=2 thin_et=1.0 {} dofs 17955 9.4 s (factor 4.6 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.7 D +2849.6 um (w/h 2.49) | step3: L +2790.1 S +3803.5 
+16:24:03 start P-h35.355 free=82% est=2.0GB workers=3 :: .venv/bin/python scripts/hu_run.py forward P 35.355 results-rerun/04/runs/P-h35.355.json nzg=1 degree=2 thin_et=1
+16:24:33 done P-h35.355 rc=0 rss=1.36GB est=2.0GB wall=30s :: P h=35.355 nzg=1 deg=2 thin_et=1.0 {} dofs 27531 18.7 s (factor 11.5 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.7 D +2849.5 um (w/h 2.49) | step3: L +2790.0 S +380
+16:24:33 start P-h25 free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/hu_run.py forward P 25 results-rerun/04/runs/P-h25.json nzg=1 degree=2 thin_et=1
+16:25:33 done P-h25 rc=0 rss=2.88GB est=3.0GB wall=60s :: P h=25.0 nzg=1 deg=2 thin_et=1.0 {} dofs 51975 47.6 s (factor 32.9 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.7 D +2849.5 um (w/h 2.49) | step3: L +2790.0 S +3803.
+16:25:33 start P-cu230-h25 free=82% est=3.0GB workers=3 :: .venv/bin/python scripts/hu_run.py forward P-cu230 25 results-rerun/04/runs/P-cu230-h25.json nzg=1 degree=2 thin_et=1
+16:25:48 done staged-check rc=0 rss=5.21GB est=3.0GB wall=135s :: == h=25.0 nzg=2 dofs 56925 75.2 s, worst |kappa rel err| 4.48e-05
+16:25:48 note staged-check peak 5.2 GB exceeds estimate by >30 %; family c04 estimates x1.74
+16:25:48 start P-whole-h25 free=82% est=5.2GB workers=3 :: .venv/bin/python scripts/hu_run.py forward P-whole 25 results-rerun/04/runs/P-whole-h25.json nzg=1 degree=2 thin_et=1
+16:25:48 REFUSED P-h17.678: estimate 12.1 GB above the 12 GB budget
+16:25:48 REFUSED mem-P-h17.678: estimate 12.1 GB above the 12 GB budget
+16:26:18 done P-cu230-h25 rc=0 rss=2.87GB est=3.0GB wall=45s :: P-cu230 h=25.0 nzg=1 deg=2 thin_et=1.0 {} dofs 51975 31.4 s (factor 21.6 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.7 D +2849.5 um (w/h 2.49) | step3: L +4973.5 S 
+16:26:18 start paper-actual-h25 free=81% est=5.2GB workers=3 :: .venv/bin/python scripts/hu_run.py forward paper-actual 25 results-rerun/04/runs/paper-actual-h25.json nzg=1 degree=2 thin_et=1
+16:26:33 done S-pishift- rc=0 rss=2.11GB est=3.0GB wall=180s :: S-pishift- [ve n=12 dofs=38043 179s] step1: W=+0.1268 ptp=0.1268 step2: W=+1.4911 ptp=1.4918 step3: W=+1.0044 ptp=1.0047
+16:26:33 start paper-actual-whole-h25 free=82% est=5.2GB workers=3 :: .venv/bin/python scripts/hu_run.py forward paper-actual-whole 25 results-rerun/04/runs/paper-actual-whole-h25.json nzg=1 degree=2 thin_et=1
+16:26:48 done P-whole-h25 rc=0 rss=2.88GB est=3.0GB wall=60s :: P-whole h=25.0 nzg=1 deg=2 thin_et=1.0 {} dofs 51975 45.9 s (factor 32.2 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.7 D +2849.5 um (w/h 2.49) | step3: L +2709.6 S 
+16:26:48 done paper-actual-h25 rc=0 rss=2.88GB est=3.0GB wall=30s :: paper-actual h=25.0 nzg=1 deg=2 thin_et=1.0 {} dofs 51975 28.0 s (factor 18.9 s) || step1: L -36.4 S -49.6 D -86.0 um (w/h 0.08) | step2: L +1261.5 S +1717.0 D +2978.5 um (w/h 2.61) | step3: L +7110.7
+16:26:48 start P-h25-thinet0.1 free=82% est=5.2GB workers=2 :: .venv/bin/python scripts/hu_run.py forward P 25 results-rerun/04/runs/P-h25-thinet0.1.json nzg=1 degree=2 thin_et=0.1
+16:26:48 start P-h25-thinet10 free=82% est=5.2GB workers=3 :: .venv/bin/python scripts/hu_run.py forward P 25 results-rerun/04/runs/P-h25-thinet10.json nzg=1 degree=2 thin_et=10
+16:27:03 done paper-actual-whole-h25 rc=0 rss=2.88GB est=3.0GB wall=30s :: paper-actual-whole h=25.0 nzg=1 deg=2 thin_et=1.0 {} dofs 51975 27.5 s (factor 18.2 s) || step1: L -36.4 S -49.6 D -86.0 um (w/h 0.08) | step2: L +1261.5 S +1717.0 D +2978.5 um (w/h 2.61) | step3: L +
+16:27:03 start P-h25-nzg2 free=82% est=5.2GB workers=3 :: .venv/bin/python scripts/hu_run.py forward P 25 results-rerun/04/runs/P-h25-nzg2.json nzg=2 degree=2 thin_et=1
+16:27:48 done P-h25-thinet0.1 rc=0 rss=2.88GB est=3.0GB wall=60s :: P h=25.0 nzg=1 deg=2 thin_et=0.1 {} dofs 51975 47.6 s (factor 33.0 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.8 S +1642.7 D +2849.5 um (w/h 2.49) | step3: L +2791.1 S +3804.
+16:27:48 done P-h25-thinet10 rc=0 rss=2.88GB est=3.0GB wall=60s :: P h=25.0 nzg=1 deg=2 thin_et=10.0 {} dofs 51975 48.0 s (factor 33.6 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1207.0 S +1642.7 D +2849.6 um (w/h 2.49) | step3: L +2790.1 S +3803
+16:27:48 start paper-actual-Q1-h10 free=81% est=6.9GB workers=2 :: .venv/bin/python scripts/hu_run.py forward paper-actual 10 results-rerun/04/runs/paper-actual-Q1-h10.json nzg=4 degree=1 thin_et=1
+16:27:48 start paper-actual-Q1-h9 free=81% est=6.9GB workers=3 :: .venv/bin/python scripts/hu_run.py forward paper-actual 9 results-rerun/04/runs/paper-actual-Q1-h9.json nzg=4 degree=1 thin_et=1
+16:28:18 done paper-actual-Q1-h10 rc=0 rss=2.48GB est=4.0GB wall=30s :: paper-actual h=10.0 nzg=4 deg=1 thin_et=1.0 {} dofs 46872 24.8 s (factor 19.8 s) || step1: L -1.4 S -1.8 D -3.2 um (w/h 0.00) | step2: L +47.2 S +62.5 D +109.7 um (w/h 0.10) | step3: L +289.4 S +374.6
+16:28:18 start paper-actual-Q1-h8 free=82% est=6.9GB workers=3 :: .venv/bin/python scripts/hu_run.py forward paper-actual 8 results-rerun/04/runs/paper-actual-Q1-h8.json nzg=4 degree=1 thin_et=1
+16:28:33 done P-h25-nzg2 rc=0 rss=3.74GB est=3.0GB wall=90s :: P h=25.0 nzg=2 deg=2 thin_et=1.0 {} dofs 56925 77.0 s (factor 61.4 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.7 D +2849.6 um (w/h 2.49) | step3: L +2790.1 S +3803.
+16:28:33 done paper-actual-Q1-h9 rc=0 rss=3.20GB est=4.0GB wall=45s :: paper-actual h=9.0 nzg=4 deg=1 thin_et=1.0 {} dofs 57120 34.9 s (factor 28.6 s) || step1: L -1.7 S -2.2 D -3.9 um (w/h 0.00) | step2: L +58.4 S +76.9 D +135.4 um (w/h 0.12) | step3: L +361.9 S +458.4 
+16:28:33 start mem-P-h25 free=81% est=5.2GB workers=2 :: .venv/bin/python scripts/hu_run.py forward P 25 results-rerun/04/runs/mem-P-h25.json nzg=1 degree=2 thin_et=1
+16:28:33 start crosscheck-export-h50 free=81% est=5.2GB workers=3 :: .venv/bin/python scripts/hu_crosscheck_export.py results-rerun/04/crosscheck-P-h50.npz 50
+16:28:48 done crosscheck-export-h50 rc=0 rss=0.81GB est=3.0GB wall=15s :: results-rerun/04/crosscheck-P-h50.npz 17955 {"g360": [0.0, 0.0, 0.0], "a_rel": [-35.3201, -48.0746, -83.3946], "step1": [-91.0723, -123.959, -215.0305], "b_cure": [-35.3202, -48.0746, -83.3946], "step
+16:28:48 start skfem-ref-P-h50 free=81% est=5.2GB workers=3 :: ../physicsnemo/.venv/bin/python scripts/hu_skfem_reference.py results-rerun/04/crosscheck-P-h50.npz results-rerun/04/skfem-ref-P-h50.json
+16:29:18 done paper-actual-Q1-h8 rc=0 rss=4.45GB est=4.0GB wall=60s :: paper-actual h=8.0 nzg=4 deg=1 thin_et=1.0 {} dofs 73710 55.9 s (factor 48.0 s) || step1: L -2.1 S -2.8 D -4.9 um (w/h 0.00) | step2: L +71.2 S +97.0 D +168.1 um (w/h 0.15) | step3: L +430.1 S +578.1 
+16:29:18 start small-el-h10 free=82% est=2.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py small-el-h10 mode=el h=10 alpha=1e-3 imp=0
+16:29:33 done mem-P-h25 rc=0 rss=2.88GB est=3.0GB wall=60s :: P h=25.0 nzg=1 deg=2 thin_et=1.0 {} dofs 51975 48.8 s (factor 34.7 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.7 D +2849.5 um (w/h 2.49) | step3: L +2790.0 S +3803.
+16:29:33 start small-ve-h10 free=82% est=2.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py small-ve-h10 mode=ve h=10 alpha=1e-3 imp=0
+16:30:03 done skfem-ref-P-h50 rc=0 rss=1.23GB est=3.0GB wall=75s :: skfem 17955 dofs, 68.3 s; worst |rel| L/S/D over solved stages 3.02e-05; max vertex displacement difference 1.850e-01 um (displacements up to 12661.7 um)
+16:30:03 start lin-el-h7.5 free=82% est=3.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py lin-el-h7.5 mode=el h=7.5 linear=1 imp=0
+16:30:18 done small-el-h10 rc=0 rss=1.61GB est=2.0GB wall=60s :: small-el-h10 done (58 s): step1: W=+0.0002 step2: W=+0.0018 step3: W=+0.0012
+16:30:18 start lin-ve-h7.5 free=82% est=4.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py lin-ve-h7.5 mode=ve h=7.5 linear=1 imp=0
+16:31:03 done small-ve-h10 rc=0 rss=1.72GB est=2.5GB wall=90s :: small-ve-h10 done (82 s): step1: W=+0.0001 step2: W=+0.0015 step3: W=+0.0010
+16:31:03 start nl-el-h7.5 free=82% est=4.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py nl-el-h7.5 mode=el h=7.5 supports=1 save=1
+16:31:33 done lin-el-h7.5 rc=0 rss=2.34GB est=3.5GB wall=90s :: lin-el-h7.5 done (89 s): step1: W=+0.1600 step2: W=+1.7613 step3: W=+1.1596
+16:31:33 start nl-ve-h7.5 free=83% est=5.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py nl-ve-h7.5 mode=ve h=7.5 supports=1 save=1
+16:32:18 done lin-ve-h7.5 rc=0 rss=2.52GB est=4.0GB wall=120s :: lin-ve-h7.5 done (116 s): step1: W=+0.1284 step2: W=+1.4937 step3: W=+1.0062
+16:32:18 start nl-el-h15 free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py nl-el-h15 mode=el h=15
+16:33:18 done nl-el-h15 rc=0 rss=0.61GB est=1.0GB wall=60s :: nl-el-h15 done (48 s): step1: W=+0.1587 step2: W=+1.3365 step3: W=+0.9480
+16:33:18 start nl-el-h10 free=83% est=2.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py nl-el-h10 mode=el h=10 supports=1
+16:37:03 done nl-el-h10 rc=0 rss=1.77GB est=2.5GB wall=225s :: nl-el-h10 done (217 s): step1: W=+0.1587 step2: W=+1.3354 step3: W=+0.9472
+16:37:03 start nl-el-h10-k10 free=83% est=2.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py nl-el-h10-k10 mode=el h=10 supports=1 kc=100 kpin=1e6
+16:38:48 done nl-el-h7.5 rc=0 rss=3.37GB est=4.0GB wall=465s :: nl-el-h7.5 done (463 s): step1: W=+0.1587 step2: W=+1.3371 step3: W=+0.9482
+16:38:48 start nl-ve-h15 free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py nl-ve-h15 mode=ve h=15
+16:39:33 done nl-ve-h7.5 rc=0 rss=3.83GB est=5.0GB wall=480s :: nl-ve-h7.5 done (472 s): step1: W=+0.1280 step2: W=+1.1923 step3: W=+0.8507
+16:39:33 start nl-ve-h10 free=83% est=2.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py nl-ve-h10 mode=ve h=10
+16:39:48 done nl-ve-h15 rc=0 rss=0.84GB est=1.0GB wall=60s :: nl-ve-h15 done (47 s): step1: W=+0.1280 step2: W=+1.1918 step3: W=+0.8504
+16:39:48 start nl-ve-h10-c120 free=83% est=2.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py nl-ve-h10-c120 mode=ve h=10 ncool=120
+16:40:48 done nl-el-h10-k10 rc=0 rss=1.73GB est=2.5GB wall=225s :: nl-el-h10-k10 done (216 s): step1: W=+0.1587 step2: W=+1.3354 step3: W=+0.9472
+16:40:48 start lin-el-h10 free=82% est=1.5GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_run.py lin-el-h10 mode=el h=10 linear=1 imp=0
+16:41:33 done nl-ve-h10 rc=0 rss=1.56GB est=2.0GB wall=120s :: nl-ve-h10 done (119 s): step1: W=+0.1280 step2: W=+1.1906 step3: W=+0.8498
+16:41:33 done lin-el-h10 rc=0 rss=1.18GB est=1.5GB wall=45s :: lin-el-h10 done (42 s): step1: W=+0.1600 step2: W=+1.7586 step3: W=+1.1580
+16:41:33 start lin-ve-h10 free=83% est=2.5GB workers=2 :: .venv/bin/python scripts/rerun_chen_nl_run.py lin-ve-h10 mode=ve h=10 linear=1 imp=0
+16:41:33 start verify-disc-h15 free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/chen_nl_verify.py results-rerun/07/verify-disc-h15.json 15
+16:41:48 done verify-disc-h15 rc=0 rss=0.42GB est=1.0GB wall=15s ::   ebar_cr / ebar_ritz_48 = 0.9963
+16:41:48 start verify-disc-h10 free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/chen_nl_verify.py results-rerun/07/verify-disc-h10.json 10
+16:42:18 done verify-disc-h10 rc=0 rss=0.83GB est=1.0GB wall=30s ::   ebar_cr / ebar_ritz_48 = 0.9981
+16:42:18 start verify-disc-h7.5 free=83% est=2.5GB workers=3 :: .venv/bin/python scripts/chen_nl_verify.py results-rerun/07/verify-disc-h7.5.json 7.5
+16:42:33 done lin-ve-h10 rc=0 rss=1.45GB est=2.5GB wall=60s :: lin-ve-h10 done (57 s): step1: W=+0.1284 step2: W=+1.4913 step3: W=+1.0050
+16:42:33 start verify-disc-h5 free=83% est=7.0GB workers=3 :: .venv/bin/python scripts/chen_nl_verify.py results-rerun/07/verify-disc-h5.json 5
+16:43:18 done verify-disc-h7.5 rc=0 rss=1.96GB est=2.5GB wall=60s ::   ebar_cr / ebar_ritz_48 = 0.9966
+16:43:18 start fig-shape free=83% est=2.0GB workers=3 :: .venv/bin/python scripts/chen_nl_fig10.py results-rerun/07/fig-shape.json
+16:43:33 done nl-ve-h10-c120 rc=0 rss=1.77GB est=2.5GB wall=225s :: nl-ve-h10-c120 done (211 s): step1: W=+0.1280 step2: W=+1.1909 step3: W=+0.8500
+16:43:33 done fig-shape rc=0 rss=0.11GB est=2.0GB wall=15s :: {"figure": "Fig. 8c", "pixels": 13186, "pixel_aspect_y_over_x": 1.1226993865030674, "K1_per_m": 0.00269412863606441, "K2_per_m": -0.002662658780219536, "K_ratio": -0.9883190967856512, "K1_dir_deg_from
+16:43:33 start nl-full-h20-eig free=83% est=2.5GB workers=2 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-full-h20-eig.json h=20 full=1 eigstep=1
+16:43:33 start nl-q-h10-kc10-all free=83% est=2.0GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-q-h10-kc10-all.json h=10 supports=1 kc=10 eig=0
+16:44:49 done verify-disc-h5 rc=0 rss=4.92GB est=7.0GB wall=135s ::   ebar_cr / ebar_ritz_48 = 0.9961
+16:44:49 start nl-q-h10-kc10 free=84% est=2.0GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-q-h10-kc10.json h=10 supports=1 kc=10 supsteps=5 eig=0
+16:55:34 done nl-full-h20-eig rc=0 rss=2.00GB est=2.5GB wall=720s :: done in 707 s; assemble 86 s, factor 231 s, 1409 Newton iterations
+16:55:34 start nl-full-h20-imp free=83% est=2.5GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-full-h20-imp.json h=20 full=1 imp=0.001 save=results-rerun/06/nl-full-h20-imp.npz
+16:59:34 done nl-q-h10-kc10 rc=0 rss=1.18GB est=2.0GB wall=885s :: done in 877 s; assemble 359 s, factor 494 s, 4193 Newton iterations
+16:59:34 start nl-full-h20-sup free=83% est=2.5GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-full-h20-sup.json h=20 full=1 supports=1 supsteps=45 eig=0
+17:01:19 done nl-full-h20-imp rc=0 rss=1.47GB est=2.5GB wall=345s :: done in 345 s; assemble 87 s, factor 231 s, 1412 Newton iterations
+17:01:19 start nl-full-h20 free=83% est=2.5GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-full-h20.json h=20 full=1 save=results-rerun/06/nl-full-h20.npz
+17:07:19 done nl-full-h20 rc=0 rss=1.52GB est=2.5GB wall=360s :: done in 353 s; assemble 91 s, factor 235 s, 1409 Newton iterations
+17:07:19 start nl-q-h20 free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-q-h20.json h=20 supports=1
+17:10:04 done nl-q-h10-kc10-all rc=0 rss=1.25GB est=2.0GB wall=1590s :: done in 1581 s; assemble 627 s, factor 914 s, 7965 Newton iterations
+17:10:04 start nl-q-h40 free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-q-h40.json h=40 supports=1 save=results-rerun/06/nl-q-h40.npz
+17:11:04 done nl-q-h40 rc=0 rss=0.21GB est=1.0GB wall=60s :: done in 48 s; assemble 20 s, factor 26 s, 3911 Newton iterations
+17:11:04 start nl-P-q-h25-alpha1e-3 free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-P-q-h25-alpha1e-3.json h=25 alpha=1e-3 eig=0
+17:11:19 done nl-P-q-h25-alpha1e-3 rc=0 rss=0.23GB est=1.0GB wall=15s :: done in 6 s; assemble 2 s, factor 4 s, 208 Newton iterations
+17:11:19 start nl-P-q-h25-alpha1e-4 free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-P-q-h25-alpha1e-4.json h=25 alpha=1e-4 eig=0
+17:11:34 done nl-q-h20 rc=0 rss=0.40GB est=1.0GB wall=255s :: done in 253 s; assemble 106 s, factor 139 s, 5963 Newton iterations
+17:11:34 done nl-P-q-h25-alpha1e-4 rc=0 rss=0.23GB est=1.0GB wall=15s :: done in 6 s; assemble 2 s, factor 4 s, 183 Newton iterations
+17:11:34 start lin-P-q-h25 free=83% est=1.0GB workers=2 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/lin-P-q-h25.json h=25 linear=1 eig=0
+17:11:34 start lin-Pwhole-nu03-q-h25 free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/lin-Pwhole-nu03-q-h25.json h=25 linear=1 whole=1 nu=0.3 eig=0
+17:11:49 done lin-P-q-h25 rc=0 rss=0.23GB est=1.0GB wall=15s :: done in 4 s; assemble 1 s, factor 3 s, 107 Newton iterations
+17:11:49 done lin-Pwhole-nu03-q-h25 rc=0 rss=0.23GB est=1.0GB wall=15s :: done in 4 s; assemble 1 s, factor 3 s, 107 Newton iterations
+17:11:49 start laminate free=83% est=1.0GB workers=2 :: .venv/bin/python scripts/hu_nl_laminate_table.py results-rerun/06/laminate.json
+17:11:49 start selftest free=83% est=1.0GB workers=3 :: .venv/bin/python scripts/hu_nl_selftest.py results-rerun/06/selftest.json
+17:12:04 done laminate rc=0 rss=0.10GB est=1.0GB wall=15s :: N*, M*: thermal + birth-strain resultants at 25 C (N = A eps0 + B kappa - N*), x-component; M* about the glass bottom. kappa_lin: free laminate, small deflection, + = corners up.
+17:12:04 done selftest rc=0 rss=0.16GB est=1.0GB wall=15s :: inertia: SuperLU pivots 113 negative (perm_r == perm_c: True); numpy eigvalsh 113
+17:12:04 start verify-square free=83% est=3.0GB workers=2 :: .venv/bin/python scripts/hu_nl_verify.py results-rerun/06/verify-square.json
+17:12:04 start nl-branches-h10 free=83% est=2.0GB workers=3 :: .venv/bin/python scripts/rerun_hu_nl_branches.py results-rerun/06/nl-branches-h10.json h=10
+17:13:49 done verify-square rc=0 rss=0.77GB est=3.0GB wall=105s ::   h=12.5: FE K_cr 0.02541 1/m vs patent 0.02956 (ratio 0.8596); e_cr FE 0.02762 vs eq. (43) 0.021203966992674347 (50 s)
+17:13:49 start nl-export-render free=83% est=2.5GB workers=3 :: .venv/bin/python scripts/hu_nl_export_render.py results-rerun/06/viz/hu-nl-render.npz h=10
+17:15:19 done nl-full-h20-sup rc=0 rss=1.39GB est=2.5GB wall=945s :: done in 940 s; assemble 330 s, factor 583 s, 3947 Newton iterations
+17:25:19 done nl-branches-h10 rc=0 rss=1.16GB est=2.0GB wall=795s ::     support pins-down: L   +2746.6 S   +1524.9 D    +408.2 um  ptp 2746.6  neg 0  its 81  (14.0 s)
+17:27:04 done nl-export-render rc=0 rss=1.68GB est=2.5GB wall=795s :: saved results-rerun/06/viz/hu-nl-render.npz: 322 path frames; step5 D 8962.7 um, linear 12661.4 um, flat-up 4139.8 um
+17:27:04 start P-ve-n24 free=82% est=11.5GB workers=1 :: .venv/bin/python scripts/rerun_chen_run.py P-ve-n24 mode=ve n=24 ncool=120
+17:44:35 done P-ve-n24 rc=0 rss=10.21GB est=11.5GB wall=1050s :: P-ve-n24 [ve n=24 dofs=148635 1036s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4924 ptp=1.4932 step3: W=+1.0056 ptp=1.0060
+17:44:35 start P-el-n32 free=79% est=8.5GB workers=1 :: .venv/bin/python scripts/rerun_chen_run.py P-el-n32 mode=el n=32
+17:47:50 done P-el-n32 rc=0 rss=7.83GB est=8.5GB wall=195s :: P-el-n32 [el n=32 dofs=267327 180s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7594 ptp=1.7603 step3: W=+1.1586 ptp=1.1591
+17:47:50 start patch-h1.0 free=78% est=8.6GB workers=1 :: .venv/bin/python scripts/chen_patch_check.py results-rerun/05/patch-h1.0.json 1.0
+17:54:05 done patch-h1.0 rc=0 rss=8.10GB est=8.6GB wall=375s :: {"pi_hot/centre_pkg": 1.0000028275581299, "pi_hot/whole": 0.9999973024673227, "step1/centre_pkg": 1.0000001680935937, "step1/whole": 0.999999847720523, "mould_hot/centre_pkg": 1.0000027454385518, "mou
+17:54:05 start patch-ve-h3 free=78% est=10.0GB workers=1 :: .venv/bin/python scripts/chen_patch_check.py results-rerun/05/patch-ve-h3.json 3.0 ve
+18:15:05 done patch-ve-h3 rc=0 rss=9.54GB est=10.0GB wall=1260s :: {"pi_hot/centre_pkg": 1.00000242610596, "pi_hot/whole": 0.999996880286429, "step1/centre_pkg": 1.0000001613167737, "step1/whole": 0.9999998595155987, "mould_hot/centre_pkg": 1.0000022963296595, "mould
+18:15:05 start solver-diag free=69% est=8.5GB workers=1 :: .venv/bin/python scripts/hu_solver_diag.py results-rerun/04/solver-diag.json
+18:18:20 done solver-diag rc=0 rss=8.09GB est=8.5GB wall=195s :: thin layers plane stress | dense_cholesky_scaled  | worst |kappa rel err| 2.76e-03 | step5 -2.76e-03 | 71.7 s
+18:18:20 start gradients-P-h25 free=69% est=10.0GB workers=1 :: .venv/bin/python scripts/hu_gradients.py results-rerun/04/gradients-P-h25.json 25
+18:34:36 done gradients-P-h25 rc=0 rss=9.48GB est=10.0GB wall=975s ::    T_rel            230   -2.517537e-04  -0.0000   -3.426717e-04  -0.0000   -5.944243e-04  -0.0000
+18:34:36 start nl-el-h5 free=69% est=8.5GB workers=1 :: .venv/bin/python scripts/rerun_chen_nl_run.py nl-el-h5 mode=el h=5
+18:46:21 done nl-el-h5 rc=0 rss=6.52GB est=8.5GB wall=705s :: nl-el-h5 done (691 s): step1: W=+0.1587 step2: W=+1.3354 step3: W=+0.9473
+18:46:21 start mesh-study-a-partial free=71% est=11.5GB workers=1 :: .venv/bin/python scripts/cheng_mesh_study.py results-rerun/03/mesh-study-a-partial.json TV1 compat:12:1 aligned:8:1 aligned:12:1 aligned:16:1
+18:49:06 done mesh-study-a-partial rc=0 rss=10.41GB est=11.5GB wall=165s :: {"spec": "aligned:16:1", "dofs": 81675, "W": 92.3093, "stages": {"S0": 25.111, "S1": 3.4602, "S2": 340.0696, "S3": 72.3362, "S4": 92.3093}, "s": 90.2, "factor_s": 77.6}
+18:49:21 sched jobs-main.txt finished; failed=['P-h17.678', 'mem-P-h17.678']
+18:49:28 start P-h17.678 free=68% est=7.0GB workers=1 :: .venv/bin/python scripts/hu_run.py forward P 17.678 results-rerun/04/runs/P-h17.678.json nzg=1 degree=2 thin_et=1
+18:49:28 start mem-P-h17.678 free=68% est=7.0GB workers=2 :: .venv/bin/python scripts/hu_run.py forward P 17.678 results-rerun/04/runs/mem-P-h17.678.json nzg=1 degree=2 thin_et=1
+18:49:28 start verify-square-n60 free=68% est=3.0GB workers=3 :: .venv/bin/python scripts/hu_nl_verify.py results-rerun/06/verify-square-n60.json n=60
+18:52:13 done verify-square-n60 rc=0 rss=0.70GB est=3.0GB wall=165s ::   h=12.5: FE K_cr 0.02541 1/m vs patent 0.02956 (ratio 0.8596); e_cr FE 0.02762 vs eq. (43) 0.021203966992674347 (95 s)
+18:52:13 start nl-q-h20-eig0 free=68% est=1.0GB workers=3 :: .venv/bin/python scripts/hu_nl_run.py path results-rerun/06/nl-q-h20-eig0.json h=20 supports=1 eig=0
+18:53:28 done P-h17.678 rc=0 rss=6.59GB est=7.0GB wall=240s :: P h=17.678 nzg=1 deg=2 thin_et=1.0 {} dofs 90405 226.4 s (factor 194.5 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.6 D +2849.5 um (w/h 2.49) | step3: L +2790.0 S +3
+18:53:28 done mem-P-h17.678 rc=0 rss=6.59GB est=7.0GB wall=240s :: P h=17.678 nzg=1 deg=2 thin_et=1.0 {} dofs 90405 226.4 s (factor 193.9 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.6 D +2849.5 um (w/h 2.49) | step3: L +2790.0 S +3
+18:53:28 start chen-export-render free=65% est=3.0GB workers=2 :: .venv/bin/python scripts/rerun_chen_export_render.py P-ve-n16
+18:53:28 start chen-nl-export-render free=65% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_chen_nl_export_render.py nl-ve-h7.5
+18:53:43 done chen-export-render rc=0 rss=0.15GB est=3.0GB wall=15s :: results-rerun/05/viz/chen-field.npz (58110, 3) (52872, 4) [{"name": "s0", "T": 25.0, "W": 0.0}, {"name": "pi_hot", "T": 120.0, "W": -0.25124725450119106, "
+18:53:43 done chen-nl-export-render rc=0 rss=0.50GB est=3.0GB wall=15s :: results-rerun/07/viz/chen-nl-field.npz (58110, 3) [{"name": "s0", "T": 25.0, "W": 0.0}, {"name": "pi_hot", "T": 120.0, "W": -0.24507007152859928, "K_ratio"
+18:57:28 done nl-q-h20-eig0 rc=0 rss=0.35GB est=1.0GB wall=315s :: done in 303 s; assemble 125 s, factor 168 s, 6014 Newton iterations
+18:57:28 start render-cheng-still free=66% est=9.0GB workers=1 :: /opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_cheng.py -- still results-rerun/03/viz/cheng-still.png
+18:57:43 done render-cheng-still rc=0 rss=0.69GB est=9.0GB wall=15s :: Blender quit
+18:57:43 start render-cheng-frames free=66% est=9.0GB workers=1 :: /opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_cheng.py -- frames results-rerun/03/viz/cheng-frames
+18:58:43 done render-cheng-frames rc=0 rss=0.71GB est=9.0GB wall=60s :: Blender quit
+18:58:43 start encode-cheng free=66% est=1.0GB workers=1 :: /opt/local/bin/ffmpeg -y -loglevel error -framerate 30 -i results-rerun/03/viz/cheng-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 results-rerun/03/viz/cheng-process.mp4
+18:58:58 done encode-cheng rc=0 rss=1.17GB est=1.0GB wall=15s :: 
+18:58:58 start render-cheng-large-still free=66% est=9.0GB workers=1 :: /opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_cheng_large.py -- still results-rerun/03/viz/cheng-large-still.png
+18:59:13 done render-cheng-large-still rc=0 rss=0.69GB est=9.0GB wall=15s :: Blender quit
+18:59:13 start render-cheng-large-frames free=66% est=9.0GB workers=1 :: /opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_cheng_large.py -- frames results-rerun/03/viz/cheng-large-frames
+19:00:13 done render-cheng-large-frames rc=0 rss=0.71GB est=9.0GB wall=60s :: Blender quit
+19:00:13 start encode-cheng-large free=66% est=1.0GB workers=1 :: /opt/local/bin/ffmpeg -y -loglevel error -framerate 30 -i results-rerun/03/viz/cheng-large-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 results-rerun/03/viz/cheng-large-process.mp4
+19:00:28 done encode-cheng-large rc=0 rss=1.17GB est=1.0GB wall=15s :: 
+19:00:28 start render-chen-still free=66% est=9.0GB workers=1 :: CHEN_FIELD=results-rerun/05/viz/chen-field.npz /opt/homebrew/bin/blender -b -P scripts/render_blender_chen.py -- still results-rerun/05/viz/chen-still.png
+19:00:43 done render-chen-still rc=0 rss=0.71GB est=9.0GB wall=15s :: Blender quit
+19:00:43 start render-chen-frames free=66% est=9.0GB workers=1 :: CHEN_FIELD=results-rerun/05/viz/chen-field.npz /opt/homebrew/bin/blender -b -P scripts/render_blender_chen.py -- frames results-rerun/05/viz/chen-frames
+19:02:13 done render-chen-frames rc=0 rss=0.74GB est=9.0GB wall=90s :: Blender quit
+19:02:13 start encode-chen free=66% est=1.0GB workers=1 :: /opt/local/bin/ffmpeg -y -loglevel error -framerate 30 -i results-rerun/05/viz/chen-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 results-rerun/05/viz/chen-process.mp4
+19:02:28 done encode-chen rc=0 rss=1.19GB est=1.0GB wall=15s :: 
+19:02:28 start render-chen-nl-still free=66% est=9.0GB workers=1 :: CHEN_FIELD=results-rerun/07/viz/chen-nl-field.npz CHEN_TITLE="12인치 다중 다이 FOWLP 웨이퍼: 공정 단계별 휨 (기하 비선형 판)" CHEN_SUB="입력: Chen 외 2022 (CC BY 4.0) · 점탄성 EMC·PI, 기하 비선형 판, 자유 지지 · 앞쪽 1/4은 몰드를 빼고 그림" /opt/homebrew/bin/blender -b -P scripts/render_blender_chen.py -- still results-rerun/07/viz/chen-nl-still.png
+19:02:43 done render-chen-nl-still rc=0 rss=0.71GB est=9.0GB wall=15s :: Blender quit
+19:02:43 start render-chen-nl-frames free=66% est=9.0GB workers=1 :: CHEN_FIELD=results-rerun/07/viz/chen-nl-field.npz CHEN_TITLE="12인치 다중 다이 FOWLP 웨이퍼: 공정 단계별 휨 (기하 비선형 판)" CHEN_SUB="입력: Chen 외 2022 (CC BY 4.0) · 점탄성 EMC·PI, 기하 비선형 판, 자유 지지 · 앞쪽 1/4은 몰드를 빼고 그림" /opt/homebrew/bin/blender -b -P scripts/render_blender_chen.py -- frames results-rerun/07/viz/chen-nl-frames
+19:04:13 done render-chen-nl-frames rc=0 rss=0.74GB est=9.0GB wall=90s :: Blender quit
+19:04:13 start encode-chen-nl free=66% est=1.0GB workers=1 :: /opt/local/bin/ffmpeg -y -loglevel error -framerate 30 -i results-rerun/07/viz/chen-nl-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 results-rerun/07/viz/chen-nl-process.mp4
+19:04:28 done encode-chen-nl rc=0 rss=1.20GB est=1.0GB wall=15s :: 
+19:04:28 start render-hu-nl-still free=66% est=9.0GB workers=1 :: /opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_hu_nl.py -- still results-rerun/06/viz/hu-nl-still.png
+19:04:43 done render-hu-nl-still rc=0 rss=0.71GB est=9.0GB wall=15s :: Blender quit
+19:04:43 start render-hu-nl-frames free=66% est=9.0GB workers=1 :: /opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_hu_nl.py -- frames results-rerun/06/viz/hu-nl-frames
+19:06:13 done render-hu-nl-frames rc=0 rss=0.73GB est=9.0GB wall=90s :: Blender quit
+19:06:13 start encode-hu-nl free=66% est=1.0GB workers=1 :: /opt/local/bin/ffmpeg -y -loglevel error -framerate 24 -i results-rerun/06/viz/hu-nl-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 results-rerun/06/viz/hu-nl-process.mp4
+19:06:28 done encode-hu-nl rc=0 rss=1.17GB est=1.0GB wall=15s :: 
+19:06:43 sched jobs-final.txt finished; failed=[]
+19:08:00 start 02-fd-step-sweep-c free=65% est=2.0GB workers=1 :: .venv/bin/python scripts/bilayer_gradients.py --levels 2,3 --fd-steps 1e-2,1e-3,1e-4,1e-5,1e-6,1e-7 --fd-params alpha_EMC,E_EMC,dT,t_EMC --newton-level 1 --out results-rerun/02/02-fd-step-sweep-c.json
+19:08:00 start 02-cold-compile-c free=65% est=2.0GB workers=2 :: .venv/bin/python scripts/bilayer_gradients.py --levels 1 --fd-params dT --newton-level 1 --kernel-cache results-rerun/02/warp-cache-cold4 --out results-rerun/02/02-cold-compile-c.json
+19:08:15 done 02-fd-step-sweep-c rc=0 rss=0.20GB est=2.0GB wall=15s ::    final t_EMC - exact root = -1.961e-11 mm
+19:08:15 done 02-cold-compile-c rc=0 rss=0.24GB est=2.0GB wall=15s ::    final t_EMC - exact root = -1.961e-11 mm
+19:08:30 sched jobs-fix2.txt finished; failed=[]
+19:11:11 start P-h12.5 free=74% est=18.0GB workers=1 :: .venv/bin/python scripts/hu_run.py forward P 12.5 results-rerun/04/runs/P-h12.5.json nzg=1 degree=2 thin_et=1 save=results-rerun/04/viz/hu-field-P-h12.5.npz
+19:20:26 done P-h12.5 rc=0 rss=14.48GB est=18.0GB wall=555s :: P h=12.5 nzg=1 deg=2 thin_et=1.0 {} dofs 168777 546.5 s (factor 498.1 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L +1206.9 S +1642.7 D +2849.5 um (w/h 2.49) | step3: L +2790.1 S +38
+19:20:26 start paper-actual-h12.5 free=68% est=18.0GB workers=1 :: .venv/bin/python scripts/hu_run.py forward paper-actual 12.5 results-rerun/04/runs/paper-actual-h12.5.json nzg=1 degree=2 thin_et=1
+19:25:27 done paper-actual-h12.5 rc=0 rss=14.96GB est=18.0GB wall=300s :: paper-actual h=12.5 nzg=1 deg=2 thin_et=1.0 {} dofs 168777 297.8 s (factor 269.3 s) || step1: L -36.4 S -49.6 D -86.0 um (w/h 0.08) | step2: L +1261.5 S +1717.0 D +2978.5 um (w/h 2.61) | step3: L +711
+19:25:27 start paper-eqref-h12.5 free=68% est=18.0GB workers=1 :: .venv/bin/python scripts/hu_run.py forward paper-eqref 12.5 results-rerun/04/runs/paper-eqref-h12.5.json nzg=1 degree=2 thin_et=1
+19:30:42 done paper-eqref-h12.5 rc=0 rss=13.98GB est=18.0GB wall=315s :: paper-eqref h=12.5 nzg=1 deg=2 thin_et=1.0 {} dofs 168777 304.2 s (factor 274.2 s) || step1: L -36.4 S -49.6 D -86.0 um (w/h 0.08) | step2: L +1261.5 S +1717.0 D +2978.5 um (w/h 2.61) | step3: L +2489
+19:30:42 start paper-avgref-h12.5 free=67% est=18.0GB workers=1 :: .venv/bin/python scripts/hu_run.py forward paper-avgref 12.5 results-rerun/04/runs/paper-avgref-h12.5.json nzg=1 degree=2 thin_et=1
+19:36:12 done paper-avgref-h12.5 rc=0 rss=14.96GB est=18.0GB wall=330s :: paper-avgref h=12.5 nzg=1 deg=2 thin_et=1.0 {} dofs 168777 316.4 s (factor 285.8 s) || step1: L -36.4 S -49.6 D -86.0 um (w/h 0.08) | step2: L +1261.5 S +1717.0 D +2978.5 um (w/h 2.61) | step3: L +480
+19:36:12 start P-h12.5-dielcte0 free=65% est=18.0GB workers=1 :: .venv/bin/python scripts/hu_run.py forward P 12.5 results-rerun/04/runs/P-h12.5-dielcte0.json nzg=1 degree=2 thin_et=1 diel_cte=0
+19:45:12 done P-h12.5-dielcte0 rc=0 rss=14.96GB est=18.0GB wall=540s :: P h=12.5 nzg=1 deg=2 thin_et=1.0 {'diel_cte': 0.0} dofs 168777 527.0 s (factor 479.7 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L -171.6 S -233.5 D -405.1 um (w/h 0.35) | step3: L -
+19:45:12 start hu-compare free=69% est=2.0GB workers=1 :: .venv/bin/python scripts/rerun_hu_compare.py
+19:45:12 start hu-nl-compare free=69% est=2.0GB workers=2 :: .venv/bin/python scripts/rerun_hu_nl_compare.py nl-q-h10 nl-full-h20 nl-full-h20-imp
+19:45:12 start hu-export-render free=69% est=3.0GB workers=3 :: .venv/bin/python scripts/rerun_hu_export_render.py
+19:45:27 done hu-compare rc=0 rss=0.10GB est=2.0GB wall=15s :: | eqref | +61.5 | +72.5 | +61.6 | +62.3 | -11.1 | 157.1 (RM1) |
+19:45:27 done hu-nl-compare rc=0 rss=0.02GB est=2.0GB wall=15s :: VERDICT (protocol): neither explains the gap; matches the final value only: pins-down. Closest step-5 D: pins-down (408.2 um).
+19:45:27 done hu-export-render rc=0 rss=0.12GB est=3.0GB wall=15s :: results-rerun/04/viz/hu-render.npz (11, 47, 57, 3) [["g360", 0.0], ["a_rel", -83.4], ["step1", -215.0], ["b_cure", -83.4], ["step2", 2849.5], ["c_cure", -4
+19:45:27 start render-hu-still free=69% est=9.0GB workers=1 :: /opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_hu.py -- still results-rerun/04/viz/hu-still.png step5
+19:45:42 done render-hu-still rc=0 rss=0.71GB est=9.0GB wall=15s :: Blender quit
+19:45:42 start render-hu-frames free=69% est=9.0GB workers=1 :: /opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_hu.py -- frames results-rerun/04/viz/hu-frames 12 24
+19:46:42 done render-hu-frames rc=0 rss=0.73GB est=9.0GB wall=60s :: Blender quit
+19:46:42 start encode-hu free=69% est=1.0GB workers=1 :: /opt/local/bin/ffmpeg -y -loglevel error -framerate 24 -i results-rerun/04/viz/hu-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 results-rerun/04/viz/hu-process.mp4
+19:46:57 done encode-hu rc=0 rss=1.18GB est=1.0GB wall=15s :: 
+19:47:12 sched jobs-h125.txt finished; failed=[]

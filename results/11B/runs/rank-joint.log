@@ -1,0 +1,15 @@
+dominant six (largest change of the smallest relative q_up gap): ['drop200', 'Rtop', 'lam_mortar', 'th_mortar', 'Rp', 'T_below']
+  16 of 192 settings, 2 s
+  32 of 192 settings, 3 s
+  48 of 192 settings, 4 s
+  64 of 192 settings, 6 s
+  80 of 192 settings, 7 s
+  96 of 192 settings, 8 s
+  112 of 192 settings, 10 s
+  128 of 192 settings, 11 s
+  144 of 192 settings, 12 s
+  160 of 192 settings, 14 s
+  176 of 192 settings, 15 s
+  192 of 192 settings, 16 s
+joint: 192 settings, distinct q_up orders ['100-150-200-250'], dT_s orders ['100-150-200-250']
+done joint 16s

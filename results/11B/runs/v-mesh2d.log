@@ -1,0 +1,4 @@
+mesh2d p=0.10: max balance 3.5e-13; level 4 vs 3 relative change q_up 1.61e-04 dT_floor 1.36e-03; GCI(fine) q_up 1.43e-04 dT_floor 1.70e-03
+mesh2d p=0.20: max balance 8.9e-13; level 4 vs 3 relative change q_up 4.72e-04 dT_floor 2.12e-03; GCI(fine) q_up 3.14e-04 dT_floor 1.34e-03
+mesh2d p=0.25: max balance 1.1e-12; level 4 vs 3 relative change q_up 6.76e-04 dT_floor 2.71e-03; GCI(fine) q_up 4.50e-04 dT_floor 1.57e-03
+done mesh2d 0s

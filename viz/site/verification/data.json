@@ -1,0 +1,159 @@
+{
+ "note": "Derived by viz/site/verification/derive.py from warp-fem results at 865ca63; source file:line per block.",
+ "convergence": {
+  "source": "results/01-main-ps-q2.json, 01-q1-locking.json, 01-q2-nonaligned.json (.rows[].dofs, .rel_err_bottom)",
+  "q2_aligned": [
+   {
+    "dofs": 510,
+    "rel_err": 1.194231277752763e-10
+   },
+   {
+    "dofs": 1818,
+    "rel_err": 7.60717152929164e-11
+   },
+   {
+    "dofs": 6834,
+    "rel_err": -1.1472590446640288e-09
+   },
+   {
+    "dofs": 26466,
+    "rel_err": -4.938696922756243e-10
+   },
+   {
+    "dofs": 104130,
+    "rel_err": -2.006018969081349e-08
+   }
+  ],
+  "q1_aligned": [
+   {
+    "dofs": 156,
+    "rel_err": -0.4121084579911292
+   },
+   {
+    "dofs": 510,
+    "rel_err": -0.14911612618480186
+   },
+   {
+    "dofs": 1818,
+    "rel_err": -0.0419731911662116
+   },
+   {
+    "dofs": 6834,
+    "rel_err": -0.01083436195189967
+   },
+   {
+    "dofs": 26466,
+    "rel_err": -0.0027307824555331886
+   },
+   {
+    "dofs": 104130,
+    "rel_err": -0.0006840850275786515
+   }
+  ],
+  "q2_nonaligned": [
+   {
+    "dofs": 714,
+    "rel_err": 0.3890436846548514
+   },
+   {
+    "dofs": 2222,
+    "rel_err": -0.18805477034406534
+   },
+   {
+    "dofs": 7638,
+    "rel_err": -0.07533695517030656
+   },
+   {
+    "dofs": 28070,
+    "rel_err": -0.04054990899407664
+   },
+   {
+    "dofs": 107334,
+    "rel_err": -0.02108061005514023
+   }
+  ]
+ },
+ "gradient_cost": {
+  "source": "results/02-bilayer-gradients.md:161-165 (AD total; FD 4 parameters; FD all 9)",
+  "rows": [
+   {
+    "dofs": 510,
+    "ad_all9_s": 0.0031,
+    "fd4_s": 0.018,
+    "fd9_s": 0.039
+   },
+   {
+    "dofs": 1818,
+    "ad_all9_s": 0.0074,
+    "fd4_s": 0.042,
+    "fd9_s": 0.093
+   },
+   {
+    "dofs": 6834,
+    "ad_all9_s": 0.0286,
+    "fd4_s": 0.153,
+    "fd9_s": 0.344
+   },
+   {
+    "dofs": 26466,
+    "ad_all9_s": 0.133,
+    "fd4_s": 0.764,
+    "fd9_s": 1.717
+   },
+   {
+    "dofs": 104130,
+    "ad_all9_s": 1.3625,
+    "fd4_s": 9.213,
+    "fd9_s": 20.734
+   }
+  ],
+  "ad_rel_err": [
+   2.3e-11,
+   2e-08
+  ],
+  "fd_rel_err": [
+   1.9e-07,
+   0.00023
+  ],
+  "accuracy_source": "results/02-bilayer-gradients.md:10,13"
+ },
+ "chen_wafer": {
+  "source": "results/07-chen-nonlinear.md:26-28 (measured, 05 linear, 07 nonlinear plate), results/08-chen-nl-solid.md:23 (08 solid, VE)",
+  "steps": [
+   "1: after PI cure and cooling",
+   "2: after moulding and cooling",
+   "3: after grinding"
+  ],
+  "steps_source": "results/05-chen2022-fowlp.md:113-117",
+  "measured": [
+   0.16,
+   0.887,
+   0.62
+  ],
+  "linear_05": [
+   0.128,
+   1.493,
+   1.006
+  ],
+  "nonlinear_plate_07": [
+   0.128,
+   1.192,
+   0.851
+  ],
+  "nonlinear_solid_08": [
+   0.127494,
+   1.190054,
+   0.849391
+  ]
+ },
+ "hu_panel": {
+  "source": "results/06-hu-nonlinear.md:30-35 (step-5 corner warpage D, mm)",
+  "measured": 0.46,
+  "linear": 12.66,
+  "nonlinear_free": 8.96,
+  "flat_table_rdl_up": 4.14,
+  "flat_table_rdl_down": 2.05,
+  "corner_pins_rdl_up": 21.4,
+  "corner_pins_rdl_down": 0.41
+ }
+}

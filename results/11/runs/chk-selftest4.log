@@ -1,0 +1,13 @@
+PASS identical -> all agree
+PASS heat x1.3 -> P1 fails, P2/P3 hold
+PASS heat x1.10 -> P1 holds
+PASS return +0.7 K -> P2 fails
+PASS return +0.4 K -> P2 holds
+PASS flux +0.7 W/m2 offset -> P3 fails
+PASS flux +0.2 W/m2 offset -> P3 holds
+PASS flux time-reversed -> P3 fails on order
+PASS reversed series -> S1 fails
+PASS verdicts all agree -> fit/fit
+PASS one setting fails P1 -> not decidable
+PASS all settings fail P1 -> disagrees/not fit
+done selftest failures=0

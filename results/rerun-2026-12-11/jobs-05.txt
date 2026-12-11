@@ -1,0 +1,80 @@
+05|ve-verify|1|4|c05|-|.venv/bin/python scripts/chen_ve_verify.py {out}/ve-verify.json
+05|smoke-check-n4|1|4|c05|-|.venv/bin/python scripts/chen_staged_check.py {out}/smoke-check-n4.json 4
+05|check-n8|1.5|4|c05|-|.venv/bin/python scripts/chen_staged_check.py {out}/check-n8.json 8
+05|check-n12|2|4|c05|-|.venv/bin/python scripts/chen_staged_check.py {out}/check-n12.json 12
+05|timing-n12|3|4|c05|-|.venv/bin/python scripts/chen_timing.py {out}/timing-n12.json 12 60
+05|patch-h3|3.5|4|c05p|-|.venv/bin/python scripts/chen_patch_check.py {out}/patch-h3.json 3
+05|patch-h2|3.5|4|c05p|-|.venv/bin/python scripts/chen_patch_check.py {out}/patch-h2.json 2
+05|patch-h1.5|6.0|4|c05p|-|.venv/bin/python scripts/chen_patch_check.py {out}/patch-h1.5.json 1.5
+05|P-el-n16|2.5|4|c05el16|-|.venv/bin/python scripts/rerun_chen_run.py P-el-n16 mode=el n=16 keep=1
+05|P-ve-n16|5.0|4|c05ve16|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n16 mode=ve n=16 ncool=120 keep=1
+05|P-el-n16-a0|2.5|4|c05el16|-|.venv/bin/python scripts/rerun_chen_run.py P-el-n16-a0 mode=el n=16 a_emc1=0
+05|P-ve-n16-a0|6.0|4|c05ve16|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n16-a0 mode=ve n=16 ncool=120 a_emc1=0
+05|R-pi-r16-el|2.0|4|c05el16|-|.venv/bin/python scripts/rerun_chen_run.py R-pi-r16-el mode=el n=16 hist=paper-pi stack=r16
+05|R-pi-r16ox-el|2.0|4|c05el16|-|.venv/bin/python scripts/rerun_chen_run.py R-pi-r16ox-el mode=el n=16 hist=paper-pi stack=r16ox
+05|R-pi-r12ox-el|2.0|4|c05el16|-|.venv/bin/python scripts/rerun_chen_run.py R-pi-r12ox-el mode=el n=16 hist=paper-pi stack=r12ox
+05|R-mould-r16-el|2.5|4|c05el16|-|.venv/bin/python scripts/rerun_chen_run.py R-mould-r16-el mode=el n=16 hist=paper-mould stack=r16
+05|R-pi-r16-ve|4.5|4|c05ve16|-|.venv/bin/python scripts/rerun_chen_run.py R-pi-r16-ve mode=ve n=16 ncool=120 hist=paper-pi stack=r16
+05|R-pi-r16ox-ve|5.0|4|c05ve16|-|.venv/bin/python scripts/rerun_chen_run.py R-pi-r16ox-ve mode=ve n=16 ncool=120 hist=paper-pi stack=r16ox
+05|R-pi-r12ox-ve|5.0|4|c05ve16|-|.venv/bin/python scripts/rerun_chen_run.py R-pi-r12ox-ve mode=ve n=16 ncool=120 hist=paper-pi stack=r12ox
+05|R-mould-r16-ve|5.0|4|c05ve16|-|.venv/bin/python scripts/rerun_chen_run.py R-mould-r16-ve mode=ve n=16 ncool=120 hist=paper-mould stack=r16
+05|P-ve-n16-full|5.5|4|c05ve16|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n16-full mode=ve n=16 ncool=120 hist=full
+05|P-el-n8|1.0|4|c05el8|-|.venv/bin/python scripts/rerun_chen_run.py P-el-n8 mode=el n=8
+05|P-el-n12|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py P-el-n12 mode=el n=12
+05|P-el-n24|5.5|4|c05el24|-|.venv/bin/python scripts/rerun_chen_run.py P-el-n24 mode=el n=24
+05|P-ve-n8|1.5|4|c05ve8|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n8 mode=ve n=8 ncool=120
+05|P-ve-n12|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n12 mode=ve n=12 ncool=120
+05|P-el-n12-z2|3.0|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py P-el-n12-z2 mode=el n=12 nel_c1=2 nel_mould=2
+05|P-el-n12-g3|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py P-el-n12-g3 mode=el n=12 nz_gauss=3
+05|P-ve-n12-z2|6.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n12-z2 mode=ve n=12 ncool=120 nel_c1=2 nel_mould=2
+05|P-ve-n12-g3|3.5|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n12-g3 mode=ve n=12 ncool=120 nz_gauss=3
+05|P-ve-n12-c30|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n12-c30 mode=ve n=12 ncool=30
+05|P-ve-n12-c60|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n12-c60 mode=ve n=12 ncool=60
+05|P-ve-n12-c240|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n12-c240 mode=ve n=12 ncool=240
+05|B-el-embedded|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py B-el-embedded mode=el n=12 films=embedded
+05|B-el-fcu0|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py B-el-fcu0 mode=el n=12 f_cu=0
+05|B-el-fcu0.6|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py B-el-fcu0.6 mode=el n=12 f_cu=0.6
+05|B-el-ox300|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py B-el-ox300 mode=el n=12 ox_T=300
+05|B-el-cu120|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py B-el-cu120 mode=el n=12 cu_T=120
+05|B-el-grind375|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py B-el-grind375 mode=el n=12 grind_h=0.375
+05|B-ve-embedded|3.5|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py B-ve-embedded mode=ve n=12 ncool=120 films=embedded
+05|B-ve-fcu0|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py B-ve-fcu0 mode=ve n=12 ncool=120 f_cu=0
+05|B-ve-fcu0.6|2.5|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py B-ve-fcu0.6 mode=ve n=12 ncool=120 f_cu=0.6
+05|B-ve-ox300|3.5|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py B-ve-ox300 mode=ve n=12 ncool=120 ox_T=300
+05|B-ve-cu120|3.5|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py B-ve-cu120 mode=ve n=12 ncool=120 cu_T=120
+05|B-ve-grind375|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py B-ve-grind375 mode=ve n=12 ncool=120 grind_h=0.375
+05|B-ve-cool10min|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py B-ve-cool10min mode=ve n=12 ncool=120 cool_emc=600
+05|V-emc2|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py V-emc2 mode=ve n=12 ncool=120 a_emc1=8e-6 a_emc2=30e-6
+05|V-emc3|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py V-emc3 mode=ve n=12 ncool=120 a_emc1=10e-6 a_emc2=40e-6
+05|V-mould400|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py V-mould400 mode=ve n=12 ncool=120 mould_h=0.400
+05|V-mould450|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py V-mould450 mode=ve n=12 ncool=120 mould_h=0.450
+05|V-mould550|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py V-mould550 mode=ve n=12 ncool=120 mould_h=0.550
+05|V-mould700|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py V-mould700 mode=ve n=12 ncool=120 mould_h=0.700
+05|D-si700|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py D-si700 mode=el n=12 hist=debond carrier2=si t_c2=0.7
+05|D-si800|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py D-si800 mode=el n=12 hist=debond carrier2=si t_c2=0.8
+05|D-si900|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py D-si900 mode=el n=12 hist=debond carrier2=si t_c2=0.9
+05|D-si1000|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py D-si1000 mode=el n=12 hist=debond carrier2=si t_c2=1.0
+05|D-gl700|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py D-gl700 mode=el n=12 hist=debond carrier2=glass t_c2=0.7
+05|D-gl800|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py D-gl800 mode=el n=12 hist=debond carrier2=glass t_c2=0.8
+05|D-gl900|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py D-gl900 mode=el n=12 hist=debond carrier2=glass t_c2=0.9
+05|D-gl1000|1.5|4|c05el12|-|.venv/bin/python scripts/rerun_chen_run.py D-gl1000 mode=el n=12 hist=debond carrier2=glass t_c2=1.0
+05|S-shift+|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-shift+ mode=ve n=12 ncool=120 emc_shift=0.25
+05|S-shift-|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-shift- mode=ve n=12 ncool=120 emc_shift=-0.25
+05|S-shift+h|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-shift+h mode=ve n=12 ncool=120 emc_shift=0.125
+05|S-shift-h|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-shift-h mode=ve n=12 ncool=120 emc_shift=-0.125
+05|S-slope+|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-slope+ mode=ve n=12 ncool=120 emc_slope=1.05
+05|S-slope-|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-slope- mode=ve n=12 ncool=120 emc_slope=0.95
+05|S-Escale+|2.5|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-Escale+ mode=ve n=12 ncool=120 emc_Escale=1.05
+05|S-Escale-|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-Escale- mode=ve n=12 ncool=120 emc_Escale=0.95
+05|S-a1+|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-a1+ mode=ve n=12 ncool=120 a_emc1=7.35e-6
+05|S-a1-|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-a1- mode=ve n=12 ncool=120 a_emc1=6.65e-6
+05|S-diet+|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-diet+ mode=ve n=12 ncool=120 die_t_scale=1.01
+05|S-diet-|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-diet- mode=ve n=12 ncool=120 die_t_scale=0.99
+05|S-diet+h|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-diet+h mode=ve n=12 ncool=120 die_t_scale=1.005
+05|S-diet-h|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-diet-h mode=ve n=12 ncool=120 die_t_scale=0.995
+05|S-pishift+|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-pishift+ mode=ve n=12 ncool=120 pi_shift=0.25
+05|S-pishift-|3.0|4|c05ve12|-|.venv/bin/python scripts/rerun_chen_run.py S-pishift- mode=ve n=12 ncool=120 pi_shift=-0.25
+05|P-ve-n24|11.5|4|c05ve24|-|.venv/bin/python scripts/rerun_chen_run.py P-ve-n24 mode=ve n=24 ncool=120
+05|P-el-n32|8.5|4|c05el32|-|.venv/bin/python scripts/rerun_chen_run.py P-el-n32 mode=el n=32
+05|patch-h1.0|8.6|4|c05p|-|.venv/bin/python scripts/chen_patch_check.py {out}/patch-h1.0.json 1.0
+05|patch-ve-h3|10.0|4|c05p|-|.venv/bin/python scripts/chen_patch_check.py {out}/patch-ve-h3.json 3.0 ve

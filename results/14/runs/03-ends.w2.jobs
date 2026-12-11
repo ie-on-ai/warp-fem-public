@@ -1,0 +1,24 @@
+{"id": "03-emc_E-lo", "x": {"emc_E": 0.6847357833389269}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-pp_cte-hi", "x": {"pp_cte": 1.3075195005059923}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-sm_cte-lo", "x": {"sm_cte": 0.693129526946954}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-sm_E-hi", "x": {"sm_E": 1.3117315136323073}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-T_bond-lo", "x": {"T_bond": 200.0}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-E_si-hi", "x": {"E_si": 196.0}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-cte_si-lo", "x": {"cte_si": 1.96}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-cte_cu-hi", "x": {"cte_cu": 21.19}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-T_emc-lo", "x": {"T_emc": 150.0}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-rho_cu-lo", "x": {"rho_cu": 0.7}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-nu_cu-lo", "x": {"nu_cu": 0.23800000000000002}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-nu_emc-hi", "x": {"nu_emc": 0.39}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-nu_sm-lo", "x": {"nu_sm": 0.245}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-pkg-hi", "x": {"pkg": 15.05}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-die_y-lo", "x": {"die_y": 8.149999999999999}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-bump-hi", "x": {"bump": 40.5}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-sub1-lo", "x": {"sub1": 15.5}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-sub2-hi", "x": {"sub2": 45.5}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-sub4-lo", "x": {"sub4": 44.5}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-sub5-hi", "x": {"sub5": 18.5}, "vehicles": ["TV1", "TV2", "TV3"], "n": 12}
+{"id": "03-emc_TV1-lo", "x": {"emc_TV1": 429.5}, "vehicles": ["TV1"], "n": 12}
+{"id": "03-die_TV1-hi", "x": {"die_TV1": 200.5}, "vehicles": ["TV1"], "n": 12}
+{"id": "03-die_TV2-lo", "x": {"die_TV2": 199.5}, "vehicles": ["TV2"], "n": 12}
+{"id": "03-emc_TV3-hi", "x": {"emc_TV3": 450.5}, "vehicles": ["TV3"], "n": 12}

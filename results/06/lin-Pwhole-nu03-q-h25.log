@@ -1,0 +1,12 @@
+hu_nl_run path h=25.0 full=False linear=True imp=0 alpha=1 nu=0.3 whole=1 cu230=0: 192 elements, 2652 dofs, cell <= 31.1 mm
+  a_rel   T= 230.0  L      -34.4  S      -46.8  D      -81.3 um  K1 -0.00076 K2 -0.00076 1/m  w/h 0.07  neg None  eig []  (0 s)
+  step1   T=  25.0  L      -88.7  S     -120.8  D     -209.5 um  K1 -0.00197 K2 -0.00197 1/m  w/h 0.18  neg None  eig []  (0 s)
+  b_cure  T= 230.0  L      -34.4  S      -46.8  D      -81.3 um  K1 -0.00076 K2 -0.00076 1/m  w/h 0.07  neg None  eig []  (0 s)
+  step2   T=  25.0  L    +1076.4  S    +1465.1  D    +2541.5 um  K1 +0.02392 K2 +0.02392 1/m  w/h 2.22  neg None  eig []  (0 s)
+  c_cure  T= 230.0  L    -2315.3  S    -3151.4  D    -5466.8 um  K1 -0.05145 K2 -0.05145 1/m  w/h 4.78  neg None  eig []  (0 s)
+  step3   T=  25.0  L    +2430.9  S    +3308.8  D    +5739.7 um  K1 +0.05402 K2 +0.05402 1/m  w/h 5.02  neg None  eig []  (0 s)
+  d_cure  T= 230.0  L    -2822.0  S    -3841.1  D    -6663.1 um  K1 -0.06271 K2 -0.06271 1/m  w/h 5.83  neg None  eig []  (0 s)
+  step4   T=  25.0  L    +3539.3  S    +4817.4  D    +8356.7 um  K1 +0.07865 K2 +0.07865 1/m  w/h 7.31  neg None  eig []  (0 s)
+  e_cure  T= 230.0  L    -3084.3  S    -4198.1  D    -7282.4 um  K1 -0.06854 K2 -0.06854 1/m  w/h 6.37  neg None  eig []  (0 s)
+  step5   T=  25.0  L    +4693.5  S    +6388.4  D   +11081.9 um  K1 +0.10430 K2 +0.10430 1/m  w/h 9.70  neg None  eig []  (0 s)
+done in 4 s; assemble 1 s, factor 3 s, 107 Newton iterations

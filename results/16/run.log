@@ -1,0 +1,81 @@
+13:41:36 start Vblock free=79% :: ve16_verify block
+13:41:36 start Velastic free=79% :: ve16_verify elastic
+13:41:37 done Vblock rc=0 rss=0.14GB :: block: ALL PASS (4 checks)
+13:42:55 done Velastic rc=0 rss=3.98GB :: elastic: ALL PASS (6 checks)
+13:48:19 start 16-TV2-primary free=79% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "primary", "n": 12, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+13:48:19 start 16-TV1-primary free=79% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "primary", "n": 12, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+13:48:19 start 16-TV3-primary free=79% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "primary", "n": 12, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+13:52:00 done 16-TV2-primary rc=0 rss=3.22GB :: w1 221.1 s W=130.4180 um factor=1 cg=3380
+13:52:00 start 16-TV2-E0A-TrA-tc-lo free=80% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "E0A-TrA-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 146.35294117647058, "t_cool": 600.0}}
+13:52:01 done 16-TV3-primary rc=0 rss=3.24GB :: w2 222.0 s W=123.4154 um factor=1 cg=3380
+13:52:01 start 16-TV3-E0A-TrA-tc-lo free=80% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "E0A-TrA-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 146.35294117647058, "t_cool": 600.0}}
+13:52:02 done 16-TV1-primary rc=0 rss=3.25GB :: w0 223.0 s W=143.1543 um factor=1 cg=3359
+13:52:02 start 16-TV1-E0A-TrA-tc-lo free=80% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "E0A-TrA-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 146.35294117647058, "t_cool": 600.0}}
+13:55:12 done 16-TV2-E0A-TrA-tc-lo rc=0 rss=3.22GB :: w1 191.8 s W=126.7607 um factor=1 cg=3357
+13:55:12 start 16-TV2-E0A-TrA-tc-hi free=80% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "E0A-TrA-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 146.35294117647058, "t_cool": 21600.0}}
+13:55:13 done 16-TV3-E0A-TrA-tc-lo rc=0 rss=3.24GB :: w2 192.6 s W=119.2280 um factor=1 cg=3353
+13:55:13 start 16-TV3-E0A-TrA-tc-hi free=80% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "E0A-TrA-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 146.35294117647058, "t_cool": 21600.0}}
+13:55:16 done 16-TV1-E0A-TrA-tc-lo rc=0 rss=3.25GB :: w0 194.6 s W=139.6276 um factor=1 cg=3347
+13:55:16 start 16-TV1-E0A-TrA-tc-hi free=80% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "E0A-TrA-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 146.35294117647058, "t_cool": 21600.0}}
+13:58:24 done 16-TV2-E0A-TrA-tc-hi rc=0 rss=3.22GB :: w1 192.8 s W=138.4901 um factor=1 cg=3404
+13:58:24 start 16-TV2-E0A-TrB-tc-lo free=80% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "E0A-TrB-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 149.175, "t_cool": 600.0}}
+13:58:26 done 16-TV3-E0A-TrA-tc-hi rc=0 rss=3.24GB :: w2 192.3 s W=132.6934 um factor=1 cg=3400
+13:58:26 start 16-TV3-E0A-TrB-tc-lo free=80% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "E0A-TrB-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 149.175, "t_cool": 600.0}}
+13:58:32 done 16-TV1-E0A-TrA-tc-hi rc=0 rss=3.25GB :: w0 195.7 s W=150.9295 um factor=1 cg=3380
+13:58:32 start 16-TV1-E0A-TrB-tc-lo free=80% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "E0A-TrB-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 149.175, "t_cool": 600.0}}
+14:01:36 done 16-TV2-E0A-TrB-tc-lo rc=0 rss=3.22GB :: w1 191.8 s W=121.8862 um factor=1 cg=3307
+14:01:36 start 16-TV2-E0A-TrB-tc-hi free=81% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "E0A-TrB-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 149.175, "t_cool": 21600.0}}
+14:01:37 done 16-TV3-E0A-TrB-tc-lo rc=0 rss=3.24GB :: w2 191.4 s W=113.6560 um factor=1 cg=3303
+14:01:37 start 16-TV3-E0A-TrB-tc-hi free=81% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "E0A-TrB-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 149.175, "t_cool": 21600.0}}
+14:01:45 done 16-TV1-E0A-TrB-tc-lo rc=0 rss=3.25GB :: w0 193.2 s W=134.9250 um factor=1 cg=3289
+14:01:45 start 16-TV1-E0A-TrB-tc-hi free=81% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "E0A-TrB-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 149.175, "t_cool": 21600.0}}
+14:04:52 done 16-TV2-E0A-TrB-tc-hi rc=0 rss=3.22GB :: w1 195.7 s W=133.5266 um factor=1 cg=3417
+14:04:52 start 16-TV2-E0B-TrA-tc-lo free=81% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "E0B-TrA-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 146.35294117647058, "t_cool": 600.0}}
+14:04:57 done 16-TV3-E0A-TrB-tc-hi rc=0 rss=3.24GB :: w2 199.6 s W=127.0074 um factor=1 cg=3415
+14:04:57 start 16-TV3-E0B-TrA-tc-lo free=81% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "E0B-TrA-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 146.35294117647058, "t_cool": 600.0}}
+14:05:03 done 16-TV1-E0A-TrB-tc-hi rc=0 rss=3.25GB :: w0 198.0 s W=146.1432 um factor=1 cg=3406
+14:05:03 start 16-TV1-E0B-TrA-tc-lo free=80% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "E0B-TrA-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 146.35294117647058, "t_cool": 600.0}}
+14:08:03 done 16-TV2-E0B-TrA-tc-lo rc=0 rss=3.22GB :: w1 190.9 s W=127.2189 um factor=1 cg=3356
+14:08:03 start 16-TV2-E0B-TrA-tc-hi free=81% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "E0B-TrA-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 146.35294117647058, "t_cool": 21600.0}}
+14:08:08 done 16-TV3-E0B-TrA-tc-lo rc=0 rss=3.24GB :: w2 191.5 s W=119.7202 um factor=1 cg=3353
+14:08:08 start 16-TV3-E0B-TrA-tc-hi free=81% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "E0B-TrA-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 146.35294117647058, "t_cool": 21600.0}}
+14:08:18 done 16-TV1-E0B-TrA-tc-lo rc=0 rss=3.25GB :: w0 195.0 s W=140.0786 um factor=1 cg=3345
+14:08:18 start 16-TV1-E0B-TrA-tc-hi free=81% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "E0B-TrA-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 146.35294117647058, "t_cool": 21600.0}}
+14:11:19 done 16-TV2-E0B-TrA-tc-hi rc=0 rss=3.22GB :: w1 196.4 s W=138.9342 um factor=1 cg=3404
+14:11:19 start 16-TV2-E0B-TrB-tc-lo free=81% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "E0B-TrB-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 149.175, "t_cool": 600.0}}
+14:11:25 done 16-TV3-E0B-TrA-tc-hi rc=0 rss=3.24GB :: w2 196.7 s W=133.1736 um factor=1 cg=3400
+14:11:25 start 16-TV3-E0B-TrB-tc-lo free=80% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "E0B-TrB-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 149.175, "t_cool": 600.0}}
+14:11:38 done 16-TV1-E0B-TrA-tc-hi rc=0 rss=3.25GB :: w0 200.0 s W=151.3656 um factor=1 cg=3380
+14:11:38 start 16-TV1-E0B-TrB-tc-lo free=81% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "E0B-TrB-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 149.175, "t_cool": 600.0}}
+14:14:25 done 16-TV2-E0B-TrB-tc-lo rc=0 rss=3.22GB :: w1 185.6 s W=122.3499 um factor=1 cg=3304
+14:14:25 start 16-TV2-E0B-TrB-tc-hi free=81% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "E0B-TrB-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 149.175, "t_cool": 21600.0}}
+14:14:35 done 16-TV3-E0B-TrB-tc-lo rc=0 rss=3.24GB :: w2 190.5 s W=114.1527 um factor=1 cg=3300
+14:14:35 start 16-TV3-E0B-TrB-tc-hi free=81% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "E0B-TrB-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 149.175, "t_cool": 21600.0}}
+14:14:48 done 16-TV1-E0B-TrB-tc-lo rc=0 rss=3.25GB :: w0 189.5 s W=135.3820 um factor=1 cg=3291
+14:14:48 start 16-TV1-E0B-TrB-tc-hi free=81% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "E0B-TrB-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 149.175, "t_cool": 21600.0}}
+14:17:36 done 16-TV2-E0B-TrB-tc-hi rc=0 rss=3.22GB :: w1 191.5 s W=133.9765 um factor=1 cg=3419
+14:17:36 start 16-TV2-scn-E0-25C free=80% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "scn-E0-25C", "n": 12, "n_steps": 120, "expect": {"E0": 20700.0, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+14:17:52 done 16-TV3-E0B-TrB-tc-hi rc=0 rss=3.24GB :: w2 196.1 s W=127.4925 um factor=1 cg=3413
+14:17:52 start 16-TV3-scn-E0-25C free=80% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "scn-E0-25C", "n": 12, "n_steps": 120, "expect": {"E0": 20700.0, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+14:18:05 done 16-TV1-E0B-TrB-tc-hi rc=0 rss=3.25GB :: w0 196.9 s W=146.5855 um factor=1 cg=3406
+14:18:05 start 16-TV1-scn-E0-25C free=80% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "scn-E0-25C", "n": 12, "n_steps": 120, "expect": {"E0": 20700.0, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+14:20:52 done 16-TV2-scn-E0-25C rc=0 rss=3.22GB :: w1 195.9 s W=119.8092 um factor=1 cg=3402
+14:20:52 start 16-TV2-scn-Tr-onset free=80% :: w1 {"protocol": "16-hashed", "tv": "TV2", "setting": "scn-Tr-onset", "n": 12, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 141.10484692951584, "t_cool": 3600.0}}
+14:21:06 done 16-TV3-scn-E0-25C rc=0 rss=3.24GB :: w2 194.1 s W=112.0751 um factor=1 cg=3396
+14:21:06 start 16-TV3-scn-Tr-onset free=80% :: w2 {"protocol": "16-hashed", "tv": "TV3", "setting": "scn-Tr-onset", "n": 12, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 141.10484692951584, "t_cool": 3600.0}}
+14:21:20 done 16-TV1-scn-E0-25C rc=0 rss=3.25GB :: w0 195.6 s W=132.6802 um factor=1 cg=3386
+14:21:20 start 16-TV1-scn-Tr-onset free=80% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "scn-Tr-onset", "n": 12, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 141.10484692951584, "t_cool": 3600.0}}
+14:24:03 done 16-TV2-scn-Tr-onset rc=0 rss=3.22GB :: w1 190.8 s W=142.0864 um factor=1 cg=3379
+14:24:17 done 16-TV3-scn-Tr-onset rc=0 rss=3.24GB :: w2 191.1 s W=136.7853 um factor=1 cg=3377
+14:24:27 done 16-TV1-scn-Tr-onset rc=0 rss=3.25GB :: w0 187.0 s W=154.4046 um factor=1 cg=3353
+14:24:28 start 16-TV1-primary-ns240 free=80% :: w2 {"protocol": "16-hashed", "tv": "TV1", "setting": "primary", "n": 12, "n_steps": 240, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+14:24:28 start 16-TV1-primary-ns60 free=80% :: w1 {"protocol": "16-hashed", "tv": "TV1", "setting": "primary", "n": 12, "n_steps": 60, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+14:24:28 start 16-TV1-primary-ns30 free=80% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "primary", "n": 12, "n_steps": 30, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+14:25:41 done 16-TV1-primary-ns30 rc=0 rss=3.26GB :: w0 73.2 s W=144.7814 um factor=1 cg=874
+14:25:41 start 16-TV1-primary-N8 free=80% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "primary", "n": 8, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+14:26:28 done 16-TV1-primary-ns60 rc=0 rss=3.25GB :: w1 119.9 s W=143.5143 um factor=1 cg=1725
+14:26:42 done 16-TV1-primary-N8 rc=0 rss=3.26GB :: w0 60.8 s W=144.2401 um factor=1 cg=3346
+14:30:06 done 16-TV1-primary-ns240 rc=0 rss=3.25GB :: w2 337.9 s W=143.0580 um factor=1 cg=6543
+14:30:06 start 16-TV1-primary-N16 free=80% :: w0 {"protocol": "16-hashed", "tv": "TV1", "setting": "primary", "n": 16, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+14:37:23 done 16-TV1-primary-N16 rc=0 rss=7.13GB :: w0 436.8 s W=142.6113 um factor=1 cg=3409
+14:37:23 phase2 complete

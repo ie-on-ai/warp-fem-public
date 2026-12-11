@@ -1,0 +1,2 @@
+P A018 overrides {"Rp": 0.115, "Rtop": 0.12, "dT_room": -0.22, "lam_scr": 1.6} extra {"dtsup": 0.0, "fscale": 0.95}
+done A018 wall 72s heat_total_kWh 185.855

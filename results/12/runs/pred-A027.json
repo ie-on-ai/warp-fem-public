@@ -1,0 +1,23 @@
+{
+ "id": "A027",
+ "level": 3,
+ "period": "comp",
+ "nodes": 1494,
+ "P_overrides": {
+  "Rp": 0.245,
+  "Rtop": 0.12,
+  "lam_scr": 1.6,
+  "dT_room": -0.22
+ },
+ "extra": {
+  "fscale": 1.05,
+  "dtsup": 0.0
+ },
+ "wall_s": 66.7924919128418,
+ "heat_total_kWh": 177.81544726941306,
+ "n_ret": {
+  "C1": 519,
+  "C2": 518,
+  "C3": 517
+ }
+}

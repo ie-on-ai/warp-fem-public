@@ -1,0 +1,27 @@
+# NN|id|est_gb|threads|fam|after|command
+00|run-diffusion|1|4|c00|-|.venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_diffusion.py --headless --device cpu --resolution 50 --degree 2
+00|run-diffusion-warm|1|4|c00|run-diffusion|.venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_diffusion.py --headless --device cpu --resolution 50 --degree 2
+00|run-mixed-elast|1|4|c00|-|.venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_mixed_elasticity.py --headless --device cpu --resolution 25 --degree 2 --quiet
+00|run-mixed-elast-warm|1|4|c00|run-mixed-elast|.venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_mixed_elasticity.py --headless --device cpu --resolution 25 --degree 2 --quiet
+00|run-contact-2|1|4|c00|-|.venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_nonconforming_contact.py --headless --device cpu --resolution 32 --num-steps 2
+00|run-contact-5|1|4|c00|run-contact-2|.venv/bin/python .venv/lib/python3.12/site-packages/warp/examples/fem/example_nonconforming_contact.py --headless --device cpu --resolution 32 --num-steps 5
+00|sketch-thermal-rhs|1|4|c00|-|.venv/bin/python scripts/sketch_thermal_rhs.py
+01|01-main-ps-q2|2|4|c01|-|.venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4,8,16 --nx-per-k 25 --degree 2 --model plane_stress --cg-max-k 4 --kernel-cache {out}/warp-cache-cold --out {out}/01-main-ps-q2.json
+01|01-plane-strain-q2|2|4|c01|01-main-ps-q2|.venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4,8,16 --degree 2 --model plane_strain --no-cg --out {out}/01-plane-strain-q2.json
+01|01-q1-locking|2|4|c01|01-main-ps-q2|.venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4,8,16,32 --degree 1 --model plane_stress --no-cg --out {out}/01-q1-locking.json
+01|01-q1-sweep-length|1|4|c01|01-main-ps-q2|.venv/bin/python scripts/bilayer_timoshenko.py --levels 1,1,1,1,1 --nx 5,10,25,50,100 --degree 1 --model plane_stress --no-cg --out {out}/01-q1-sweep-length.json
+01|01-q1-sweep-thickness|1|4|c01|01-main-ps-q2|.venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4,8 --nx 50,50,50,50 --degree 1 --model plane_stress --no-cg --out {out}/01-q1-sweep-thickness.json
+01|01-q2-nonaligned|2|4|c01|01-main-ps-q2|.venv/bin/python scripts/bilayer_timoshenko.py --levels 3,5,9,17,33 --nx 25,50,100,200,400 --degree 2 --model plane_stress --no-cg --uniform --out {out}/01-q2-nonaligned.json
+01|01-q2-sweep-length|1|4|c01|01-main-ps-q2|.venv/bin/python scripts/bilayer_timoshenko.py --levels 1,1,1,1,1 --nx 5,10,25,50,100 --degree 2 --model plane_stress --no-cg --out {out}/01-q2-sweep-length.json
+01|01-q2-sweep-thickness|1|4|c01|01-main-ps-q2|.venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4,8 --nx 50,50,50,50 --degree 2 --model plane_stress --no-cg --out {out}/01-q2-sweep-thickness.json
+01|01-thin|2|4|c01|01-main-ps-q2|.venv/bin/python scripts/bilayer_timoshenko.py --levels 1,2,4 --nx 250,500,1000 --degree 2 --model plane_stress --thin 0.1 --no-cg --out {out}/01-thin.json
+01|01-check-roundoff|2|4|c01|-|.venv/bin/python scripts/check_roundoff.py
+01|01-profile-cg|2|4|c01|-|.venv/bin/python scripts/profile_cg.py
+01|01-check-fp64-literals|1|4|c01|-|.venv/bin/python scripts/check_fp64_literals.py
+02|02-main|2|4|c02|-|.venv/bin/python scripts/bilayer_gradients.py --levels 1,2,3,4,5 --fd-steps 1e-3,1e-5 --cg-level1 --newton-level 3 --out {out}/02-main.json
+02|02-fd-step-sweep|2|4|c02|02-main|.venv/bin/python scripts/bilayer_gradients.py --levels 2,3 --fd-steps 1e-2,1e-3,1e-4,1e-5,1e-6,1e-7 --out {out}/02-fd-step-sweep.json
+02|02-cold-compile|2|4|c02|02-main|.venv/bin/python scripts/bilayer_gradients.py --levels 1 --kernel-cache {out}/warp-cache-cold2 --out {out}/02-cold-compile.json
+02|02-cg-adjoint-timing|2|4|c02|02-main|.venv/bin/python scripts/time_cg_adjoint.py
+02|02-check-log-quiet-none|1|4|c02|-|.venv/bin/python scripts/check_log_quiet.py none
+02|02-check-log-quiet-quiet|1|4|c02|-|.venv/bin/python scripts/check_log_quiet.py quiet
+02|02-check-log-quiet-log|1|4|c02|-|.venv/bin/python scripts/check_log_quiet.py log

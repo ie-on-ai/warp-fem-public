@@ -1,0 +1,207 @@
+# Mesh study, model P (Q2, one element through the glass)
+| h (mm) | dofs | max cell | step1 D | step2 D | step3 D | step4 D | step5 D | wall (s) |
+|---|---|---|---|---|---|---|---|---|
+| 50 | 17955 | 57.0 | -215.03 | +2849.56 | +6630.76 | +9597.75 | +12661.64 | 9 |
+| 35.355 | 27531 | 39.4 | -215.03 | +2849.52 | +6630.75 | +9597.74 | +12661.63 | 19 |
+| 25 | 51975 | 31.1 | -215.03 | +2849.53 | +6630.91 | +9597.95 | +12661.91 | 48 |
+| 17.678 | 90405 | 25.3 | -215.03 | +2849.50 | +6630.86 | +9597.88 | +12661.83 | 226 |
+| 12.5 | 168777 | 15.6 | -215.03 | +2849.50 | +6630.96 | +9597.97 | +12661.87 | 547 |
+max |relative change| of any step value against h = 12.5: h=50: 4.5e-05, h=35.355: 3.5e-05, h=25: 1.6e-05, h=17.678: 2.0e-05, h=12.5: 0.0e+00
+step-5 D, h = 25 / 17.7 / 12.5: 12661.912 / 12661.832 / 12661.870 um; differences +0.081, -0.038 um (relative +6.4e-06, -3.0e-06)
+differences not monotone or not shrinking: no observed order (round-off level); Richardson not applicable
+
+## Protocol model P (h = 12.5 mm) against the measured values
+| Step | Dir | model (um, signed) | reference (um) | ratio |model|/ref | agrees (±25 %) | w/h |
+|---|---|---|---|---|---|---|
+| 1 | L | -91.1 | 30.9 | 2.95 | no | 0.19 |
+| 1 | S | -124.0 | 47.8 | 2.59 | no | 0.19 |
+| 1 | D | -215.0 | 45.4 | 4.74 | no | 0.19 |
+| 2 | L | +1206.9 | 26.2 | 46.06 | no | 2.49 |
+| 2 | S | +1642.7 | 30.9 | 53.16 | no | 2.49 |
+| 2 | D | +2849.5 | 41.8 | 68.12 | no | 2.49 |
+| 3 | L | +2790.1 | 39.8 | 70.10 | no | 5.80 |
+| 3 | S | +3803.7 | 28.3 | 134.41 | no | 5.80 |
+| 3 | D | +6631.0 | 30.4 | 218.41 | no | 5.80 |
+| 4 | L | +4041.4 | 213.9 | 18.89 | no | 8.40 |
+| 4 | S | +5508.6 | 98.1 | 56.15 | no | 8.40 |
+| 4 | D | +9598.0 | 161.7 | 59.35 | no | 8.40 |
+| 5 | L | +5335.4 | 434.2 | 12.29 | no | 11.08 |
+| 5 | S | +7271.1 | 251.3 | 28.93 | no | 11.08 |
+| 5 | D | +12661.9 | 459.8 | 27.54 | no | 11.08 |
+agree 0/15, step-5 D agrees: False, MARE 5258 % (steps 1-3 6573 %, steps 4-5 3286 %), ratio range 2.59 to 218.41
+VERDICT (protocol): P does not reproduce the measurements.
+
+## Paper setting 'actual' (ours, h = 12.5 mm) against the paper's own simulation of that setting
+| Step | Dir | model (um, signed) | reference (um) | ratio |model|/ref | agrees (±25 %) | w/h |
+|---|---|---|---|---|---|---|
+| 1 | L | -36.4 | 61.0 | 0.60 | no | 0.08 |
+| 1 | S | -49.6 | 57.0 | 0.87 | yes | 0.08 |
+| 1 | D | -86.0 | 21.0 | 4.10 | no | 0.08 |
+| 2 | L | +1261.5 | 58.0 | 21.75 | no | 2.61 |
+| 2 | S | +1717.0 | 67.0 | 25.63 | no | 2.61 |
+| 2 | D | +2978.5 | 68.0 | 43.80 | no | 2.61 |
+| 3 | L | +7110.5 | 203.0 | 35.03 | no | 14.19 |
+| 3 | S | +9595.8 | 283.0 | 33.91 | no | 14.19 |
+| 3 | D | +16213.3 | 439.0 | 36.93 | no | 14.19 |
+| 4 | L | +9250.7 | 219.0 | 42.24 | no | 18.51 |
+| 4 | S | +12493.6 | 306.0 | 40.83 | no | 18.51 |
+| 4 | D | +21152.3 | 477.0 | 44.34 | no | 18.51 |
+| 5 | L | +10884.9 | 244.0 | 44.61 | no | 21.85 |
+| 5 | S | +14712.9 | 336.0 | 43.79 | no | 21.85 |
+| 5 | D | +24971.2 | 517.0 | 48.30 | no | 21.85 |
+agree 1/15, step-5 D agrees: False, MARE 3019 % (steps 1-3 2163 %, steps 4-5 4302 %), ratio range 0.60 to 48.30
+VERDICT (protocol): our 'actual' run does not reproduce the paper's simulation.
+
+## Paper setting 'actual' (ours, h = 12.5 mm) against the measured values
+| Step | Dir | model (um, signed) | reference (um) | ratio |model|/ref | agrees (±25 %) | w/h |
+|---|---|---|---|---|---|---|
+| 1 | L | -36.4 | 30.9 | 1.18 | yes | 0.08 |
+| 1 | S | -49.6 | 47.8 | 1.04 | yes | 0.08 |
+| 1 | D | -86.0 | 45.4 | 1.89 | no | 0.08 |
+| 2 | L | +1261.5 | 26.2 | 48.15 | no | 2.61 |
+| 2 | S | +1717.0 | 30.9 | 55.57 | no | 2.61 |
+| 2 | D | +2978.5 | 41.8 | 71.20 | no | 2.61 |
+| 3 | L | +7110.5 | 39.8 | 178.66 | no | 14.19 |
+| 3 | S | +9595.8 | 28.3 | 339.07 | no | 14.19 |
+| 3 | D | +16213.3 | 30.4 | 534.03 | no | 14.19 |
+| 4 | L | +9250.7 | 213.9 | 43.25 | no | 18.51 |
+| 4 | S | +12493.6 | 98.1 | 127.36 | no | 18.51 |
+| 4 | D | +21152.3 | 161.7 | 130.79 | no | 18.51 |
+| 5 | L | +10884.9 | 434.2 | 25.07 | no | 21.85 |
+| 5 | S | +14712.9 | 251.3 | 58.55 | no | 21.85 |
+| 5 | D | +24971.2 | 459.8 | 54.31 | no | 21.85 |
+agree 2/15, step-5 D agrees: False, MARE 11034 % (steps 1-3 13575 %, steps 4-5 7222 %), ratio range 1.04 to 534.03
+(for reference, the paper's own 'actual' simulation against the measured values by the same rule: agree 3/15, MARE 242 %)
+
+## Paper setting 'eqref' (ours, h = 12.5 mm) against the paper's own simulation of that setting
+| Step | Dir | model (um, signed) | reference (um) | ratio |model|/ref | agrees (±25 %) | w/h |
+|---|---|---|---|---|---|---|
+| 1 | L | -36.4 | 61.0 | 0.60 | no | 0.08 |
+| 1 | S | -49.6 | 57.0 | 0.87 | yes | 0.08 |
+| 1 | D | -86.0 | 21.0 | 4.10 | no | 0.08 |
+| 2 | L | +1261.5 | 58.0 | 21.75 | no | 2.61 |
+| 2 | S | +1717.0 | 67.0 | 25.63 | no | 2.61 |
+| 2 | D | +2978.5 | 68.0 | 43.80 | no | 2.61 |
+| 3 | L | +2489.2 | 42.0 | 59.27 | no | 5.04 |
+| 3 | S | +3370.8 | 59.0 | 57.13 | no | 5.04 |
+| 3 | D | +5756.4 | 91.0 | 63.26 | no | 5.04 |
+| 4 | L | +3536.9 | 107.0 | 33.06 | no | 7.15 |
+| 4 | S | +4789.4 | 149.0 | 32.14 | no | 7.15 |
+| 4 | D | +8174.4 | 234.0 | 34.93 | no | 7.15 |
+| 5 | L | +4610.1 | 152.0 | 30.33 | no | 9.35 |
+| 5 | S | +6246.8 | 213.0 | 29.33 | no | 9.35 |
+| 5 | D | +10682.3 | 336.0 | 31.79 | no | 9.35 |
+agree 1/15, step-5 D agrees: False, MARE 3027 % (steps 1-3 2983 %, steps 4-5 3093 %), ratio range 0.60 to 63.26
+VERDICT (protocol): our 'eqref' run does not reproduce the paper's simulation.
+
+## Paper setting 'eqref' (ours, h = 12.5 mm) against the measured values
+| Step | Dir | model (um, signed) | reference (um) | ratio |model|/ref | agrees (±25 %) | w/h |
+|---|---|---|---|---|---|---|
+| 1 | L | -36.4 | 30.9 | 1.18 | yes | 0.08 |
+| 1 | S | -49.6 | 47.8 | 1.04 | yes | 0.08 |
+| 1 | D | -86.0 | 45.4 | 1.89 | no | 0.08 |
+| 2 | L | +1261.5 | 26.2 | 48.15 | no | 2.61 |
+| 2 | S | +1717.0 | 30.9 | 55.57 | no | 2.61 |
+| 2 | D | +2978.5 | 41.8 | 71.20 | no | 2.61 |
+| 3 | L | +2489.2 | 39.8 | 62.54 | no | 5.04 |
+| 3 | S | +3370.8 | 28.3 | 119.11 | no | 5.04 |
+| 3 | D | +5756.4 | 30.4 | 189.61 | no | 5.04 |
+| 4 | L | +3536.9 | 213.9 | 16.54 | no | 7.15 |
+| 4 | S | +4789.4 | 98.1 | 48.82 | no | 7.15 |
+| 4 | D | +8174.4 | 161.7 | 50.54 | no | 7.15 |
+| 5 | L | +4610.1 | 434.2 | 10.62 | no | 9.35 |
+| 5 | S | +6246.8 | 251.3 | 24.86 | no | 9.35 |
+| 5 | D | +10682.3 | 459.8 | 23.23 | no | 9.35 |
+agree 2/15, step-5 D agrees: False, MARE 4733 % (steps 1-3 6014 %, steps 4-5 2810 %), ratio range 1.04 to 189.61
+(for reference, the paper's own 'eqref' simulation against the measured values by the same rule: agree 3/15, MARE 69 %)
+
+## Paper setting 'avgref' (ours, h = 12.5 mm) against the paper's own simulation of that setting
+| Step | Dir | model (um, signed) | reference (um) | ratio |model|/ref | agrees (±25 %) | w/h |
+|---|---|---|---|---|---|---|
+| 1 | L | -36.4 | 61.0 | 0.60 | no | 0.08 |
+| 1 | S | -49.6 | 57.0 | 0.87 | yes | 0.08 |
+| 1 | D | -86.0 | 21.0 | 4.10 | no | 0.08 |
+| 2 | L | +1261.5 | 58.0 | 21.75 | no | 2.61 |
+| 2 | S | +1717.0 | 67.0 | 25.63 | no | 2.61 |
+| 2 | D | +2978.5 | 68.0 | 43.80 | no | 2.61 |
+| 3 | L | +4800.0 | 124.0 | 38.71 | no | 9.61 |
+| 3 | S | +6483.5 | 172.0 | 37.69 | no | 9.61 |
+| 3 | D | +10985.2 | 266.0 | 41.30 | no | 9.61 |
+| 4 | L | +6394.0 | 163.0 | 39.23 | no | 12.83 |
+| 4 | S | +8641.7 | 228.0 | 37.90 | no | 12.83 |
+| 4 | D | +14663.7 | 355.0 | 41.31 | no | 12.83 |
+| 5 | L | +7747.6 | 202.0 | 38.35 | no | 15.60 |
+| 5 | S | +10480.0 | 279.0 | 37.56 | no | 15.60 |
+| 5 | D | +17827.1 | 428.0 | 41.65 | no | 15.60 |
+agree 1/15, step-5 D agrees: False, MARE 2910 % (steps 1-3 2295 %, steps 4-5 3833 %), ratio range 0.60 to 43.80
+VERDICT (protocol): our 'avgref' run does not reproduce the paper's simulation.
+
+## Paper setting 'avgref' (ours, h = 12.5 mm) against the measured values
+| Step | Dir | model (um, signed) | reference (um) | ratio |model|/ref | agrees (±25 %) | w/h |
+|---|---|---|---|---|---|---|
+| 1 | L | -36.4 | 30.9 | 1.18 | yes | 0.08 |
+| 1 | S | -49.6 | 47.8 | 1.04 | yes | 0.08 |
+| 1 | D | -86.0 | 45.4 | 1.89 | no | 0.08 |
+| 2 | L | +1261.5 | 26.2 | 48.15 | no | 2.61 |
+| 2 | S | +1717.0 | 30.9 | 55.57 | no | 2.61 |
+| 2 | D | +2978.5 | 41.8 | 71.20 | no | 2.61 |
+| 3 | L | +4800.0 | 39.8 | 120.60 | no | 9.61 |
+| 3 | S | +6483.5 | 28.3 | 229.10 | no | 9.61 |
+| 3 | D | +10985.2 | 30.4 | 361.83 | no | 9.61 |
+| 4 | L | +6394.0 | 213.9 | 29.89 | no | 12.83 |
+| 4 | S | +8641.7 | 98.1 | 88.09 | no | 12.83 |
+| 4 | D | +14663.7 | 161.7 | 90.67 | no | 12.83 |
+| 5 | L | +7747.6 | 434.2 | 17.84 | no | 15.60 |
+| 5 | S | +10480.0 | 251.3 | 41.70 | no | 15.60 |
+| 5 | D | +17827.1 | 459.8 | 38.78 | no | 15.60 |
+agree 2/15, step-5 D agrees: False, MARE 7884 % (steps 1-3 9795 %, steps 4-5 5016 %), ratio range 1.04 to 361.83
+(for reference, the paper's own 'avgref' simulation against the measured values by the same rule: agree 4/15, MARE 154 %)
+
+## Calibration with hold-out: dielectric CTE, fit steps 2-3, predict steps 4-5 (h = 12.5 mm)
+fitted dielectric CTE = 6.6560 ppm/K (read 65; physical range 45.5-84.5): OUTSIDE the physical range; glass CTE 3.8
+| Step | Dir | role | predicted (um) | measured | ratio | agrees |
+|---|---|---|---|---|---|---|
+| 1 | L | not used | -91.1 | 30.9 | 2.95 | no |
+| 1 | S | not used | -124.0 | 47.8 | 2.59 | no |
+| 1 | D | not used | -215.0 | 45.4 | 4.74 | no |
+| 2 | L | fit | -30.4 | 26.2 | 1.16 | yes |
+| 2 | S | fit | -41.4 | 30.9 | 1.34 | no |
+| 2 | D | fit | -71.8 | 41.8 | 1.72 | no |
+| 3 | L | fit | +39.6 | 39.8 | 0.99 | yes |
+| 3 | S | fit | +54.1 | 28.3 | 1.91 | no |
+| 3 | D | fit | +95.8 | 30.4 | 3.16 | no |
+| 4 | L | hold-out | +93.8 | 213.9 | 0.44 | no |
+| 4 | S | hold-out | +128.1 | 98.1 | 1.31 | no |
+| 4 | D | hold-out | +225.1 | 161.7 | 1.39 | no |
+| 5 | L | hold-out | +149.4 | 434.2 | 0.34 | no |
+| 5 | S | hold-out | +203.9 | 251.3 | 0.81 | yes |
+| 5 | D | hold-out | +357.4 | 459.8 | 0.78 | yes |
+fit residuals (um): -4.2, -10.5, -30.0, -0.2, +25.8, +65.5
+VERDICT (protocol): hold-out 2/6 agree -> fails; not physical
+
+## Variants of P (h = 25 mm), step-5 values (um) and change of D against P
+| run | L | S | D | D / D(P) | w/h step 5 |
+|---|---|---|---|---|---|
+| P-h25 | +5335.4 | +7271.2 | +12661.9 | 1.00000 | 11.08 |
+| P-cu230-h25 | +8251.9 | +11181.7 | +19126.9 | 1.51059 | 16.74 |
+| P-whole-h25 | +5215.7 | +7099.2 | +12314.9 | 0.97259 | 10.78 |
+| paper-actual-whole-h25 | +12235.8 | +16654.5 | +28890.1 | 2.28166 | 25.28 |
+| P-h25-thinet0.1 | +5336.6 | +7272.7 | +12664.5 | 1.00020 | 11.08 |
+| P-h25-thinet10 | +5334.5 | +7268.4 | +12658.6 | 0.99974 | 11.08 |
+| P-h25-nzg2 | +5335.5 | +7271.4 | +12662.3 | 1.00003 | 11.08 |
+| paper-actual-h25 | +10885.3 | +14713.8 | +24972.3 | 1.97224 | 21.85 |
+
+## Element-type diagnostic: paper 'actual' with Q1 hexahedra (2x2x2 Gauss, 4 elements through the glass)
+| h (mm) | dofs | step-5 D Q1 (mm) | paper (mm) | Q1 / paper | Q2 converged (mm) | Q1 / Q2 |
+|---|---|---|---|---|---|---|
+| 10 | 46872 | 0.890 | 0.369 | 2.41 | 24.971 | 0.036 |
+| 9 | 57120 | 1.105 | 0.517 | 2.14 | 24.971 | 0.044 |
+| 8 | 73710 | 1.370 | 0.570 | 2.40 | 24.971 | 0.055 |
+growth 10 -> 8 mm: Q1 x1.539, paper x1.545, (10/8)^2 = 1.562
+
+## Film stress after step 5, closed form, interior (whole-layer RM), equibiaxial: von Mises = |sigma| (MPa)
+| setting | RM1 | RM2 | RM3 | RP1 | WAL/rel (eq) | paper max von Mises |
+|---|---|---|---|---|---|---|
+| actual | +298.5 | +148.2 | +93.9 | +61.7 | -17.8 | 239.3 (RM1) |
+| avgref | +180.0 | +110.3 | +77.7 | +62.0 | -14.4 | 198.2 (RM1) |
+| eqref | +61.5 | +72.5 | +61.6 | +62.3 | -11.1 | 157.1 (RM1) |

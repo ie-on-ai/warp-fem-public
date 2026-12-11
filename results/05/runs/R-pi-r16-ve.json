@@ -1,0 +1,126 @@
+{
+ "tag": "R-pi-r16-ve",
+ "mode": "ve",
+ "n": 16,
+ "ncool": 120,
+ "hist": "paper-pi",
+ "stack": "r16",
+ "params": {
+  "a_emc1": 7e-06,
+  "a_emc2": 2.2e-05,
+  "Tg_emc": 143.0,
+  "E_emc": 19000.0,
+  "die_t_scale": 1.0,
+  "mould_h": 0.5,
+  "grind_h": 0.25,
+  "f_cu": 0.3,
+  "films": "stacked",
+  "with_sio2": false,
+  "with_cu": false,
+  "emc_shift": 0.0,
+  "emc_slope": 1.0,
+  "emc_Escale": 1.0,
+  "pi_shift": 0.0,
+  "pi_slope": 1.0,
+  "carrier2": null,
+  "t_c2": 0.8,
+  "a_glass": 8.4e-06,
+  "nu_override": null
+ },
+ "ox_T": null,
+ "cu_T": null,
+ "cool_emc": null,
+ "disc": {
+  "nel_c1": 1,
+  "nel_mould": 1,
+  "nz_gauss": 2,
+  "a_frac": 0.55
+ },
+ "uniform_phi": null,
+ "records": {
+  "step1": {
+   "t": 10800.0,
+   "T": 25.0,
+   "rel_residual": 9.02219116899329e-13,
+   "W": 0.14043849763111838,
+   "ptp": 0.14043852997142264,
+   "wmax": 0.14043852997142264,
+   "wmin": 0.0,
+   "ptp_z0": 0.14043852997142264,
+   "W_z0_max": 0.14043852997142264,
+   "W_z0_min": 0.0,
+   "W_edge_min": 0.1404384139225762,
+   "W_edge_max": 0.14043852997142264
+  }
+ },
+ "timings": {
+  "assemble": 29.5435636669863,
+  "factor": 39.44491837709211,
+  "solve": 64.38521050079726,
+  "residual": 52.957999494625255,
+  "interp": 10.971462414832786,
+  "ve_update": 5.747712954180315
+ },
+ "counts": {
+  "factor": 5,
+  "cg_iters": 270,
+  "steps": 120,
+  "assemble": 3
+ },
+ "meta": {
+  "kind": "quarter_disk",
+  "n": 16,
+  "m": 11,
+  "a": 82.5,
+  "R": 150.0,
+  "phi_mean": 0.799206426813885,
+  "packages": 98,
+  "uniform_phi": null,
+  "ncell": 2432,
+  "nzel": 4,
+  "npts": 90,
+  "nqp": 218880,
+  "dofs": 68013,
+  "nfree": 67022,
+  "rows": [
+   [
+    "c1",
+    0.0,
+    0.775,
+    1,
+    1
+   ],
+   [
+    "films",
+    0.775,
+    0.791,
+    1,
+    3
+   ],
+   [
+    "mlow",
+    0.791,
+    1.041,
+    1,
+    5
+   ],
+   [
+    "mhigh",
+    1.041,
+    1.291,
+    1,
+    3
+   ]
+  ],
+  "setup_s": 0.1386515418998897
+ },
+ "zb": [
+  0.0,
+  0.775,
+  0.791,
+  1.041,
+  1.291
+ ],
+ "setup_s": 0.15211950009688735,
+ "run_s": 174.32156920805573
+}

@@ -1,0 +1,228 @@
+19:47:39 note campaign 11 started; gate downloads running into results/11/private/v2 (spec PDF and file structure read; data zips downloading)
+20:40:01 note zips integrity-tested (unzip -t ok), extracted to results/11/private/x
+20:41:49 note input gate done; outcome channels checked by header and NA/numeric counts only (no values read); waiting for main session at stop point 1
+20:54:44 start ver-1d free=82% :: scripts/floor_verify.py 1d results/11/runs/verify-1d.json
+20:54:44 done ver-1d rc=0 rss=0.15GB :: rss=0.15 footprint=0.12 done 1d {'check': '1d', 'max_rel_err': np.float64(2.7236778143198214e-10), 'seconds': 0.11168122291564941}
+20:54:44 start ver-steady free=82% :: scripts/floor_verify.py steady results/11/runs/verify-steady.json
+20:54:47 done ver-steady rc=0 rss=0.23GB :: rss=0.23 footprint=0.17 done steady {'check': 'steady', 'richardson_Q': 404.1014582557174, 'max_balance': 1.878106907149383, 'seconds': 2.577207088470459}
+20:54:56 note ver-steady rerun: first run printed a wrong-sign balance (script bug in the balance line, Q and fluxes were right); rerun logged as ver-steady2
+20:54:56 start ver-steady2 free=82% :: scripts/floor_verify.py steady results/11/runs/verify-steady.json
+20:54:57 done ver-steady2 rc=0 rss=0.18GB :: rss=0.18 footprint=0.15 done steady {'check': 'steady', 'richardson_Q': 404.1014582557174, 'max_balance': 1.979002951101377e-08, 'seconds': 0.25007176399230957}
+20:54:57 start ver-indep free=82% :: scripts/floor_verify.py indep results/11/runs/verify-indep.json
+20:54:58 done ver-indep rc=0 rss=0.16GB :: rss=0.16 footprint=0.13 done indep {'check': 'indep', 'seconds': 0.21943235397338867}
+20:55:01 start ver-transient free=82% :: scripts/floor_verify.py transient results/11/runs/verify-transient.json
+20:55:07 done ver-transient rc=0 rss=0.17GB :: rss=0.17 footprint=0.14 done transient {'check': 'transient', 'energy_residual_max': 3.3012267398879747e-10, 'energy_note': 'max over steps of |stored + surface losses - heat from water| / heat from water, all columns', 'sec
+20:57:07 start chk-selftest free=82% :: scripts/floor_compare.py selftest
+20:57:10 done chk-selftest rc=0 rss=0.18GB :: rss=0.18 footprint=0.14 done selftest failures=0
+20:57:16 note floor_compare.py edited (zero-heat day guard in the day-ratio line) after chk-selftest; selftest rerun as chk-selftest2
+20:57:16 start chk-selftest2 free=82% :: scripts/floor_compare.py selftest
+20:57:19 done chk-selftest2 rc=0 rss=0.18GB :: rss=0.18 footprint=0.14 done selftest failures=0
+20:57:19 start chk-primary-L2 free=82% :: scripts/floor_compare.py predict chk-primary-L2 --period check --level 2
+20:57:21 done chk-primary-L2 rc=0 rss=0.18GB :: rss=0.18 footprint=0.14 done chk-primary-L2 period check level 2 n 442 wall 2s heat_total_kWh 68.534
+20:57:33 start chk-ladder free=82% :: scripts/floor_ladder.py results/11/runs/ladder.json
+20:59:51 done chk-ladder rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done ladder {'mesh': {'heat': 1.32, 'Tret': 1.36, 'qdown': 1.29}, 'cells': {'heat': 0.98, 'Tret': 0.98, 'qdown': 0.98}, 'dt': {'heat': 0.98, 'Tret': 0.98, 'qdown': 0.99}}
+21:00:50 start chk-primary-L3 free=81% :: scripts/floor_compare.py predict chk-primary-L3 --period check --level 3
+21:01:26 done chk-primary-L3 rc=0 rss=0.21GB :: rss=0.21 footprint=0.17 done chk-primary-L3 period check level 3 n 1494 wall 35s heat_total_kWh 68.854
+21:02:46 note scripts edited after the first ver-*/chk-* runs (defaults N=64 dt=2.5, P3 flux rule, test hooks); all ladder items rerun with the final scripts as *2/*3 ids
+21:02:46 start chk-selftest3 free=81% :: scripts/floor_compare.py selftest
+21:02:56 done chk-selftest3 rc=0 rss=0.18GB :: rss=0.18 footprint=0.14 done selftest failures=0
+21:02:56 start ver-1d2 free=81% :: scripts/floor_verify.py 1d results/11/runs/verify-1d.json
+21:02:57 done ver-1d2 rc=0 rss=0.15GB :: rss=0.15 footprint=0.12 done 1d {'check': '1d', 'max_rel_err': np.float64(2.7236778143198214e-10), 'seconds': 0.12906503677368164}
+21:02:57 start ver-steady3 free=81% :: scripts/floor_verify.py steady results/11/runs/verify-steady.json
+21:02:58 done ver-steady3 rc=0 rss=0.21GB :: rss=0.21 footprint=0.18 done steady {'check': 'steady', 'richardson_Q': 405.06252355600134, 'max_balance': 1.9790047299135974e-08, 'seconds': 0.3021872043609619}
+21:02:58 start ver-indep2 free=81% :: scripts/floor_verify.py indep results/11/runs/verify-indep.json
+21:02:58 done ver-indep2 rc=0 rss=0.16GB :: rss=0.16 footprint=0.13 done indep {'check': 'indep', 'seconds': 0.241196870803833}
+21:02:58 start ver-transient2 free=81% :: scripts/floor_verify.py transient results/11/runs/verify-transient.json
+21:03:12 done ver-transient2 rc=0 rss=0.18GB :: rss=0.18 footprint=0.14 done transient {'check': 'transient', 'energy_residual_max': 3.3012267398879747e-10, 'energy_note': 'max over steps of |stored + surface losses - heat from water| / heat from water, all columns', 'sec
+21:03:15 start chk-ladder2 free=81% :: scripts/floor_ladder.py results/11/runs/ladder.json
+21:05:39 done chk-ladder2 rc=0 rss=0.22GB :: rss=0.22 footprint=0.18 done ladder {'mesh': {'heat': 1.32, 'Tret': 1.36, 'qdown': 1.29}, 'cells': {'heat': 0.98, 'Tret': 0.98, 'qdown': 0.98}, 'dt': {'heat': 0.98, 'Tret': 0.98, 'qdown': 0.99}}
+21:39:12 note rehearsal found cmp-do-hi failing (d_o 21 mm with axis 10 mm touches the insulation); floor_compare.py variant do-hi now also sets zc_rel=0.012; rehearsal reran for do-hi and verdict; selftest rerun as chk-selftest4
+21:39:49 start chk-selftest4 free=78% :: scripts/floor_compare.py selftest
+21:39:59 done chk-selftest4 rc=0 rss=0.18GB :: rss=0.18 footprint=0.14 done selftest failures=0
+00:19:36 note revised draft per the author: ranges narrowed (Rtop 0.085-0.12, Rbot 0.13-0.17, zc 10-13 mm, Rp 0.115-0.245 with primary 0.15, lamscr 1.2-1.6, cellar +-0.5 K), pitch and d_o variants removed (d_o 21 mm kept as diagnostic), P3 secondary, naive baseline added; design check dc-* on the check period (model only)
+00:19:36 start dc-primary free=79% :: zc-hi Rp-lo Rp-hi L-hi lev-lo lev-hi lamscr-lo lamscr-hi cell-lo cell-hi room-lo delay shift fscale-lo fscale-hi dTsup-lo dTsup-hi 4 results/11/runs -- scripts/floor_compare.py predict dc-primary Rtop-lo Rtop-hi Rbot-lo zc-hi Rp-lo Rp-hi L-hi lev-lo lev-hi lamscr-lo lamscr-hi cell-lo cell-hi room-lo delay shift fscale-lo fscale-hi dTsup-lo dTsup-hi --period check --variant primary Rtop-lo Rtop-hi Rbot-lo zc-hi Rp-lo Rp-hi L-hi lev-lo lev-hi lamscr-lo lamscr-hi cell-lo cell-hi room-lo delay shift fscale-lo fscale-hi dTsup-lo dTsup-hi
+00:19:36 done dc-primary rc=2 rss=0.02GB :: rss=0.02 footprint=0.01 .venv/bin/python: can't open file 'zc-hi': [Errno 2] No such file or directory
+00:29:54 note the first dc-primary start failed (rc=2, malformed xargs word-splitting in zsh, no model run); design-check runs restarted from a bash script as dc-* again
+00:29:55 start dc-primary free=79% :: scripts/floor_compare.py predict dc-primary --period check
+00:29:55 start dc-Rtop-lo free=79% :: scripts/floor_compare.py predict dc-Rtop-lo --period check --variant Rtop-lo
+00:29:55 start dc-Rtop-hi free=79% :: scripts/floor_compare.py predict dc-Rtop-hi --period check --variant Rtop-hi
+00:30:34 done dc-primary rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-primary period check level 3 n 1494 wall 38s heat_total_kWh 72.636
+00:30:34 done dc-Rtop-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-Rtop-lo period check level 3 n 1494 wall 38s heat_total_kWh 74.734
+00:30:34 start dc-Rbot-lo free=79% :: scripts/floor_compare.py predict dc-Rbot-lo --period check --variant Rbot-lo
+00:30:34 start dc-zc-hi free=79% :: scripts/floor_compare.py predict dc-zc-hi --period check --variant zc-hi
+00:30:34 done dc-Rtop-hi rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-Rtop-hi period check level 3 n 1494 wall 38s heat_total_kWh 70.115
+00:30:34 start dc-Rp-lo free=79% :: scripts/floor_compare.py predict dc-Rp-lo --period check --variant Rp-lo
+00:31:12 done dc-zc-hi rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-zc-hi period check level 3 n 1504 wall 38s heat_total_kWh 74.099
+00:31:12 start dc-Rp-hi free=79% :: scripts/floor_compare.py predict dc-Rp-hi --period check --variant Rp-hi
+00:31:12 done dc-Rbot-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-Rbot-lo period check level 3 n 1494 wall 38s heat_total_kWh 72.645
+00:31:12 done dc-Rp-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-Rp-lo period check level 3 n 1494 wall 38s heat_total_kWh 74.401
+00:31:12 start dc-L-hi free=79% :: scripts/floor_compare.py predict dc-L-hi --period check --variant L-hi
+00:31:12 start dc-lev-lo free=79% :: scripts/floor_compare.py predict dc-lev-lo --period check --variant lev-lo
+00:31:51 done dc-Rp-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done dc-Rp-hi period check level 3 n 1494 wall 38s heat_total_kWh 68.182
+00:31:51 start dc-lev-hi free=79% :: scripts/floor_compare.py predict dc-lev-hi --period check --variant lev-hi
+00:31:51 done dc-L-hi rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-L-hi period check level 3 n 1494 wall 38s heat_total_kWh 76.175
+00:31:51 start dc-lamscr-lo free=79% :: scripts/floor_compare.py predict dc-lamscr-lo --period check --variant lamscr-lo
+00:31:51 done dc-lev-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-lev-lo period check level 3 n 1494 wall 38s heat_total_kWh 72.751
+00:31:51 start dc-lamscr-hi free=79% :: scripts/floor_compare.py predict dc-lamscr-hi --period check --variant lamscr-hi
+00:32:29 done dc-lev-hi rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-lev-hi period check level 3 n 1494 wall 37s heat_total_kWh 72.611
+00:32:29 start dc-cell-lo free=79% :: scripts/floor_compare.py predict dc-cell-lo --period check --variant cell-lo
+00:32:30 done dc-lamscr-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-lamscr-lo period check level 3 n 1494 wall 38s heat_total_kWh 70.648
+00:32:30 start dc-cell-hi free=79% :: scripts/floor_compare.py predict dc-cell-hi --period check --variant cell-hi
+00:32:30 done dc-lamscr-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done dc-lamscr-hi period check level 3 n 1494 wall 38s heat_total_kWh 74.174
+00:32:30 start dc-room-lo free=79% :: scripts/floor_compare.py predict dc-room-lo --period check --variant room-lo
+00:33:07 done dc-cell-lo rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done dc-cell-lo period check level 3 n 1494 wall 38s heat_total_kWh 72.832
+00:33:08 start dc-delay free=79% :: scripts/floor_compare.py predict dc-delay --period check --variant delay
+00:33:08 done dc-cell-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done dc-cell-hi period check level 3 n 1494 wall 38s heat_total_kWh 72.441
+00:33:08 start dc-shift free=79% :: scripts/floor_compare.py predict dc-shift --period check --variant shift
+00:33:08 done dc-room-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-room-lo period check level 3 n 1494 wall 38s heat_total_kWh 81.936
+00:33:08 start dc-fscale-lo free=79% :: scripts/floor_compare.py predict dc-fscale-lo --period check --variant fscale-lo
+00:33:46 done dc-delay rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-delay period check level 3 n 1494 wall 38s heat_total_kWh 70.588
+00:33:46 start dc-fscale-hi free=79% :: scripts/floor_compare.py predict dc-fscale-hi --period check --variant fscale-hi
+00:33:47 done dc-shift rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-shift period check level 3 n 1494 wall 38s heat_total_kWh 72.636
+00:33:47 start dc-dTsup-lo free=79% :: scripts/floor_compare.py predict dc-dTsup-lo --period check --variant dTsup-lo
+00:33:47 done dc-fscale-lo rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done dc-fscale-lo period check level 3 n 1494 wall 38s heat_total_kWh 71.138
+00:33:47 start dc-dTsup-hi free=79% :: scripts/floor_compare.py predict dc-dTsup-hi --period check --variant dTsup-hi
+00:34:24 done dc-fscale-hi rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-fscale-hi period check level 3 n 1494 wall 38s heat_total_kWh 74.027
+00:34:25 done dc-dTsup-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-dTsup-lo period check level 3 n 1494 wall 38s heat_total_kWh 71.667
+00:34:25 done dc-dTsup-hi rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done dc-dTsup-hi period check level 3 n 1494 wall 38s heat_total_kWh 73.606
+00:34:35 start dc-design free=79% :: scripts/floor_design.py results/11/runs/design-check.json
+00:34:36 done dc-design rc=0 rss=0.15GB :: rss=0.15 footprint=0.12 done design {'P1_total': True, 'P1_days': True, 'P2': True, 'S1': True, 'S2_up': True, 'S2_down': True}
+00:34:53 start dc-design2 free=79% :: scripts/floor_design.py results/11/runs/design-check.json
+00:34:54 done dc-design2 rc=0 rss=0.15GB :: rss=0.15 footprint=0.12 done design {'P1_total': True, 'P1_days': True, 'P2': True, 'S1': True, 'S2_up': True, 'S2_down': True}
+00:35:36 start ver-1df free=79% :: scripts/floor_verify.py 1d results/11/runs/verify-1d.json
+00:35:36 done ver-1df rc=0 rss=0.15GB :: rss=0.15 footprint=0.12 done 1d {'check': '1d', 'max_rel_err': np.float64(2.7236778143198214e-10), 'seconds': 0.13271617889404297}
+00:35:36 start ver-steadyf free=79% :: scripts/floor_verify.py steady results/11/runs/verify-steady.json
+00:35:37 done ver-steadyf rc=0 rss=0.21GB :: rss=0.21 footprint=0.18 done steady {'check': 'steady', 'richardson_Q': 419.498553960573, 'max_balance': 1.9763684376289112e-08, 'seconds': 0.3190138339996338}
+00:35:37 start ver-indepf free=79% :: scripts/floor_verify.py indep results/11/runs/verify-indep.json
+00:35:38 done ver-indepf rc=0 rss=0.16GB :: rss=0.16 footprint=0.13 done indep {'check': 'indep', 'seconds': 0.2434401512145996}
+00:35:38 start ver-transientf free=79% :: scripts/floor_verify.py transient results/11/runs/verify-transient.json
+00:35:51 done ver-transientf rc=0 rss=0.18GB :: rss=0.18 footprint=0.15 done transient {'check': 'transient', 'energy_residual_max': 3.691710739189835e-10, 'energy_note': 'max over steps of |stored + surface losses - heat from water| / heat from water, all columns', 'seco
+00:35:51 start chk-selftestf free=79% :: scripts/floor_compare.py selftest
+00:36:01 done chk-selftestf rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done selftest failures=0
+00:36:01 start chk-ladderf free=79% :: scripts/floor_ladder.py results/11/runs/ladder.json
+00:38:25 done chk-ladderf rc=0 rss=0.21GB :: rss=0.21 footprint=0.16 done ladder {'mesh': {'heat': 1.36, 'Tret': 1.39, 'qdown': 1.36}, 'cells': {'heat': 0.98, 'Tret': 0.98, 'qdown': 0.98}, 'dt': {'heat': 0.98, 'Tret': 0.98, 'qdown': 0.98}}
+00:55:27 note floor_calib.py edited (physical-range flag now has a 1e-3 tolerance); the calibration rehearsal rerun in scratch as cal2
+01:01:43 note removed the stray warp-fem/Rtop-hi/ folder (output of the failed first dc-primary start, rc=2: the wrapper took a variant name as the output directory); the failed attempt stays in the log; the design-check runs were restarted at 00:29:55 and wrote to results/11/runs/
+01:04:02 note per lead: stamp convention settled from the setpoint channel (end stamps; shift moved to diagnostic diag-shift); room offset range set from full2 input columns (living 010_AT, 110_AT, 110_GT, 170_AT, column-restricted reader floor_data.load_room_profile): room-lo -0.22, room-hi +0.21; design check rerun for room-lo, room-hi
+01:04:02 start dc-room-lo2 free=79% :: scripts/floor_compare.py predict dc-room-lo --period check --variant room-lo
+01:04:37 done dc-room-lo2 rc=0 rss=0.2GB :: rss=0.2 footprint=0.17 done dc-room-lo period check level 3 n 1494 wall 34s heat_total_kWh 74.682
+01:04:37 start dc-room-hi free=79% :: scripts/floor_compare.py predict dc-room-hi --period check --variant room-hi
+01:05:12 done dc-room-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done dc-room-hi period check level 3 n 1494 wall 34s heat_total_kWh 70.683
+01:05:12 start dc-design3 free=79% :: scripts/floor_design.py results/11/runs/design-check.json
+01:05:13 done dc-design3 rc=0 rss=0.15GB :: rss=0.15 footprint=0.12 done design {'P1_total': True, 'P1_days': True, 'P2': True, 'S1': True, 'S2_up': True, 'S2_down': True}
+01:06:19 start ver-1dg free=79% :: scripts/floor_verify.py 1d results/11/runs/verify-1d.json
+01:06:20 done ver-1dg rc=0 rss=0.16GB :: rss=0.16 footprint=0.12 done 1d {'check': '1d', 'max_rel_err': np.float64(2.7236778143198214e-10), 'seconds': 0.1267099380493164}
+01:06:20 start ver-steadyg free=79% :: scripts/floor_verify.py steady results/11/runs/verify-steady.json
+01:06:21 done ver-steadyg rc=0 rss=0.21GB :: rss=0.21 footprint=0.18 done steady {'check': 'steady', 'richardson_Q': 419.498553960573, 'max_balance': 1.9763684376289112e-08, 'seconds': 0.31447887420654297}
+01:06:21 start ver-indepg free=79% :: scripts/floor_verify.py indep results/11/runs/verify-indep.json
+01:06:21 done ver-indepg rc=0 rss=0.16GB :: rss=0.16 footprint=0.13 done indep {'check': 'indep', 'seconds': 0.2429490089416504}
+01:06:21 start ver-transientg free=79% :: scripts/floor_verify.py transient results/11/runs/verify-transient.json
+01:06:35 done ver-transientg rc=0 rss=0.18GB :: rss=0.18 footprint=0.14 done transient {'check': 'transient', 'energy_residual_max': 3.691710739189835e-10, 'energy_note': 'max over steps of |stored + surface losses - heat from water| / heat from water, all columns', 'seco
+01:06:35 start chk-selftestg free=79% :: scripts/floor_compare.py selftest
+01:06:44 done chk-selftestg rc=0 rss=0.18GB :: rss=0.18 footprint=0.14 done selftest failures=0
+01:06:44 start chk-ladderg free=79% :: scripts/floor_ladder.py results/11/runs/ladder.json
+01:09:09 done chk-ladderg rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done ladder {'mesh': {'heat': 1.36, 'Tret': 1.39, 'qdown': 1.36}, 'cells': {'heat': 0.98, 'Tret': 0.98, 'qdown': 0.98}, 'dt': {'heat': 0.98, 'Tret': 0.98, 'qdown': 0.98}}
+01:26:58 note protocol hashed: results/11/protocol.sha256 written (protocol first line, 10 scripts, UTC time last)
+01:27:15 start cmp-primary free=79% :: scripts/floor_compare.py predict cmp-primary --period comp
+01:28:16 done cmp-primary rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-primary period comp level 3 n 1494 wall 60s heat_total_kWh 184.878
+01:28:16 start ev-primary free=79% :: scripts/floor_compare.py evaluate cmp-primary --period comp
+01:28:19 done ev-primary rc=0 rss=0.16GB :: rss=0.16 footprint=0.13 done evaluate cmp-primary {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:28:19 start cmp-Rtop-lo free=79% :: scripts/floor_compare.py predict cmp-Rtop-lo --period comp --variant Rtop-lo
+01:29:20 done cmp-Rtop-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-Rtop-lo period comp level 3 n 1494 wall 61s heat_total_kWh 191.148
+01:29:20 start ev-Rtop-lo free=79% :: scripts/floor_compare.py evaluate cmp-Rtop-lo --period comp
+01:29:21 done ev-Rtop-lo rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-Rtop-lo {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:29:21 start cmp-Rtop-hi free=79% :: scripts/floor_compare.py predict cmp-Rtop-hi --period comp --variant Rtop-hi
+01:30:22 done cmp-Rtop-hi rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-Rtop-hi period comp level 3 n 1494 wall 60s heat_total_kWh 177.231
+01:30:22 start ev-Rtop-hi free=79% :: scripts/floor_compare.py evaluate cmp-Rtop-hi --period comp
+01:30:22 done ev-Rtop-hi rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-Rtop-hi {'P1_heat': True, 'P2_return': False, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:30:22 start cmp-Rbot-lo free=79% :: scripts/floor_compare.py predict cmp-Rbot-lo --period comp --variant Rbot-lo
+01:31:23 done cmp-Rbot-lo rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-Rbot-lo period comp level 3 n 1494 wall 60s heat_total_kWh 184.921
+01:31:23 start ev-Rbot-lo free=79% :: scripts/floor_compare.py evaluate cmp-Rbot-lo --period comp
+01:31:24 done ev-Rbot-lo rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-Rbot-lo {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:31:24 start cmp-zc-hi free=79% :: scripts/floor_compare.py predict cmp-zc-hi --period comp --variant zc-hi
+01:32:25 done cmp-zc-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-zc-hi period comp level 3 n 1504 wall 61s heat_total_kWh 188.581
+01:32:25 start ev-zc-hi free=79% :: scripts/floor_compare.py evaluate cmp-zc-hi --period comp
+01:32:26 done ev-zc-hi rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-zc-hi {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:32:26 start cmp-Rp-lo free=79% :: scripts/floor_compare.py predict cmp-Rp-lo --period comp --variant Rp-lo
+01:33:27 done cmp-Rp-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-Rp-lo period comp level 3 n 1494 wall 60s heat_total_kWh 189.311
+01:33:27 start ev-Rp-lo free=79% :: scripts/floor_compare.py evaluate cmp-Rp-lo --period comp
+01:33:28 done ev-Rp-lo rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-Rp-lo {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:33:28 start cmp-Rp-hi free=80% :: scripts/floor_compare.py predict cmp-Rp-hi --period comp --variant Rp-hi
+01:34:29 done cmp-Rp-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-Rp-hi period comp level 3 n 1494 wall 60s heat_total_kWh 173.685
+01:34:29 start ev-Rp-hi free=79% :: scripts/floor_compare.py evaluate cmp-Rp-hi --period comp
+01:34:29 done ev-Rp-hi rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-Rp-hi {'P1_heat': True, 'P2_return': False, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:34:29 start cmp-L-hi free=79% :: scripts/floor_compare.py predict cmp-L-hi --period comp --variant L-hi
+01:35:30 done cmp-L-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-L-hi period comp level 3 n 1494 wall 60s heat_total_kWh 194.101
+01:35:30 start ev-L-hi free=79% :: scripts/floor_compare.py evaluate cmp-L-hi --period comp
+01:35:31 done ev-L-hi rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-L-hi {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:35:31 start cmp-lev-lo free=79% :: scripts/floor_compare.py predict cmp-lev-lo --period comp --variant lev-lo
+01:36:34 done cmp-lev-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-lev-lo period comp level 3 n 1494 wall 62s heat_total_kWh 185.223
+01:36:34 start ev-lev-lo free=79% :: scripts/floor_compare.py evaluate cmp-lev-lo --period comp
+01:36:34 done ev-lev-lo rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-lev-lo {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:36:34 start cmp-lev-hi free=79% :: scripts/floor_compare.py predict cmp-lev-hi --period comp --variant lev-hi
+01:37:35 done cmp-lev-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-lev-hi period comp level 3 n 1494 wall 60s heat_total_kWh 184.802
+01:37:35 start ev-lev-hi free=79% :: scripts/floor_compare.py evaluate cmp-lev-hi --period comp
+01:37:35 done ev-lev-hi rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-lev-hi {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:37:35 start cmp-lamscr-lo free=79% :: scripts/floor_compare.py predict cmp-lamscr-lo --period comp --variant lamscr-lo
+01:38:36 done cmp-lamscr-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-lamscr-lo period comp level 3 n 1494 wall 60s heat_total_kWh 179.609
+01:38:36 start ev-lamscr-lo free=79% :: scripts/floor_compare.py evaluate cmp-lamscr-lo --period comp
+01:38:37 done ev-lamscr-lo rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-lamscr-lo {'P1_heat': True, 'P2_return': False, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:38:37 start cmp-lamscr-hi free=79% :: scripts/floor_compare.py predict cmp-lamscr-hi --period comp --variant lamscr-hi
+01:39:38 done cmp-lamscr-hi rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-lamscr-hi period comp level 3 n 1494 wall 60s heat_total_kWh 188.956
+01:39:38 start ev-lamscr-hi free=79% :: scripts/floor_compare.py evaluate cmp-lamscr-hi --period comp
+01:39:39 done ev-lamscr-hi rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-lamscr-hi {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:39:39 start cmp-cell-lo free=79% :: scripts/floor_compare.py predict cmp-cell-lo --period comp --variant cell-lo
+01:40:40 done cmp-cell-lo rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-cell-lo period comp level 3 n 1494 wall 60s heat_total_kWh 185.343
+01:40:40 start ev-cell-lo free=79% :: scripts/floor_compare.py evaluate cmp-cell-lo --period comp
+01:40:40 done ev-cell-lo rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-cell-lo {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:40:41 start cmp-cell-hi free=79% :: scripts/floor_compare.py predict cmp-cell-hi --period comp --variant cell-hi
+01:41:41 done cmp-cell-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-cell-hi period comp level 3 n 1494 wall 60s heat_total_kWh 184.413
+01:41:41 start ev-cell-hi free=79% :: scripts/floor_compare.py evaluate cmp-cell-hi --period comp
+01:41:42 done ev-cell-hi rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-cell-hi {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:41:42 start cmp-room-lo free=80% :: scripts/floor_compare.py predict cmp-room-lo --period comp --variant room-lo
+01:42:43 done cmp-room-lo rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-room-lo period comp level 3 n 1494 wall 60s heat_total_kWh 189.731
+01:42:43 start ev-room-lo free=79% :: scripts/floor_compare.py evaluate cmp-room-lo --period comp
+01:42:44 done ev-room-lo rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-room-lo {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:42:44 start cmp-room-hi free=79% :: scripts/floor_compare.py predict cmp-room-hi --period comp --variant room-hi
+01:43:44 done cmp-room-hi rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-room-hi period comp level 3 n 1494 wall 60s heat_total_kWh 180.246
+01:43:45 start ev-room-hi free=80% :: scripts/floor_compare.py evaluate cmp-room-hi --period comp
+01:43:45 done ev-room-hi rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-room-hi {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:43:45 start cmp-delay free=80% :: scripts/floor_compare.py predict cmp-delay --period comp --variant delay
+01:44:46 done cmp-delay rc=0 rss=0.21GB :: rss=0.21 footprint=0.17 done cmp-delay period comp level 3 n 1494 wall 60s heat_total_kWh 180.940
+01:44:46 start ev-delay free=79% :: scripts/floor_compare.py evaluate cmp-delay --period comp
+01:44:47 done ev-delay rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-delay {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:44:47 start cmp-fscale-lo free=79% :: scripts/floor_compare.py predict cmp-fscale-lo --period comp --variant fscale-lo
+01:45:48 done cmp-fscale-lo rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-fscale-lo period comp level 3 n 1494 wall 60s heat_total_kWh 181.192
+01:45:48 start ev-fscale-lo free=79% :: scripts/floor_compare.py evaluate cmp-fscale-lo --period comp
+01:45:48 done ev-fscale-lo rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-fscale-lo {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:45:48 start cmp-fscale-hi free=80% :: scripts/floor_compare.py predict cmp-fscale-hi --period comp --variant fscale-hi
+01:46:49 done cmp-fscale-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-fscale-hi period comp level 3 n 1494 wall 60s heat_total_kWh 188.295
+01:46:49 start ev-fscale-hi free=79% :: scripts/floor_compare.py evaluate cmp-fscale-hi --period comp
+01:46:50 done ev-fscale-hi rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-fscale-hi {'P1_heat': True, 'P2_return': False, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:46:50 start cmp-dTsup-lo free=79% :: scripts/floor_compare.py predict cmp-dTsup-lo --period comp --variant dTsup-lo
+01:47:51 done cmp-dTsup-lo rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-dTsup-lo period comp level 3 n 1494 wall 60s heat_total_kWh 182.579
+01:47:51 start ev-dTsup-lo free=79% :: scripts/floor_compare.py evaluate cmp-dTsup-lo --period comp
+01:47:52 done ev-dTsup-lo rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-dTsup-lo {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:47:52 start cmp-dTsup-hi free=79% :: scripts/floor_compare.py predict cmp-dTsup-hi --period comp --variant dTsup-hi
+01:48:52 done cmp-dTsup-hi rc=0 rss=0.19GB :: rss=0.19 footprint=0.15 done cmp-dTsup-hi period comp level 3 n 1494 wall 60s heat_total_kWh 187.177
+01:48:53 start ev-dTsup-hi free=80% :: scripts/floor_compare.py evaluate cmp-dTsup-hi --period comp
+01:48:53 done ev-dTsup-hi rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-dTsup-hi {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:48:53 start cmp-diag-do21 free=80% :: scripts/floor_compare.py predict cmp-diag-do21 --period comp --variant diag-do21
+01:49:54 done cmp-diag-do21 rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-diag-do21 period comp level 3 n 1468 wall 60s heat_total_kWh 188.995
+01:49:54 start ev-diag-do21 free=80% :: scripts/floor_compare.py evaluate cmp-diag-do21 --period comp
+01:49:55 done ev-diag-do21 rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-diag-do21 {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:49:55 start cmp-diag-shift free=79% :: scripts/floor_compare.py predict cmp-diag-shift --period comp --variant diag-shift
+01:50:56 done cmp-diag-shift rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-diag-shift period comp level 3 n 1494 wall 60s heat_total_kWh 184.878
+01:50:56 start ev-diag-shift free=79% :: scripts/floor_compare.py evaluate cmp-diag-shift --period comp
+01:50:57 done ev-diag-shift rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-diag-shift {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:50:57 start bl free=79% :: scripts/floor_compare.py baseline
+01:50:57 done bl rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done baseline dT_c=3.864 K {'P1_heat': False, 'P2_return': False, 'P3_flux': False, 'S1_order': False, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:50:57 start cal free=79% :: scripts/floor_calib.py
+01:56:43 done cal rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done calibration Rtop=0.1084 flag=interior physical=True check ratio primary 1.0152 fitted 1.0000
+01:56:43 start cmp-cal free=80% :: scripts/floor_compare.py predict cmp-cal --period comp --set Rtop=0.10836973672465988
+01:57:44 done cmp-cal rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done cmp-cal period comp level 3 n 1494 wall 60s heat_total_kWh 181.586
+01:57:44 start ev-cal free=80% :: scripts/floor_compare.py evaluate cmp-cal --period comp
+01:57:44 done ev-cal rc=0 rss=0.15GB :: rss=0.15 footprint=0.13 done evaluate cmp-cal {'P1_heat': True, 'P2_return': True, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}
+01:57:45 start verdict free=80% :: scripts/floor_compare.py verdict
+01:57:45 done verdict rc=0 rss=0.15GB :: rss=0.15 footprint=0.12 done verdict prediction=not decidable under the protocol screening=fit items={'P1_heat': 'agrees', 'P2_return': 'not decidable', 'S1_order': 'agrees', 'S2a_up_sign': 'agrees', 'S2b_up_ratio': 'agrees'
+01:58:24 note moved eval-*.json, pred-*.json and calibration.json (per-day measured and modelled series) from results/11/runs/ to results/11/private/runs-json/ (derived data files); the report quotes aggregates only

@@ -1,0 +1,4 @@
+{"id": "16-TV1-primary-ns30", "protocol": "16-hashed", "tv": "TV1", "setting": "primary", "n": 12, "n_steps": 30, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+{"id": "16-TV1-primary-ns60", "protocol": "16-hashed", "tv": "TV1", "setting": "primary", "n": 12, "n_steps": 60, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+{"id": "16-TV1-primary-ns240", "protocol": "16-hashed", "tv": "TV1", "setting": "primary", "n": 12, "n_steps": 240, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+{"id": "16-TV1-primary-N8", "protocol": "16-hashed", "tv": "TV1", "setting": "primary", "n": 8, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}

@@ -1,0 +1,96 @@
+patent eq. (36)/(40): K_cr = 0.02956 1/m (Lx 600.0, Ly 600.0); eq. (43) e_cr = 0.021203966992674347; linear curvature per unit eigenstrain -2.3005 1/m
+  Ritz family of the patent with this code's energy: K_cr 0.029562 1/m (eq. (36)/(40): 0.029562, ratio 1.000000); e_cr 0.021030 (eq. (43): 0.021204, ratio 0.991795)
+  slender 600 x 200 mm: at K_lin 1.000 1/m, centre K1/K_lin 1.1139 (1 + v = 1.22), K2/K_lin -0.0389; plane-strain value with that K2: 1.2286; 6 sqrt(h/K1) = 189 mm vs Lx 600; boundary layer 3.066 sqrt(h/K1) = 96 mm vs Ly/2 100
+  slender 1200 x 600 mm: at K_lin 0.300 1/m, centre K1/K_lin 1.1602 (1 + v = 1.22), K2/K_lin +0.0072; plane-strain value with that K2: 1.2184; 6 sqrt(h/K1) = 337 mm vs Lx 1200; boundary layer 3.066 sqrt(h/K1) = 172 mm vs Ly/2 300
+  slender 1200 x 600 mm: at K_lin 1.000 1/m, centre K1/K_lin 1.1895 (1 + v = 1.22), K2/K_lin -0.0002; plane-strain value with that K2: 1.2201; 6 sqrt(h/K1) = 182 mm vs Lx 1200; boundary layer 3.066 sqrt(h/K1) = 93 mm vs Ly/2 300
+  slender 1200 x 600 mm: at K_lin 3.000 1/m, centre K1/K_lin -0.0004 (1 + v = 1.22), K2/K_lin +1.2189; plane-strain value with that K2: 0.9518; 6 sqrt(h/K1) = 5576 mm vs Lx 1200; boundary layer 3.066 sqrt(h/K1) = nan mm vs Ly/2 300
+  sym h= 50.0 e=0.00106  K1 0.00243 K2 0.00243 1/m  D     218.8 um  lam_min +8.578e-06  neg 0
+  sym h= 50.0 e=0.00212  K1 0.00477 K2 0.00477 1/m  D     433.6 um  lam_min +8.830e-06  neg 0
+  sym h= 50.0 e=0.00318  K1 0.00699 K2 0.00699 1/m  D     641.2 um  lam_min +9.225e-06  neg 0
+  sym h= 50.0 e=0.00424  K1 0.00902 K2 0.00902 1/m  D     839.6 um  lam_min +9.731e-06  neg 0
+  sym h= 50.0 e=0.00530  K1 0.01087 K2 0.01087 1/m  D    1027.8 um  lam_min +1.032e-05  neg 0
+  sym h= 50.0 e=0.00636  K1 0.01253 K2 0.01253 1/m  D    1205.9 um  lam_min +1.096e-05  neg 0
+  sym h= 50.0 e=0.00742  K1 0.01402 K2 0.01402 1/m  D    1374.2 um  lam_min +1.163e-05  neg 0
+  sym h= 50.0 e=0.00848  K1 0.01534 K2 0.01534 1/m  D    1533.5 um  lam_min +1.232e-05  neg 0
+  sym h= 50.0 e=0.00954  K1 0.01652 K2 0.01652 1/m  D    1684.5 um  lam_min +1.301e-05  neg 0
+  sym h= 50.0 e=0.01060  K1 0.01758 K2 0.01758 1/m  D    1828.1 um  lam_min +1.370e-05  neg 0
+  sym h= 50.0 e=0.01166  K1 0.01853 K2 0.01853 1/m  D    1965.0 um  lam_min +1.438e-05  neg 0
+  sym h= 50.0 e=0.01272  K1 0.01937 K2 0.01937 1/m  D    2095.9 um  lam_min +1.505e-05  neg 0
+  sym h= 50.0 e=0.01378  K1 0.02014 K2 0.02014 1/m  D    2221.4 um  lam_min +1.569e-05  neg 0
+  sym h= 50.0 e=0.01484  K1 0.02083 K2 0.02083 1/m  D    2342.0 um  lam_min +1.501e-05  neg 0
+  sym h= 50.0 e=0.01590  K1 0.02145 K2 0.02145 1/m  D    2458.1 um  lam_min +1.373e-05  neg 0
+  sym h= 50.0 e=0.01696  K1 0.02201 K2 0.02201 1/m  D    2570.3 um  lam_min +1.245e-05  neg 0
+  sym h= 50.0 e=0.01802  K1 0.02252 K2 0.02252 1/m  D    2678.8 um  lam_min +1.117e-05  neg 0
+  sym h= 50.0 e=0.01908  K1 0.02298 K2 0.02298 1/m  D    2783.9 um  lam_min +9.905e-06  neg 0
+  sym h= 50.0 e=0.02014  K1 0.02340 K2 0.02340 1/m  D    2886.1 um  lam_min +8.646e-06  neg 0
+  sym h= 50.0 e=0.02120  K1 0.02379 K2 0.02379 1/m  D    2985.4 um  lam_min +7.395e-06  neg 0
+  sym h= 50.0 e=0.02226  K1 0.02414 K2 0.02414 1/m  D    3082.2 um  lam_min +6.153e-06  neg 0
+  sym h= 50.0 e=0.02332  K1 0.02445 K2 0.02445 1/m  D    3176.6 um  lam_min +4.919e-06  neg 0
+  sym h= 50.0 e=0.02438  K1 0.02475 K2 0.02475 1/m  D    3268.8 um  lam_min +3.693e-06  neg 0
+  sym h= 50.0 e=0.02544  K1 0.02501 K2 0.02501 1/m  D    3359.0 um  lam_min +2.476e-06  neg 0
+  sym h= 50.0 e=0.02650  K1 0.02526 K2 0.02526 1/m  D    3447.4 um  lam_min +1.268e-06  neg 0
+  sym h= 50.0 e=0.02757  K1 0.02548 K2 0.02548 1/m  D    3534.0 um  lam_min +6.751e-08  neg 0
+  sym h= 50.0 e=0.02863  K1 0.02568 K2 0.02568 1/m  D    3619.1 um  lam_min -1.125e-06  neg 1
+  -> bifurcation (inertia change) at e = 0.027625, centre curvature 0.02549 1/m
+  imperfect h=50.0: e=0.0011:K1=0.0024/K2=0.0024/neg0 e=0.0064:K1=0.0126/K2=0.0125/neg0 e=0.0117:K1=0.0186/K2=0.0185/neg0 e=0.0170:K1=0.0221/K2=0.0220/neg0 e=0.0223:K1=0.0243/K2=0.0240/neg0 e=0.0276:K1=0.0293/K2=0.0219/neg0 e=0.0329:K1=0.0565/K2=0.0065/neg0 e=0.0382:K1=0.0741/K2=0.0016/neg0 e=0.0435:K1=0.0899/K2=-0.0010/neg0 e=0.0488:K1=0.1049/K2=-0.0024/neg0 e=0.0541:K1=0.1195/K2=-0.0032/neg0 e=0.0594:K1=0.1339/K2=-0.0036/neg0
+  h=50.0: FE K_cr 0.02549 1/m vs patent 0.02956 (ratio 0.8623); e_cr FE 0.02762 vs eq. (43) 0.021203966992674347 (3 s)
+  sym h= 25.0 e=0.00106  K1 0.00243 K2 0.00243 1/m  D     218.8 um  lam_min +8.567e-06  neg 0
+  sym h= 25.0 e=0.00212  K1 0.00477 K2 0.00477 1/m  D     433.6 um  lam_min +8.819e-06  neg 0
+  sym h= 25.0 e=0.00318  K1 0.00699 K2 0.00699 1/m  D     641.2 um  lam_min +9.212e-06  neg 0
+  sym h= 25.0 e=0.00424  K1 0.00902 K2 0.00902 1/m  D     839.6 um  lam_min +9.717e-06  neg 0
+  sym h= 25.0 e=0.00530  K1 0.01087 K2 0.01087 1/m  D    1027.8 um  lam_min +1.030e-05  neg 0
+  sym h= 25.0 e=0.00636  K1 0.01253 K2 0.01253 1/m  D    1205.9 um  lam_min +1.094e-05  neg 0
+  sym h= 25.0 e=0.00742  K1 0.01401 K2 0.01401 1/m  D    1374.2 um  lam_min +1.161e-05  neg 0
+  sym h= 25.0 e=0.00848  K1 0.01533 K2 0.01533 1/m  D    1533.5 um  lam_min +1.230e-05  neg 0
+  sym h= 25.0 e=0.00954  K1 0.01651 K2 0.01651 1/m  D    1684.5 um  lam_min +1.299e-05  neg 0
+  sym h= 25.0 e=0.01060  K1 0.01757 K2 0.01757 1/m  D    1828.1 um  lam_min +1.368e-05  neg 0
+  sym h= 25.0 e=0.01166  K1 0.01851 K2 0.01851 1/m  D    1965.0 um  lam_min +1.435e-05  neg 0
+  sym h= 25.0 e=0.01272  K1 0.01935 K2 0.01935 1/m  D    2095.9 um  lam_min +1.501e-05  neg 0
+  sym h= 25.0 e=0.01378  K1 0.02011 K2 0.02011 1/m  D    2221.4 um  lam_min +1.566e-05  neg 0
+  sym h= 25.0 e=0.01484  K1 0.02080 K2 0.02080 1/m  D    2342.0 um  lam_min +1.501e-05  neg 0
+  sym h= 25.0 e=0.01590  K1 0.02142 K2 0.02142 1/m  D    2458.2 um  lam_min +1.372e-05  neg 0
+  sym h= 25.0 e=0.01696  K1 0.02198 K2 0.02198 1/m  D    2570.3 um  lam_min +1.244e-05  neg 0
+  sym h= 25.0 e=0.01802  K1 0.02248 K2 0.02248 1/m  D    2678.8 um  lam_min +1.117e-05  neg 0
+  sym h= 25.0 e=0.01908  K1 0.02294 K2 0.02294 1/m  D    2784.0 um  lam_min +9.904e-06  neg 0
+  sym h= 25.0 e=0.02014  K1 0.02336 K2 0.02336 1/m  D    2886.1 um  lam_min +8.645e-06  neg 0
+  sym h= 25.0 e=0.02120  K1 0.02374 K2 0.02374 1/m  D    2985.5 um  lam_min +7.394e-06  neg 0
+  sym h= 25.0 e=0.02226  K1 0.02409 K2 0.02409 1/m  D    3082.2 um  lam_min +6.152e-06  neg 0
+  sym h= 25.0 e=0.02332  K1 0.02440 K2 0.02440 1/m  D    3176.7 um  lam_min +4.918e-06  neg 0
+  sym h= 25.0 e=0.02438  K1 0.02469 K2 0.02469 1/m  D    3268.9 um  lam_min +3.693e-06  neg 0
+  sym h= 25.0 e=0.02544  K1 0.02496 K2 0.02496 1/m  D    3359.1 um  lam_min +2.476e-06  neg 0
+  sym h= 25.0 e=0.02650  K1 0.02520 K2 0.02520 1/m  D    3447.5 um  lam_min +1.267e-06  neg 0
+  sym h= 25.0 e=0.02757  K1 0.02542 K2 0.02542 1/m  D    3534.2 um  lam_min +6.669e-08  neg 0
+  sym h= 25.0 e=0.02863  K1 0.02562 K2 0.02562 1/m  D    3619.2 um  lam_min -1.126e-06  neg 1
+  -> bifurcation (inertia change) at e = 0.027624, centre curvature 0.02543 1/m
+  imperfect h=25.0: e=0.0011:K1=0.0024/K2=0.0024/neg0 e=0.0064:K1=0.0126/K2=0.0125/neg0 e=0.0117:K1=0.0185/K2=0.0185/neg0 e=0.0170:K1=0.0220/K2=0.0219/neg0 e=0.0223:K1=0.0242/K2=0.0240/neg0 e=0.0276:K1=0.0292/K2=0.0218/neg0 e=0.0329:K1=0.0565/K2=0.0064/neg0 e=0.0382:K1=0.0740/K2=0.0015/neg0 e=0.0435:K1=0.0898/K2=-0.0010/neg0 e=0.0488:K1=0.1048/K2=-0.0024/neg0 e=0.0541:K1=0.1194/K2=-0.0032/neg0 e=0.0594:K1=0.1339/K2=-0.0037/neg0
+  h=25.0: FE K_cr 0.02543 1/m vs patent 0.02956 (ratio 0.8602); e_cr FE 0.02762 vs eq. (43) 0.021203966992674347 (17 s)
+  sym h= 12.5 e=0.00106  K1 0.00243 K2 0.00243 1/m  D     218.8 um  lam_min +8.565e-06  neg 0
+  sym h= 12.5 e=0.00212  K1 0.00477 K2 0.00477 1/m  D     433.6 um  lam_min +8.816e-06  neg 0
+  sym h= 12.5 e=0.00318  K1 0.00699 K2 0.00699 1/m  D     641.2 um  lam_min +9.209e-06  neg 0
+  sym h= 12.5 e=0.00424  K1 0.00902 K2 0.00902 1/m  D     839.6 um  lam_min +9.714e-06  neg 0
+  sym h= 12.5 e=0.00530  K1 0.01087 K2 0.01087 1/m  D    1027.8 um  lam_min +1.030e-05  neg 0
+  sym h= 12.5 e=0.00636  K1 0.01253 K2 0.01253 1/m  D    1205.9 um  lam_min +1.094e-05  neg 0
+  sym h= 12.5 e=0.00742  K1 0.01401 K2 0.01401 1/m  D    1374.2 um  lam_min +1.161e-05  neg 0
+  sym h= 12.5 e=0.00848  K1 0.01533 K2 0.01533 1/m  D    1533.5 um  lam_min +1.229e-05  neg 0
+  sym h= 12.5 e=0.00954  K1 0.01651 K2 0.01651 1/m  D    1684.5 um  lam_min +1.298e-05  neg 0
+  sym h= 12.5 e=0.01060  K1 0.01756 K2 0.01756 1/m  D    1828.1 um  lam_min +1.367e-05  neg 0
+  sym h= 12.5 e=0.01166  K1 0.01851 K2 0.01851 1/m  D    1965.0 um  lam_min +1.434e-05  neg 0
+  sym h= 12.5 e=0.01272  K1 0.01935 K2 0.01935 1/m  D    2095.9 um  lam_min +1.500e-05  neg 0
+  sym h= 12.5 e=0.01378  K1 0.02011 K2 0.02011 1/m  D    2221.4 um  lam_min +1.565e-05  neg 0
+  sym h= 12.5 e=0.01484  K1 0.02079 K2 0.02079 1/m  D    2342.0 um  lam_min +1.501e-05  neg 0
+  sym h= 12.5 e=0.01590  K1 0.02141 K2 0.02141 1/m  D    2458.2 um  lam_min +1.372e-05  neg 0
+  sym h= 12.5 e=0.01696  K1 0.02197 K2 0.02197 1/m  D    2570.3 um  lam_min +1.244e-05  neg 0
+  sym h= 12.5 e=0.01802  K1 0.02247 K2 0.02247 1/m  D    2678.8 um  lam_min +1.117e-05  neg 0
+  sym h= 12.5 e=0.01908  K1 0.02293 K2 0.02293 1/m  D    2784.0 um  lam_min +9.904e-06  neg 0
+  sym h= 12.5 e=0.02014  K1 0.02335 K2 0.02335 1/m  D    2886.1 um  lam_min +8.645e-06  neg 0
+  sym h= 12.5 e=0.02120  K1 0.02373 K2 0.02373 1/m  D    2985.5 um  lam_min +7.394e-06  neg 0
+  sym h= 12.5 e=0.02226  K1 0.02408 K2 0.02408 1/m  D    3082.2 um  lam_min +6.152e-06  neg 0
+  sym h= 12.5 e=0.02332  K1 0.02439 K2 0.02439 1/m  D    3176.7 um  lam_min +4.918e-06  neg 0
+  sym h= 12.5 e=0.02438  K1 0.02468 K2 0.02468 1/m  D    3268.9 um  lam_min +3.692e-06  neg 0
+  sym h= 12.5 e=0.02544  K1 0.02494 K2 0.02494 1/m  D    3359.1 um  lam_min +2.476e-06  neg 0
+  sym h= 12.5 e=0.02650  K1 0.02518 K2 0.02518 1/m  D    3447.5 um  lam_min +1.267e-06  neg 0
+  sym h= 12.5 e=0.02757  K1 0.02540 K2 0.02540 1/m  D    3534.2 um  lam_min +6.663e-08  neg 0
+  sym h= 12.5 e=0.02863  K1 0.02560 K2 0.02560 1/m  D    3619.2 um  lam_min -1.126e-06  neg 1
+  -> bifurcation (inertia change) at e = 0.027624, centre curvature 0.02541 1/m
+  imperfect h=12.5: e=0.0011:K1=0.0024/K2=0.0024/neg0 e=0.0064:K1=0.0126/K2=0.0125/neg0 e=0.0117:K1=0.0185/K2=0.0185/neg0 e=0.0170:K1=0.0220/K2=0.0219/neg0 e=0.0223:K1=0.0242/K2=0.0240/neg0 e=0.0276:K1=0.0292/K2=0.0218/neg0 e=0.0329:K1=0.0565/K2=0.0064/neg0 e=0.0382:K1=0.0740/K2=0.0015/neg0 e=0.0435:K1=0.0898/K2=-0.0010/neg0 e=0.0488:K1=0.1048/K2=-0.0025/neg0 e=0.0541:K1=0.1194/K2=-0.0033/neg0 e=0.0594:K1=0.1338/K2=-0.0037/neg0
+  h=12.5: FE K_cr 0.02541 1/m vs patent 0.02956 (ratio 0.8596); e_cr FE 0.02762 vs eq. (43) 0.021203966992674347 (95 s)

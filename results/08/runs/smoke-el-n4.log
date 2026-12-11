@@ -1,0 +1,12 @@
+smoke-el-n4: n=4 dofs=4941 free=4670 nqp=14400 setup 0s
+  ramp -> T=120.0 t=600  W=-0.244659  newton=50  assemble=26s factor=1s
+ RECORD pi_hot: W=-0.244659 K2/K1=0.9967525150038604 neg=0 maxprinE=1.79e-03
+  ramp -> T=25.0 t=11400  W=+0.158215  newton=100  assemble=51s factor=1s
+ RECORD step1: W=+0.158215 K2/K1=0.9986440800393672 neg=0 maxprinE=3.05e-03
+  ramp -> T=125.0 t=12000  W=-0.264572  newton=150  assemble=75s factor=2s
+ RECORD mould_hot: W=-0.264572 K2/K1=0.9962106158337737 neg=0 maxprinE=3.02e-03
+  ramp -> T=25.0 t=22800  W=+1.335283  newton=210  assemble=105s factor=2s
+ RECORD step2: W=+1.335283 K2/K1=0.9648228145317626 neg=0 maxprinE=3.06e-03
+  ramp -> T=25.0 t=22800  W=+0.947699  newton=216  assemble=108s factor=3s
+ RECORD step3: W=+0.947699 K2/K1=0.974797658638252 neg=0 maxprinE=3.04e-03
+smoke-el-n4 [el n=4 dofs=4941 123s] step1: W=+0.158215 step2: W=+1.335283 step3: W=+0.947699

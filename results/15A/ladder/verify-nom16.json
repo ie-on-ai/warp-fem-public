@@ -1,0 +1,44 @@
+{
+ "step": "nom16",
+ "not_blind": true,
+ "checks": [
+  {
+   "name": "nominal-n16 step1 vs stored P-ve-n16",
+   "got": 0.12843703240781687,
+   "ref": 0.12843703240781687,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "nominal-n16 step2 vs stored P-ve-n16",
+   "got": 1.4927276388101867,
+   "ref": 1.4927276388101867,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "nominal-n16 step3 vs stored P-ve-n16",
+   "got": 1.005785899505196,
+   "ref": 1.005785899505196,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  }
+ ],
+ "runs": {
+  "nominal-n16": {
+   "x": {},
+   "n": 16,
+   "W": {
+    "step1": 0.12843703240781687,
+    "step2": 1.4927276388101867,
+    "step3": 1.005785899505196
+   },
+   "s": 371.35935529193375
+  }
+ },
+ "all_pass": true,
+ "wall_s": 371.41650833399035
+}

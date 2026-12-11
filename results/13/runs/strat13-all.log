@@ -1,0 +1,1 @@
+all: sigma=1.0 tolscale=1.0 median 27.0 q25 27.0 q75 27.0 min 27 max 28 not-reached(28) 1/100 (0 s)

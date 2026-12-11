@@ -1,0 +1,7 @@
+spec                 dofs  h_max mm       W um  dW vs prev       s
+aligned:8:1         21675    1.0667    93.6179                 7.0
+aligned:12:1        46875    0.6800    92.7561     -0.8618    28.6
+aligned:16:1        81675    0.4857    92.3093     -0.4468    90.2
+compat:12:1         46875    0.6250   102.0422 (not in the in-plane series)    28.8 s
+not re-run in the re-run of 2026-12-11: aligned:12:2 (about 12.6 GB, above the 12 GB budget), aligned:24:1 (about 33 GB) and aligned:32:1:w (about 73 GB), both above the 30 GB limit;
+the observed order and the Richardson estimate use N = 24 and N = 32, so they are not re-evaluated (scripts/summarize_03_mesh.py needs those rows).

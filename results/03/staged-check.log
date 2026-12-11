@@ -1,0 +1,21 @@
+== const, nu equal: closed form {"kappa_A": "+1.2399171034e-03", "kappa_B": "+1.8230947187e-03", "eps0_A": "-4.7381623930e-04", "eps0_B": "-1.3011721565e-03", "kappa_ab_one_step": "+1.2399175805e-03", "kappa_abc_one_step": "+5.8317737602e-04", "kappa_superposed": "+1.8230949565e-03", "kappa_ab_timoshenko_formula": "+1.2399175805e-03"}
+   n=12 nz=1 A: kappa fit (inner quarter) +1.2399190046e-03 vs closed +1.2399171034e-03 rel +1.53e-06 | W corner   69.7266 um vs closed   69.7453 um rel -2.69e-04 | fit rms 5.9e-06 um
+   n=12 nz=1 B: kappa fit (inner quarter) +1.8230960174e-03 vs closed +1.8230947187e-03 rel +7.12e-07 | W corner  102.7954 um vs closed  102.5491 um rel +2.40e-03 | fit rms 4.0e-06 um
+   n=12 nz=2 A: kappa fit (inner quarter) +1.2399185232e-03 vs closed +1.2399171034e-03 rel +1.15e-06 | W corner   69.7336 um vs closed   69.7453 um rel -1.68e-04 | fit rms 4.4e-06 um
+   n=12 nz=2 B: kappa fit (inner quarter) +1.8230955437e-03 vs closed +1.8230947187e-03 rel +4.53e-07 | W corner  102.8090 um vs closed  102.5491 um rel +2.53e-03 | fit rms 2.4e-06 um
+   n=24 nz=1 A: kappa fit (inner quarter) +1.2399173616e-03 vs closed +1.2399171034e-03 rel +2.08e-07 | W corner   69.7528 um vs closed   69.7453 um rel +1.07e-04 | fit rms 7.1e-07 um
+   n=24 nz=1 B: kappa fit (inner quarter) +1.8230945443e-03 vs closed +1.8230947187e-03 rel -9.56e-08 | W corner  102.9176 um vs closed  102.5491 um rel +3.59e-03 | fit rms 4.2e-07 um
+== tdep, nu equal: closed form {"kappa_A": "+1.2399171034e-03", "kappa_B": "+2.6551776675e-03", "eps0_A": "-4.7381623930e-04", "eps0_B": "-1.5720160022e-03"}
+   n=12 nz=1 A: kappa fit (inner quarter) +1.2399190046e-03 vs closed +1.2399171034e-03 rel +1.53e-06 | W corner   69.7266 um vs closed   69.7453 um rel -2.69e-04 | fit rms 5.9e-06 um
+   n=12 nz=1 B: kappa fit (inner quarter) +2.6551791288e-03 vs closed +2.6551776675e-03 rel +5.50e-07 | W corner  149.5677 um vs closed  149.3537 um rel +1.43e-03 | fit rms 4.5e-06 um
+   n=12 nz=2 A: kappa fit (inner quarter) +1.2399185232e-03 vs closed +1.2399171034e-03 rel +1.15e-06 | W corner   69.7336 um vs closed   69.7453 um rel -1.68e-04 | fit rms 4.4e-06 um
+   n=12 nz=2 B: kappa fit (inner quarter) +2.6551785577e-03 vs closed +2.6551776675e-03 rel +3.35e-07 | W corner  149.5825 um vs closed  149.3537 um rel +1.53e-03 | fit rms 2.7e-06 um
+   n=24 nz=1 A: kappa fit (inner quarter) +1.2399173616e-03 vs closed +1.2399171034e-03 rel +2.08e-07 | W corner   69.7528 um vs closed   69.7453 um rel +1.07e-04 | fit rms 7.1e-07 um
+   n=24 nz=1 B: kappa fit (inner quarter) +2.6551775977e-03 vs closed +2.6551776675e-03 rel -2.63e-08 | W corner  149.6782 um vs closed  149.3537 um rel +2.17e-03 | fit rms 1.4e-07 um
+== tdep, nu mixed: closed form {"kappa_A": "+1.1778093853e-03", "kappa_B": "+2.2951124975e-03", "eps0_A": "-4.5583496727e-04", "eps0_B": "-1.4629522548e-03"}
+   n=12 nz=1 A: kappa fit (inner quarter) +1.1783936929e-03 vs closed +1.1778093853e-03 rel +4.96e-04 | W corner   66.2893 um vs closed   66.2518 um rel +5.66e-04 | fit rms 1.1e-04 um
+   n=12 nz=1 B: kappa fit (inner quarter) +2.2998889208e-03 vs closed +2.2951124975e-03 rel +2.08e-03 | W corner  129.7538 um vs closed  129.1001 um rel +5.06e-03 | fit rms 9.6e-04 um
+   n=12 nz=2 A: kappa fit (inner quarter) +1.1784187635e-03 vs closed +1.1778093853e-03 rel +5.17e-04 | W corner   66.2978 um vs closed   66.2518 um rel +6.94e-04 | fit rms 1.1e-04 um
+   n=12 nz=2 B: kappa fit (inner quarter) +2.2999357865e-03 vs closed +2.2951124975e-03 rel +2.10e-03 | W corner  129.7701 um vs closed  129.1001 um rel +5.19e-03 | fit rms 9.7e-04 um
+   n=24 nz=1 A: kappa fit (inner quarter) +1.1785026985e-03 vs closed +1.1778093853e-03 rel +5.89e-04 | W corner   66.3235 um vs closed   66.2518 um rel +1.08e-03 | fit rms 1.2e-04 um
+   n=24 nz=1 B: kappa fit (inner quarter) +2.3005041089e-03 vs closed +2.2951124975e-03 rel +2.35e-03 | W corner  129.9133 um vs closed  129.1001 um rel +6.30e-03 | fit rms 9.5e-04 um

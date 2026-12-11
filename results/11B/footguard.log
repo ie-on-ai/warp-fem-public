@@ -1,0 +1,9 @@
+2026-11-30 03:51:23 footguard start cap=36GB until 11:51:23 pattern=(scripts/(kfloor|floor)_|warp-fem/\.venv/bin/python)
+2026-11-30 04:05:23 footprint 0.6GB (peak so far 0.6GB) pids 70311 70315 
+2026-11-30 04:10:23 footprint 3.0GB (peak so far 3.0GB) pids 94433 94438 94446 94447 
+2026-11-30 04:17:16 footguard stopped by the main session: campaign 11B done (27 runs, peak 3.27 GB), no kill.
+2026-11-30 04:24:29 footguard start cap=36GB until 10:24:29 pattern=(scripts/(kfloor|floor)_|warp-fem/\.venv/bin/python|gmsh)
+2026-11-30 04:28:19 footprint 0.4GB (peak so far 0.4GB) pids 61722 61726 
+2026-11-30 04:35:10 footprint 0.7GB (peak so far 0.8GB) pids 66780 66788 66796 66797 
+2026-11-30 04:40:10 footprint 0.6GB (peak so far 1.9GB) pids 69299 69323 69324 69326 69334 69335 
+2026-11-30 04:45:29 footguard stopped by the main session: amendment A1 runs done (peak 4.49 GB), no kill.

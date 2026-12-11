@@ -1,0 +1,8 @@
+W16 - W8 over 27 candidates: mean -1.270 um, min -1.448, max -1.148, rms 1.273; held-out [-1.347 -1.317 -1.321]
+  T=25: dW mean -1.298 (min -1.448, max -1.183)
+  T=100: dW mean -1.260 (min -1.392, max -1.155)
+  T=150: dW mean -1.253 (min -1.387, max -1.148)
+zero noise, weights sigma1: theta [1.11552e+00 8.70774e-01 2.13010e+02 2.25877e-04] err [-4.4796e-03  1.0774e-02 -3.8995e-01  5.8768e-06]
+   err/tol [-0.09   0.098 -0.043  0.028] held err [ 0.046  0.031 -0.088] um (tol 2.0), fit residual rms 0.040 um, at bound False
+zero noise, weights sigma1e-3: theta [1.11665e+00 8.67955e-01 2.13004e+02 2.25819e-04] err [-3.3530e-03  7.9555e-03 -3.9606e-01  5.8191e-06]
+   err/tol [-0.067  0.072 -0.044  0.028] held err [ 0.014 -0.006 -0.078] um (tol 2.0), fit residual rms 0.037 um, at bound False

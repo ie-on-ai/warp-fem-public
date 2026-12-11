@@ -1,0 +1,4 @@
+03 end jobs checked 74 mismatches 0
+04 end jobs checked 77 mismatches 0
+A2 04-A2-T_diel-lo 168.5 A1 lower end 168.5 OK
+A2 04-A2-T_rel-lo 168.5 A1 lower end 168.5 OK

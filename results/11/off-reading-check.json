@@ -1,0 +1,80 @@
+{
+ "note": "Campaign 11, post-hoc check: the measured calculated power while the living circuits carry no flow.",
+ "period": "comparison, days 28-41 (2019-01-04 to 2019-01-17)",
+ "window 03:10-06:00": {
+  "measured_living_W": -111.07142857142857,
+  "measured_flow_per_circuit": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "measured_W_per_circuit": [
+   -40.0,
+   -40.0,
+   -31.071428571428573
+  ]
+ },
+ "window 23:10-02:00": {
+  "measured_living_W": -29.88095238095238,
+  "measured_flow_per_circuit": [
+   1.9126984126984128,
+   2.0476190476190474,
+   2.0634920634920637
+  ],
+  "measured_W_per_circuit": [
+   -13.65079365079365,
+   -10.555555555555555,
+   -5.674603174603175
+  ]
+ },
+ "zero_flow": [
+  {
+   "circuit": "C1",
+   "zero_flow_intervals": 1302,
+   "of_intervals": 2016,
+   "mean_reading_W": -24.68509984639017,
+   "sum_kWh": -5.3566666666666665,
+   "min_reading_W": -50.0,
+   "max_reading_W": 40.0
+  },
+  {
+   "circuit": "C2",
+   "zero_flow_intervals": 1302,
+   "of_intervals": 2016,
+   "mean_reading_W": -23.172043010752688,
+   "sum_kWh": -5.028333333333333,
+   "min_reading_W": -50.0,
+   "max_reading_W": 60.0
+  },
+  {
+   "circuit": "C3",
+   "zero_flow_intervals": 1300,
+   "of_intervals": 2016,
+   "mean_reading_W": -19.546153846153846,
+   "sum_kWh": -4.235,
+   "min_reading_W": -40.0,
+   "max_reading_W": 70.0
+  }
+ ],
+ "measured_living_heat_kWh": 185.35166666666666,
+ "zero_flow_sum_kWh": -14.620000000000001,
+ "measured_living_heat_zero_flow_as_0_kWh": 199.97166666666666,
+ "S2_measured_as_given": {
+  "up_W": 1798.4126984126985,
+  "down_W": -924.404761904762,
+  "model_up_W": 1578.5521290839101,
+  "model_down_W": -791.0685366986983,
+  "ratio_up": 0.8777474327651045,
+  "ratio_down": 0.8557599109168145
+ },
+ "S2_measured_zero_flow_as_0": {
+  "up_W": 1688.015873015873,
+  "down_W": -874.047619047619,
+  "ratio_up": 0.9351524202575235,
+  "ratio_down": 0.9050634307094886
+ },
+ "P1_total_ratio_as_given": 0.997444485623772,
+ "P1_total_ratio_zero_flow_as_0": 0.9245209628922872,
+ "P1_days_within_as_given": 12,
+ "P1_days_within_zero_flow_as_0": 14
+}

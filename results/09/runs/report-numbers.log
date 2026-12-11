@@ -1,0 +1,22 @@
+== mesh study (TV1 at the truth values, N = 8, 12, 16; max cell size from 03: 1.067, 0.680, 0.486 mm)
+T=25: W = 46.9733, 46.1155, 45.6797; steps -0.8578, -0.4358; observed order 0.97; Richardson W_inf 44.544; N=8 is +5.5 %, N=16 +2.5 % of W_inf
+T=100: W = -2.6619, -3.4871, -3.9131; steps -0.8253, -0.4260; observed order 0.93; Richardson W_inf -5.080; N=8 is +47.6 %, N=16 +23.0 % of W_inf
+T=150: W = 30.9618, 30.1455, 29.7215; steps -0.8163, -0.4240; observed order 0.91; Richardson W_inf 28.538; N=8 is +8.5 %, N=16 +4.1 % of W_inf
+== small deflection: ptp/h at the truth values, every design and temperature (N = 8)
+max over 30 truth cases of ptp/h = 0.134
+max |W|/h over the 16 corners of the prior box (lower bound of ptp/h; the emulator has W only): 0.410
+== counts: seq <= rand in 90 seeds, seq < rand in 71 , seq > rand in 10
+paired difference rand - seq: median 2.0 IQR [0. 5.]
+count histogram seq: {3: 74, 4: 4, 5: 4, 6: 10, 7: 1, 8: 3, 9: 1, 12: 1, 14: 1, 22: 1}
+count histogram rand: {3: 20, 4: 13, 5: 12, 6: 13, 7: 7, 8: 4, 9: 4, 10: 5, 11: 2, 12: 5, 13: 2, 14: 4, 16: 3, 17: 1, 19: 1, 20: 2, 21: 1, 26: 1}
+bootstrap 95 % interval of median(rand) - median(seq): [2. 4.]
+seq k=3: |err|/tol median [0.32 0.43 0.03 0.04] 95th pct [0.81 1.03 0.11 0.14]; held-out worst-T error median 1.07 um, 95th 2.10 um
+seq k=5: |err|/tol median [0.33 0.38 0.22 0.23] 95th pct [0.92 0.97 0.77 0.71]; held-out worst-T error median 0.87 um, 95th 2.04 um
+seq k=10: |err|/tol median [0.27 0.3  0.33 0.3 ] 95th pct [0.82 0.8  0.72 0.71]; held-out worst-T error median 0.71 um, 95th 1.29 um
+seq k=27: |err|/tol median [0.22 0.26 0.23 0.24] 95th pct [0.71 0.68 0.72 0.67]; held-out worst-T error median 0.55 um, 95th 1.02 um
+rand k=3: |err|/tol median [0.93 1.09 0.13 0.14] 95th pct [1.93 2.23 0.43 0.5 ]; held-out worst-T error median 2.34 um, 95th 10.92 um
+rand k=5: |err|/tol median [0.61 0.67 0.19 0.2 ] 95th pct [1.59 2.22 0.73 0.61]; held-out worst-T error median 1.57 um, 95th 4.07 um
+rand k=10: |err|/tol median [0.34 0.36 0.27 0.26] 95th pct [1.25 1.49 0.73 0.71]; held-out worst-T error median 0.89 um, 95th 2.63 um
+rand k=27: |err|/tol median [0.22 0.26 0.23 0.24] 95th pct [0.71 0.68 0.72 0.67]; held-out worst-T error median 0.55 um, 95th 1.02 um
+sequential first/second/third choices (design, T): [(7, 25), (5, 150), (5, 100)]
+fits with an estimate at a domain bound (any k, both strategies, of 5400): 199

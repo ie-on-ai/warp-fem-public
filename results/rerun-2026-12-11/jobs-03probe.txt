@@ -1,0 +1,2 @@
+03|probe-n8|2|4|c03p|-|.venv/bin/python scripts/cheng_mesh_study.py {out}/probe-n8.json TV1 aligned:8:1
+03|probe-n16|6|4|c03p|probe-n8|.venv/bin/python scripts/cheng_mesh_study.py {out}/probe-n16.json TV1 aligned:16:1

@@ -1,0 +1,3 @@
+primary        q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1339
+alt: distinct q_up orders 1, dT_s orders 1
+done alt 0s

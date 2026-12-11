@@ -1,0 +1,162 @@
+{
+ "args": {
+  "levels": "1,2,4",
+  "nx_per_k": 25,
+  "nx": "250,500,1000",
+  "degree": 2,
+  "model": "plane_stress",
+  "thin": 0.1,
+  "dT": -100.0,
+  "no_cg": true,
+  "cg_tol": 1e-12,
+  "cg_max_k": 4,
+  "kernel_cache": "",
+  "uniform": false,
+  "out": "results/01/01-thin.json"
+ },
+ "warp": "1.19.0",
+ "warmup_s": 0.11297016707248986,
+ "rows": [
+  {
+   "model": "plane_stress",
+   "degree": 2,
+   "nx": 250,
+   "n_per_layer": 1,
+   "uniform_ny": 0,
+   "length": 20.0,
+   "bottom": {
+    "t": 0.05,
+    "E": 130000.0,
+    "nu": 0.28,
+    "alpha": 2.6e-06
+   },
+   "top": {
+    "t": 0.03,
+    "E": 20000.0,
+    "nu": 0.3,
+    "alpha": 1e-05
+   },
+   "dT": -100.0,
+   "nodes": 2505,
+   "dofs": 5010,
+   "free_dofs": 5007,
+   "cells": 500,
+   "direct_rel_residual": 1.1319064438514927e-11,
+   "K_rel_asymmetry": 1.5898235731053988e-16,
+   "kappa_bottom": 0.007137351818065557,
+   "fit_rms_bottom": 1.8513718503725327e-09,
+   "fit_points_bottom": 251,
+   "kappa_bottom_mid80": 0.007137351204456313,
+   "peak_deflection": 0.35686317626633335,
+   "x_peak": 10.0,
+   "kappa_top": 0.007137351818000975,
+   "fit_rms_top": 1.8512906630165906e-09,
+   "fit_points_top": 251,
+   "kappa_ref": 0.007137344208069493,
+   "rel_err_bottom": 1.0662223709567153e-06,
+   "rel_err_top": 1.0662133224901702e-06,
+   "peak_over_thickness": 4.460789703329167,
+   "timings": {
+    "mesh_space": 0.00225245812907815,
+    "assembly": 0.01540620788000524,
+    "direct_solve": 0.004881666973233223,
+    "post": 0.0003042919561266899
+   },
+   "wall_total": 0.024468540912494063
+  },
+  {
+   "model": "plane_stress",
+   "degree": 2,
+   "nx": 500,
+   "n_per_layer": 2,
+   "uniform_ny": 0,
+   "length": 20.0,
+   "bottom": {
+    "t": 0.05,
+    "E": 130000.0,
+    "nu": 0.28,
+    "alpha": 2.6e-06
+   },
+   "top": {
+    "t": 0.03,
+    "E": 20000.0,
+    "nu": 0.3,
+    "alpha": 1e-05
+   },
+   "dT": -100.0,
+   "nodes": 9009,
+   "dofs": 18018,
+   "free_dofs": 18015,
+   "cells": 2000,
+   "direct_rel_residual": 3.564801135214528e-11,
+   "K_rel_asymmetry": 1.5898235731053276e-16,
+   "kappa_bottom": 0.007137367387979651,
+   "fit_rms_bottom": 2.199068684948941e-09,
+   "fit_points_bottom": 501,
+   "kappa_bottom_mid80": 0.007137365950990375,
+   "peak_deflection": 0.35686389198990065,
+   "x_peak": 10.0,
+   "kappa_top": 0.00713736738784186,
+   "fit_rms_top": 2.199024534723247e-09,
+   "fit_points_top": 501,
+   "kappa_ref": 0.007137344208069493,
+   "rel_err_bottom": 3.2476940276723056e-06,
+   "rel_err_top": 3.2476747219356385e-06,
+   "peak_over_thickness": 4.460798649873758,
+   "timings": {
+    "mesh_space": 0.004416916985064745,
+    "assembly": 0.08534529199823737,
+    "direct_solve": 0.03405295801348984,
+    "post": 0.0005320829804986715
+   },
+   "wall_total": 0.12915354198776186
+  },
+  {
+   "model": "plane_stress",
+   "degree": 2,
+   "nx": 1000,
+   "n_per_layer": 4,
+   "uniform_ny": 0,
+   "length": 20.0,
+   "bottom": {
+    "t": 0.05,
+    "E": 130000.0,
+    "nu": 0.28,
+    "alpha": 2.6e-06
+   },
+   "top": {
+    "t": 0.03,
+    "E": 20000.0,
+    "nu": 0.3,
+    "alpha": 1e-05
+   },
+   "dT": -100.0,
+   "nodes": 34017,
+   "dofs": 68034,
+   "free_dofs": 68031,
+   "cells": 8000,
+   "direct_rel_residual": 1.1138052278278831e-10,
+   "K_rel_asymmetry": 1.5898235731050695e-16,
+   "kappa_bottom": 0.007137363385949162,
+   "fit_rms_bottom": 3.821811625342714e-09,
+   "fit_points_bottom": 1001,
+   "kappa_bottom_mid80": 0.007137363231062602,
+   "peak_deflection": 0.3568636915995259,
+   "x_peak": 10.0,
+   "kappa_top": 0.007137363385946344,
+   "fit_rms_top": 3.821683502312109e-09,
+   "fit_points_top": 1001,
+   "kappa_ref": 0.007137344208069493,
+   "rel_err_bottom": 2.6869769916918327e-06,
+   "rel_err_top": 2.686976596858936e-06,
+   "peak_over_thickness": 4.460796144994074,
+   "timings": {
+    "mesh_space": 0.002657917095348239,
+    "assembly": 0.26998979109339416,
+    "direct_solve": 0.2026987918652594,
+    "post": 0.0008119579870253801
+   },
+   "wall_total": 0.5150865840259939
+  }
+ ]
+}

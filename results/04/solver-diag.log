@@ -1,0 +1,6 @@
+thin layers 3-D solid | superlu                | worst |kappa rel err| 2.91e-03 | step5 +9.08e-04 | 9.3 s
+thin layers 3-D solid | superlu_scaled         | worst |kappa rel err| 1.02e-02 | step5 +9.16e-03 | 13.0 s
+thin layers 3-D solid | dense_cholesky_scaled  | worst |kappa rel err| 5.24e-01 | step5 -5.24e-01 | 66.0 s
+thin layers plane stress | superlu                | worst |kappa rel err| 3.61e-05 | step5 -1.59e-05 | 9.4 s
+thin layers plane stress | superlu_scaled         | worst |kappa rel err| 3.20e-05 | step5 -8.24e-06 | 12.9 s
+thin layers plane stress | dense_cholesky_scaled  | worst |kappa rel err| 2.76e-03 | step5 -2.76e-03 | 71.7 s

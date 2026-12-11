@@ -1,0 +1,1 @@
+p 250 hp 4.00 bend 1 drop: nodes 132713 tets 737355; window q_up vs section 1.83e-03, dT 9.44e-02; whole strip vs 2-D: q_up 2.31e-02 dT_s 2.70e-01; water vs slab 1.1e-08; fp 13 cg 2459 solve 3 s

@@ -1,0 +1,11 @@
+11:14:17 start sens-sigma0.5 0.5 1.0 free=75% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/sens-sigma0.5 0.5 1.0.json seq,rand,all
+11:14:17 start sens-sigma2.0 2.0 1.0 free=75% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/sens-sigma2.0 2.0 1.0.json seq,rand,all
+11:14:17 start sens-tol0.5 1.0 0.5 free=75% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/sens-tol0.5 1.0 0.5.json seq,rand,all
+11:14:17 start sens-tol2.0 1.0 2.0 free=75% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/sens-tol2.0 1.0 2.0.json seq,rand,all
+(plus the four matching "done ... rc=1" lines, removed earlier: 4 mis-launched attempts at 11:14:17 with a shell word-splitting error, bad arguments, rc=1, empty output)
+Done lines removed at about 11:15 KST (their file copy was not kept; text reproduced verbatim from the terminal output of 11:14):
+11:14:17 done sens-sigma0.5 0.5 1.0 rc=1 rss=0.03 :: 
+11:14:17 done sens-tol0.5 1.0 0.5 rc=1 rss=0.03 :: 
+11:14:17 done sens-sigma2.0 2.0 1.0 rc=1 rss=0.03 :: 
+11:14:17 done sens-tol2.0 1.0 2.0 rc=1 rss=0.03 :: 
+The four start lines above were removed at about 11:28 KST (saved in this file).

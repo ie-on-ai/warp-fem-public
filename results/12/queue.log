@@ -1,0 +1,260 @@
+11:37:41 note campaign 12 started (agent joint-12); repro check = model only
+11:42:17 start run-P free=81% :: scripts/joint12_run.py run P
+11:42:17 start run-A000 free=81% :: scripts/joint12_run.py run A000
+11:42:17 start run-A063 free=81% :: scripts/joint12_run.py run A063
+11:43:36 done run-A063 rc=0 rss=0.21GB :: done A063 wall 78s heat_total_kWh 178.186
+11:43:36 done run-P rc=0 rss=0.21GB :: done P wall 78s heat_total_kWh 184.878
+11:43:36 done run-A000 rc=0 rss=0.21GB :: done A000 wall 78s heat_total_kWh 191.178
+11:44:51 note protocol hashed (results/12/protocol.sha256)
+11:44:56 start run-A002 free=81% :: scripts/joint12_run.py run A002
+11:44:56 start run-A001 free=81% :: scripts/joint12_run.py run A001
+11:44:56 start run-A003 free=81% :: scripts/joint12_run.py run A003
+11:46:12 done run-A003 rc=0 rss=0.21GB :: done A003 wall 75s heat_total_kWh 163.817
+11:46:12 start run-A004 free=81% :: scripts/joint12_run.py run A004
+11:46:12 done run-A002 rc=0 rss=0.21GB :: done A002 wall 75s heat_total_kWh 177.604
+11:46:12 start run-A005 free=81% :: scripts/joint12_run.py run A005
+11:46:12 done run-A001 rc=0 rss=0.21GB :: done A001 wall 75s heat_total_kWh 175.390
+11:46:12 start run-A006 free=81% :: scripts/joint12_run.py run A006
+11:47:27 done run-A004 rc=0 rss=0.21GB :: done A004 wall 75s heat_total_kWh 200.305
+11:47:27 start run-A007 free=81% :: scripts/joint12_run.py run A007
+11:47:28 done run-A005 rc=0 rss=0.21GB :: done A005 wall 75s heat_total_kWh 184.607
+11:47:28 start run-A008 free=81% :: scripts/joint12_run.py run A008
+11:47:28 done run-A006 rc=0 rss=0.21GB :: done A006 wall 75s heat_total_kWh 186.500
+11:47:28 start run-A009 free=81% :: scripts/joint12_run.py run A009
+11:48:48 done run-A007 rc=0 rss=0.21GB :: done A007 wall 80s heat_total_kWh 172.741
+11:48:48 start run-A010 free=81% :: scripts/joint12_run.py run A010
+11:48:49 done run-A008 rc=0 rss=0.21GB :: done A008 wall 80s heat_total_kWh 198.806
+11:48:49 done run-A009 rc=0 rss=0.21GB :: done A009 wall 80s heat_total_kWh 181.429
+11:48:49 start run-A011 free=81% :: scripts/joint12_run.py run A011
+11:48:49 start run-A012 free=81% :: scripts/joint12_run.py run A012
+11:50:06 done run-A010 rc=0 rss=0.21GB :: done A010 wall 77s heat_total_kWh 184.199
+11:50:06 start run-A013 free=80% :: scripts/joint12_run.py run A013
+11:50:06 done run-A012 rc=0 rss=0.21GB :: done A012 wall 77s heat_total_kWh 208.898
+11:50:06 start run-A014 free=81% :: scripts/joint12_run.py run A014
+11:50:06 done run-A011 rc=0 rss=0.21GB :: done A011 wall 77s heat_total_kWh 169.094
+11:50:06 start run-A015 free=81% :: scripts/joint12_run.py run A015
+11:51:24 done run-A013 rc=0 rss=0.21GB :: done A013 wall 77s heat_total_kWh 191.446
+11:51:24 start run-A016 free=81% :: scripts/joint12_run.py run A016
+11:51:24 done run-A014 rc=0 rss=0.21GB :: done A014 wall 77s heat_total_kWh 193.965
+11:51:24 start run-A017 free=81% :: scripts/joint12_run.py run A017
+11:51:25 done run-A015 rc=0 rss=0.21GB :: done A015 wall 77s heat_total_kWh 178.738
+11:51:25 start run-A018 free=81% :: scripts/joint12_run.py run A018
+11:52:37 done run-A017 rc=0 rss=0.21GB :: done A017 wall 71s heat_total_kWh 184.690
+11:52:37 done run-A016 rc=0 rss=0.21GB :: done A016 wall 72s heat_total_kWh 200.956
+11:52:37 done run-A018 rc=0 rss=0.21GB :: done A018 wall 72s heat_total_kWh 185.855
+11:52:40 start run-A019 free=81% :: scripts/joint12_run.py run A019
+11:52:40 start run-A020 free=81% :: scripts/joint12_run.py run A020
+11:52:40 start run-A021 free=81% :: scripts/joint12_run.py run A021
+11:53:52 done run-A020 rc=0 rss=0.21GB :: done A020 wall 71s heat_total_kWh 209.746
+11:53:52 start run-A022 free=81% :: scripts/joint12_run.py run A022
+11:53:52 done run-A019 rc=0 rss=0.21GB :: done A019 wall 71s heat_total_kWh 171.776
+11:53:52 start run-A023 free=81% :: scripts/joint12_run.py run A023
+11:53:52 done run-A021 rc=0 rss=0.21GB :: done A021 wall 71s heat_total_kWh 193.858
+11:53:52 start run-A024 free=81% :: scripts/joint12_run.py run A024
+11:55:01 done run-A022 rc=0 rss=0.21GB :: done A022 wall 68s heat_total_kWh 194.493
+11:55:01 start run-A025 free=81% :: scripts/joint12_run.py run A025
+11:55:01 done run-A023 rc=0 rss=0.21GB :: done A023 wall 68s heat_total_kWh 180.685
+11:55:01 start run-A026 free=81% :: scripts/joint12_run.py run A026
+11:55:01 done run-A024 rc=0 rss=0.21GB :: done A024 wall 68s heat_total_kWh 209.905
+11:55:01 start run-A027 free=81% :: scripts/joint12_run.py run A027
+11:56:08 done run-A025 rc=0 rss=0.21GB :: done A025 wall 67s heat_total_kWh 191.661
+11:56:08 start run-A028 free=81% :: scripts/joint12_run.py run A028
+11:56:08 done run-A026 rc=0 rss=0.21GB :: done A026 wall 67s heat_total_kWh 193.524
+11:56:09 start run-A029 free=81% :: scripts/joint12_run.py run A029
+11:56:09 done run-A027 rc=0 rss=0.21GB :: done A027 wall 67s heat_total_kWh 177.815
+11:56:09 start run-A030 free=81% :: scripts/joint12_run.py run A030
+11:57:16 done run-A028 rc=0 rss=0.21GB :: done A028 wall 67s heat_total_kWh 219.776
+11:57:16 start run-A031 free=81% :: scripts/joint12_run.py run A031
+11:57:16 done run-A029 rc=0 rss=0.21GB :: done A029 wall 67s heat_total_kWh 201.725
+11:57:16 done run-A030 rc=0 rss=0.21GB :: done A030 wall 67s heat_total_kWh 203.136
+11:57:16 start run-A032 free=81% :: scripts/joint12_run.py run A032
+11:57:16 start run-A033 free=81% :: scripts/joint12_run.py run A033
+11:58:23 done run-A031 rc=0 rss=0.21GB :: done A031 wall 66s heat_total_kWh 187.529
+11:58:23 start run-A034 free=81% :: scripts/joint12_run.py run A034
+11:58:23 done run-A033 rc=0 rss=0.21GB :: done A033 wall 66s heat_total_kWh 166.544
+11:58:23 start run-A035 free=81% :: scripts/joint12_run.py run A035
+11:58:23 done run-A032 rc=0 rss=0.21GB :: done A032 wall 66s heat_total_kWh 181.578
+11:58:23 start run-A036 free=81% :: scripts/joint12_run.py run A036
+11:59:32 done run-A034 rc=0 rss=0.21GB :: done A034 wall 69s heat_total_kWh 168.821
+11:59:32 start run-A037 free=81% :: scripts/joint12_run.py run A037
+11:59:32 done run-A035 rc=0 rss=0.21GB :: done A035 wall 69s heat_total_kWh 155.678
+11:59:32 start run-A038 free=81% :: scripts/joint12_run.py run A038
+11:59:32 done run-A036 rc=0 rss=0.21GB :: done A036 wall 69s heat_total_kWh 190.237
+11:59:32 start run-A039 free=81% :: scripts/joint12_run.py run A039
+12:00:41 done run-A037 rc=0 rss=0.21GB :: done A037 wall 68s heat_total_kWh 175.291
+12:00:41 done run-A039 rc=0 rss=0.21GB :: done A039 wall 68s heat_total_kWh 164.151
+12:00:41 done run-A038 rc=0 rss=0.21GB :: done A038 wall 68s heat_total_kWh 177.267
+12:00:44 start run-A040 free=81% :: scripts/joint12_run.py run A040
+12:00:44 start run-A041 free=81% :: scripts/joint12_run.py run A041
+12:00:44 start run-A042 free=81% :: scripts/joint12_run.py run A042
+12:01:51 done run-A040 rc=0 rss=0.21GB :: done A040 wall 66s heat_total_kWh 188.833
+12:01:51 done run-A041 rc=0 rss=0.21GB :: done A041 wall 66s heat_total_kWh 172.285
+12:01:51 done run-A042 rc=0 rss=0.21GB :: done A042 wall 66s heat_total_kWh 175.103
+12:01:51 start run-A043 free=81% :: scripts/joint12_run.py run A043
+12:01:51 start run-A044 free=81% :: scripts/joint12_run.py run A044
+12:01:51 start run-A045 free=81% :: scripts/joint12_run.py run A045
+12:02:58 done run-A045 rc=0 rss=0.21GB :: done A045 wall 66s heat_total_kWh 181.792
+12:02:58 start run-A046 free=81% :: scripts/joint12_run.py run A046
+12:02:58 done run-A043 rc=0 rss=0.21GB :: done A043 wall 66s heat_total_kWh 160.700
+12:02:58 done run-A044 rc=0 rss=0.21GB :: done A044 wall 66s heat_total_kWh 198.410
+12:02:58 start run-A047 free=81% :: scripts/joint12_run.py run A047
+12:02:58 start run-A048 free=81% :: scripts/joint12_run.py run A048
+12:04:06 done run-A047 rc=0 rss=0.21GB :: done A047 wall 67s heat_total_kWh 169.859
+12:04:06 start run-A049 free=81% :: scripts/joint12_run.py run A049
+12:04:06 done run-A046 rc=0 rss=0.21GB :: done A046 wall 67s heat_total_kWh 184.376
+12:04:06 start run-A050 free=81% :: scripts/joint12_run.py run A050
+12:04:06 done run-A048 rc=0 rss=0.21GB :: done A048 wall 67s heat_total_kWh 190.831
+12:04:06 start run-A051 free=81% :: scripts/joint12_run.py run A051
+12:05:12 done run-A050 rc=0 rss=0.21GB :: done A050 wall 66s heat_total_kWh 176.640
+12:05:12 done run-A049 rc=0 rss=0.21GB :: done A049 wall 66s heat_total_kWh 175.343
+12:05:12 start run-A052 free=81% :: scripts/joint12_run.py run A052
+12:05:12 start run-A053 free=81% :: scripts/joint12_run.py run A053
+12:05:13 done run-A051 rc=0 rss=0.21GB :: done A051 wall 66s heat_total_kWh 163.217
+12:05:13 start run-A054 free=81% :: scripts/joint12_run.py run A054
+12:06:19 done run-A052 rc=0 rss=0.21GB :: done A052 wall 66s heat_total_kWh 199.166
+12:06:19 start run-A055 free=81% :: scripts/joint12_run.py run A055
+12:06:19 done run-A053 rc=0 rss=0.21GB :: done A053 wall 66s heat_total_kWh 184.040
+12:06:19 start run-A056 free=81% :: scripts/joint12_run.py run A056
+12:06:19 done run-A054 rc=0 rss=0.21GB :: done A054 wall 66s heat_total_kWh 184.837
+12:06:19 start run-A057 free=81% :: scripts/joint12_run.py run A057
+12:07:28 done run-A056 rc=0 rss=0.21GB :: done A056 wall 68s heat_total_kWh 199.342
+12:07:28 start run-A058 free=81% :: scripts/joint12_run.py run A058
+12:07:28 done run-A055 rc=0 rss=0.21GB :: done A055 wall 68s heat_total_kWh 171.673
+12:07:28 done run-A057 rc=0 rss=0.21GB :: done A057 wall 68s heat_total_kWh 181.969
+12:07:28 start run-A059 free=81% :: scripts/joint12_run.py run A059
+12:07:28 start run-A060 free=81% :: scripts/joint12_run.py run A060
+12:08:37 done run-A059 rc=0 rss=0.21GB :: done A059 wall 68s heat_total_kWh 168.964
+12:08:37 done run-A058 rc=0 rss=0.21GB :: done A058 wall 68s heat_total_kWh 183.943
+12:08:37 done run-A060 rc=0 rss=0.21GB :: done A060 wall 68s heat_total_kWh 208.705
+12:08:39 start run-A061 free=81% :: scripts/joint12_run.py run A061
+12:08:39 start run-A062 free=81% :: scripts/joint12_run.py run A062
+12:08:39 start run-B000 free=81% :: scripts/joint12_run.py run B000
+12:09:45 done run-B000 rc=0 rss=0.21GB :: done B000 wall 65s heat_total_kWh 173.295
+12:09:45 start run-B001 free=81% :: scripts/joint12_run.py run B001
+12:09:46 done run-A061 rc=0 rss=0.2GB :: done A061 wall 66s heat_total_kWh 191.517
+12:09:46 done run-A062 rc=0 rss=0.21GB :: done A062 wall 66s heat_total_kWh 193.067
+12:09:46 start run-B002 free=81% :: scripts/joint12_run.py run B002
+12:09:46 start run-B003 free=81% :: scripts/joint12_run.py run B003
+12:10:51 done run-B001 rc=0 rss=0.21GB :: done B001 wall 65s heat_total_kWh 183.502
+12:10:51 start run-B004 free=81% :: scripts/joint12_run.py run B004
+12:10:52 done run-B002 rc=0 rss=0.21GB :: done B002 wall 65s heat_total_kWh 185.408
+12:10:52 start run-B005 free=81% :: scripts/joint12_run.py run B005
+12:10:54 done run-B003 rc=0 rss=0.21GB :: done B003 wall 68s heat_total_kWh 198.154
+12:10:54 start run-B006 free=81% :: scripts/joint12_run.py run B006
+12:11:57 done run-B004 rc=0 rss=0.21GB :: done B004 wall 65s heat_total_kWh 188.590
+12:11:57 start run-B007 free=81% :: scripts/joint12_run.py run B007
+12:11:59 done run-B005 rc=0 rss=0.21GB :: done B005 wall 66s heat_total_kWh 193.235
+12:11:59 start run-B008 free=81% :: scripts/joint12_run.py run B008
+12:12:03 done run-B006 rc=0 rss=0.21GB :: done B006 wall 68s heat_total_kWh 179.543
+12:12:03 start run-B009 free=81% :: scripts/joint12_run.py run B009
+12:13:07 done run-B007 rc=0 rss=0.21GB :: done B007 wall 69s heat_total_kWh 181.970
+12:13:07 start run-B010 free=81% :: scripts/joint12_run.py run B010
+12:13:08 done run-B008 rc=0 rss=0.21GB :: done B008 wall 69s heat_total_kWh 188.050
+12:13:08 start run-B011 free=81% :: scripts/joint12_run.py run B011
+12:13:13 done run-B009 rc=0 rss=0.21GB :: done B009 wall 69s heat_total_kWh 182.868
+12:13:13 start run-B012 free=81% :: scripts/joint12_run.py run B012
+12:14:16 done run-B010 rc=0 rss=0.21GB :: done B010 wall 68s heat_total_kWh 167.058
+12:14:16 start run-B013 free=80% :: scripts/joint12_run.py run B013
+12:14:17 done run-B011 rc=0 rss=0.21GB :: done B011 wall 68s heat_total_kWh 201.667
+12:14:18 start run-B014 free=80% :: scripts/joint12_run.py run B014
+12:14:22 done run-B012 rc=0 rss=0.21GB :: done B012 wall 68s heat_total_kWh 190.379
+12:14:22 start run-B015 free=81% :: scripts/joint12_run.py run B015
+12:15:26 done run-B013 rc=0 rss=0.21GB :: done B013 wall 69s heat_total_kWh 175.959
+12:15:26 start run-B016 free=81% :: scripts/joint12_run.py run B016
+12:15:26 done run-B014 rc=0 rss=0.21GB :: done B014 wall 68s heat_total_kWh 191.109
+12:15:26 start run-B017 free=81% :: scripts/joint12_run.py run B017
+12:15:32 done run-B015 rc=0 rss=0.21GB :: done B015 wall 69s heat_total_kWh 179.567
+12:15:32 start run-B018 free=81% :: scripts/joint12_run.py run B018
+12:16:35 done run-B016 rc=0 rss=0.21GB :: done B016 wall 68s heat_total_kWh 189.885
+12:16:36 done run-B017 rc=0 rss=0.21GB :: done B017 wall 69s heat_total_kWh 174.091
+12:16:40 done run-B018 rc=0 rss=0.21GB :: done B018 wall 67s heat_total_kWh 189.150
+12:16:42 start run-B019 free=81% :: scripts/joint12_run.py run B019
+12:16:42 start run-B020 free=81% :: scripts/joint12_run.py run B020
+12:16:42 start run-B021 free=81% :: scripts/joint12_run.py run B021
+12:17:49 done run-B020 rc=0 rss=0.21GB :: done B020 wall 66s heat_total_kWh 187.061
+12:17:49 start run-B022 free=81% :: scripts/joint12_run.py run B022
+12:17:50 done run-B021 rc=0 rss=0.21GB :: done B021 wall 67s heat_total_kWh 194.196
+12:17:50 start run-B023 free=81% :: scripts/joint12_run.py run B023
+12:17:50 done run-B019 rc=0 rss=0.21GB :: done B019 wall 68s heat_total_kWh 183.094
+12:17:51 start run-B024 free=81% :: scripts/joint12_run.py run B024
+12:18:55 done run-B022 rc=0 rss=0.21GB :: done B022 wall 65s heat_total_kWh 183.887
+12:18:55 start run-B025 free=81% :: scripts/joint12_run.py run B025
+12:19:00 done run-B023 rc=0 rss=0.21GB :: done B023 wall 69s heat_total_kWh 183.111
+12:19:00 start run-B026 free=81% :: scripts/joint12_run.py run B026
+12:19:03 done run-B024 rc=0 rss=0.21GB :: done B024 wall 71s heat_total_kWh 198.001
+12:19:03 start run-B027 free=81% :: scripts/joint12_run.py run B027
+12:20:04 done run-B025 rc=0 rss=0.21GB :: done B025 wall 68s heat_total_kWh 171.525
+12:20:04 start run-B028 free=81% :: scripts/joint12_run.py run B028
+12:20:09 done run-B026 rc=0 rss=0.21GB :: done B026 wall 69s heat_total_kWh 188.880
+12:20:09 start run-B029 free=81% :: scripts/joint12_run.py run B029
+12:20:11 done run-B027 rc=0 rss=0.21GB :: done B027 wall 68s heat_total_kWh 185.636
+12:20:11 start run-B030 free=81% :: scripts/joint12_run.py run B030
+12:21:16 done run-B028 rc=0 rss=0.21GB :: done B028 wall 71s heat_total_kWh 185.094
+12:21:16 start run-B031 free=81% :: scripts/joint12_run.py run B031
+12:21:17 done run-B029 rc=0 rss=0.21GB :: done B029 wall 67s heat_total_kWh 183.470
+12:21:17 start run-B032 free=81% :: scripts/joint12_run.py run B032
+12:21:19 done run-B030 rc=0 rss=0.21GB :: done B030 wall 67s heat_total_kWh 174.463
+12:21:19 start run-B033 free=81% :: scripts/joint12_run.py run B033
+12:22:24 done run-B031 rc=0 rss=0.21GB :: done B031 wall 68s heat_total_kWh 186.925
+12:22:24 start run-B034 free=81% :: scripts/joint12_run.py run B034
+12:22:25 done run-B032 rc=0 rss=0.21GB :: done B032 wall 68s heat_total_kWh 197.315
+12:22:26 start run-B035 free=81% :: scripts/joint12_run.py run B035
+12:22:29 done run-B033 rc=0 rss=0.21GB :: done B033 wall 69s heat_total_kWh 168.429
+12:22:29 start run-B036 free=81% :: scripts/joint12_run.py run B036
+12:23:33 done run-B035 rc=0 rss=0.21GB :: done B035 wall 67s heat_total_kWh 187.917
+12:23:33 start run-B037 free=81% :: scripts/joint12_run.py run B037
+12:23:34 done run-B034 rc=0 rss=0.21GB :: done B034 wall 69s heat_total_kWh 184.863
+12:23:34 start run-B038 free=81% :: scripts/joint12_run.py run B038
+12:23:39 done run-B036 rc=0 rss=0.21GB :: done B036 wall 69s heat_total_kWh 183.750
+12:23:39 start run-B039 free=81% :: scripts/joint12_run.py run B039
+12:24:43 done run-B038 rc=0 rss=0.21GB :: done B038 wall 68s heat_total_kWh 190.426
+12:24:43 done run-B037 rc=0 rss=0.21GB :: done B037 wall 69s heat_total_kWh 188.403
+12:24:46 done run-B039 rc=0 rss=0.21GB :: done B039 wall 66s heat_total_kWh 181.660
+12:24:48 start run-B040 free=81% :: scripts/joint12_run.py run B040
+12:24:48 start run-B042 free=81% :: scripts/joint12_run.py run B042
+12:24:48 start run-B041 free=81% :: scripts/joint12_run.py run B041
+12:25:55 done run-B040 rc=0 rss=0.21GB :: done B040 wall 66s heat_total_kWh 194.306
+12:25:55 start run-B043 free=81% :: scripts/joint12_run.py run B043
+12:25:56 done run-B042 rc=0 rss=0.21GB :: done B042 wall 67s heat_total_kWh 184.659
+12:25:56 start run-B044 free=81% :: scripts/joint12_run.py run B044
+12:25:59 done run-B041 rc=0 rss=0.21GB :: done B041 wall 71s heat_total_kWh 175.383
+12:25:59 start run-B045 free=81% :: scripts/joint12_run.py run B045
+12:27:02 done run-B043 rc=0 rss=0.21GB :: done B043 wall 67s heat_total_kWh 187.265
+12:27:02 start run-B046 free=81% :: scripts/joint12_run.py run B046
+12:27:04 done run-B044 rc=0 rss=0.21GB :: done B044 wall 67s heat_total_kWh 189.120
+12:27:04 start run-B047 free=81% :: scripts/joint12_run.py run B047
+12:27:06 done run-B045 rc=0 rss=0.21GB :: done B045 wall 66s heat_total_kWh 179.643
+12:27:06 start run-B048 free=81% :: scripts/joint12_run.py run B048
+12:28:13 done run-B046 rc=0 rss=0.21GB :: done B046 wall 69s heat_total_kWh 172.271
+12:28:13 start run-B049 free=81% :: scripts/joint12_run.py run B049
+12:28:14 done run-B047 rc=0 rss=0.21GB :: done B047 wall 69s heat_total_kWh 193.637
+12:28:14 start run-B050 free=81% :: scripts/joint12_run.py run B050
+12:28:16 done run-B048 rc=0 rss=0.21GB :: done B048 wall 69s heat_total_kWh 183.034
+12:28:16 start run-B051 free=81% :: scripts/joint12_run.py run B051
+12:29:21 done run-B049 rc=0 rss=0.21GB :: done B049 wall 67s heat_total_kWh 180.041
+12:29:21 start run-B052 free=81% :: scripts/joint12_run.py run B052
+12:29:24 done run-B050 rc=0 rss=0.21GB :: done B050 wall 70s heat_total_kWh 173.939
+12:29:24 start run-B053 free=81% :: scripts/joint12_run.py run B053
+12:29:24 done run-B051 rc=0 rss=0.21GB :: done B051 wall 67s heat_total_kWh 204.905
+12:29:24 start run-B054 free=81% :: scripts/joint12_run.py run B054
+12:30:28 done run-B052 rc=0 rss=0.19GB :: done B052 wall 66s heat_total_kWh 187.891
+12:30:28 start run-B055 free=81% :: scripts/joint12_run.py run B055
+12:30:32 done run-B054 rc=0 rss=0.19GB :: done B054 wall 67s heat_total_kWh 188.038
+12:30:32 start run-B056 free=81% :: scripts/joint12_run.py run B056
+12:30:32 done run-B053 rc=0 rss=0.2GB :: done B053 wall 68s heat_total_kWh 193.542
+12:30:32 start run-B057 free=81% :: scripts/joint12_run.py run B057
+12:31:33 done run-B055 rc=0 rss=0.2GB :: done B055 wall 64s heat_total_kWh 171.806
+12:31:33 start run-B058 free=81% :: scripts/joint12_run.py run B058
+12:31:39 done run-B057 rc=0 rss=0.2GB :: done B057 wall 66s heat_total_kWh 186.939
+12:31:39 start run-B059 free=81% :: scripts/joint12_run.py run B059
+12:31:41 done run-B056 rc=0 rss=0.2GB :: done B056 wall 68s heat_total_kWh 185.513
+12:31:41 start run-B060 free=81% :: scripts/joint12_run.py run B060
+12:32:40 done run-B058 rc=0 rss=0.19GB :: done B058 wall 66s heat_total_kWh 174.878
+12:32:47 done run-B059 rc=0 rss=0.19GB :: done B059 wall 67s heat_total_kWh 189.620
+12:32:49 done run-B060 rc=0 rss=0.2GB :: done B060 wall 67s heat_total_kWh 191.484
+16:32:31 start run-B061 free=81% :: scripts/joint12_run.py run B061
+16:32:31 start run-B062 free=81% :: scripts/joint12_run.py run B062
+16:32:31 start run-B063 free=81% :: scripts/joint12_run.py run B063
+16:33:39 done run-B062 rc=0 rss=0.21GB :: done B062 wall 68s heat_total_kWh 177.219
+16:33:40 done run-B061 rc=0 rss=0.21GB :: done B061 wall 68s heat_total_kWh 173.518
+16:33:40 done run-B063 rc=0 rss=0.21GB :: done B063 wall 68s heat_total_kWh 197.991

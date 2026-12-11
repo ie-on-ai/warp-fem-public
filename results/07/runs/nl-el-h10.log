@@ -1,0 +1,16 @@
+nl-el-h10: mode=el h=10.0 linear=False alpha=1.0 imp=0.001 ndof=11532 free=9804 cells=756 gp_inside=25404
+  pi_hot    T= 120.0  W -0.2451 mm (edge -0.2446, rim -0.2451..-0.2442)  K1 -0.02157 K2 -0.02152 1/m  ratio 0.998  neg 0  eig ['5.12e-05', '5.12e-05', '1.66e-04']
+  step1     T=  25.0  W +0.1587 mm (edge +0.1582, rim +0.1577..+0.1587)  K1 +0.01403 K2 +0.01398 1/m  ratio 0.996  neg 0  eig ['5.11e-05', '5.11e-05', '1.59e-04']
+    support chuck     : W +0.0549 mm (edge +0.0546)  K1 +0.00315 K2 +0.00314  neg 0  its 70  (12.5 s)
+    support pins      : W +0.1289 mm (edge +0.0704)  K1 +0.00458 K2 +0.00453  neg 0  its 56  (9.3 s)
+    support chuck_flip: W +0.0536 mm (edge +0.0533)  K1 +0.00038 K2 +0.00038  neg 0  its 87  (14.7 s)
+  mould_hot T= 125.0  W -0.2650 mm (edge -0.2645, rim -0.2650..-0.2641)  K1 -0.02329 K2 -0.02324 1/m  ratio 0.998  neg 0  eig ['5.13e-05', '5.13e-05', '1.68e-04']
+  step2     T=  25.0  W +1.3354 mm (edge +1.3331, rim +1.3303..+1.3354)  K1 +0.10467 K2 +0.10457 1/m  ratio 0.999  neg 0  eig ['1.24e-04', '1.24e-04', '4.00e-04']
+    support chuck     : W +1.2996 mm (edge +1.2987)  K1 +0.10151 K2 +0.10151  neg 0  its 57  (10.9 s)
+    support pins      : W +1.3589 mm (edge +1.3053)  K1 +0.10203 K2 +0.10193  neg 0  its 56  (10.9 s)
+    support chuck_flip: W +1.2807 mm (edge +1.2785)  K1 +0.09550 K2 +0.09541  neg 0  its 49  (9.0 s)
+  step3     T=  25.0  W +0.9472 mm (edge +0.9458, rim +0.9443..+0.9472)  K1 +0.07701 K2 +0.07693 1/m  ratio 0.999  neg 0  eig ['8.66e-05', '8.66e-05', '3.50e-04']
+    support chuck     : W +0.8982 mm (edge +0.8971)  K1 +0.07237 K2 +0.07236  neg 0  its 58  (12.7 s)
+    support pins      : W +0.9631 mm (edge +0.9063)  K1 +0.07311 K2 +0.07303  neg 0  its 56  (10.1 s)
+    support chuck_flip: W +0.8715 mm (edge +0.8702)  K1 +0.06474 K2 +0.06466  neg 0  its 56  (10.3 s)
+nl-el-h10 done (217 s): step1: W=+0.1587 step2: W=+1.3354 step3: W=+0.9472

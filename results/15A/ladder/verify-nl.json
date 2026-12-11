@@ -1,0 +1,50 @@
+{
+ "step": "nl",
+ "not_blind": true,
+ "checks": [
+  {
+   "name": "nonlinear plate step1 vs stored nl-ve-h7.5",
+   "got": 0.127950667136146,
+   "ref": 0.127950667136146,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "nonlinear plate step2 vs stored nl-ve-h7.5",
+   "got": 1.1922597340726289,
+   "ref": 1.1922597340726289,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "nonlinear plate step3 vs stored nl-ve-h7.5",
+   "got": 0.8507081926747196,
+   "ref": 0.8507081926747196,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  }
+ ],
+ "runs": {
+  "nl-nominal": {
+   "h": 7.5,
+   "ncool": 60,
+   "s": 230.66088891599793,
+   "steps": {
+    "step1": {
+     "W": 0.127950667136146
+    },
+    "step2": {
+     "W": 1.1922597340726289
+    },
+    "step3": {
+     "W": 0.8507081926747196
+    }
+   }
+  }
+ },
+ "all_pass": true,
+ "wall_s": 230.68495795805939
+}

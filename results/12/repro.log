@@ -1,0 +1,7 @@
+repro primary    Tret  max|diff| 0.000e+00  (n=15174, wall 82s)
+repro primary    Q     max|diff| 0.000e+00  (n=15174, wall 82s)
+repro Rp-hi      Tret  max|diff| 0.000e+00  (n=15174, wall 71s)
+repro Rp-hi      Q     max|diff| 0.000e+00  (n=15174, wall 71s)
+repro fscale-lo  Tret  max|diff| 0.000e+00  (n=15174, wall 73s)
+repro fscale-lo  Q     max|diff| 0.000e+00  (n=15174, wall 73s)
+done repro worst 0.000e+00 (<= 1e-9)

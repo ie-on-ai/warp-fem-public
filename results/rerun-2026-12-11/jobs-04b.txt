@@ -1,0 +1,2 @@
+04|P-h17.678|7|4|c04b|-|.venv/bin/python scripts/hu_run.py forward P 17.678 results-rerun/04/runs/P-h17.678.json nzg=1 degree=2 thin_et=1
+04|mem-P-h17.678|7|4|c04b|-|.venv/bin/python scripts/hu_run.py forward P 17.678 results-rerun/04/runs/mem-P-h17.678.json nzg=1 degree=2 thin_et=1

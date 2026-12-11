@@ -1,0 +1,17 @@
+05|chen-export-render|3|4|cr|-|.venv/bin/python scripts/rerun_chen_export_render.py P-ve-n16
+07|chen-nl-export-render|3|4|cr|-|.venv/bin/python scripts/rerun_chen_nl_export_render.py nl-ve-h7.5
+03|render-cheng-still|9|4|cr|-|/opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_cheng.py -- still {out}/viz/cheng-still.png
+03|render-cheng-frames|9|4|cr|render-cheng-still|/opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_cheng.py -- frames {out}/viz/cheng-frames
+03|encode-cheng|1|4|cr|render-cheng-frames|/opt/local/bin/ffmpeg -y -loglevel error -framerate 30 -i {out}/viz/cheng-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 {out}/viz/cheng-process.mp4
+03|render-cheng-large-still|9|4|cr|-|/opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_cheng_large.py -- still {out}/viz/cheng-large-still.png
+03|render-cheng-large-frames|9|4|cr|render-cheng-large-still|/opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_cheng_large.py -- frames {out}/viz/cheng-large-frames
+03|encode-cheng-large|1|4|cr|render-cheng-large-frames|/opt/local/bin/ffmpeg -y -loglevel error -framerate 30 -i {out}/viz/cheng-large-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 {out}/viz/cheng-large-process.mp4
+05|render-chen-still|9|4|cr|chen-export-render|CHEN_FIELD=results-rerun/05/viz/chen-field.npz /opt/homebrew/bin/blender -b -P scripts/render_blender_chen.py -- still {out}/viz/chen-still.png
+05|render-chen-frames|9|4|cr|render-chen-still|CHEN_FIELD=results-rerun/05/viz/chen-field.npz /opt/homebrew/bin/blender -b -P scripts/render_blender_chen.py -- frames {out}/viz/chen-frames
+05|encode-chen|1|4|cr|render-chen-frames|/opt/local/bin/ffmpeg -y -loglevel error -framerate 30 -i {out}/viz/chen-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 {out}/viz/chen-process.mp4
+07|render-chen-nl-still|9|4|cr|chen-nl-export-render|CHEN_FIELD=results-rerun/07/viz/chen-nl-field.npz CHEN_TITLE="12인치 다중 다이 FOWLP 웨이퍼: 공정 단계별 휨 (기하 비선형 판)" CHEN_SUB="입력: Chen 외 2022 (CC BY 4.0) · 점탄성 EMC·PI, 기하 비선형 판, 자유 지지 · 앞쪽 1/4은 몰드를 빼고 그림" /opt/homebrew/bin/blender -b -P scripts/render_blender_chen.py -- still {out}/viz/chen-nl-still.png
+07|render-chen-nl-frames|9|4|cr|render-chen-nl-still|CHEN_FIELD=results-rerun/07/viz/chen-nl-field.npz CHEN_TITLE="12인치 다중 다이 FOWLP 웨이퍼: 공정 단계별 휨 (기하 비선형 판)" CHEN_SUB="입력: Chen 외 2022 (CC BY 4.0) · 점탄성 EMC·PI, 기하 비선형 판, 자유 지지 · 앞쪽 1/4은 몰드를 빼고 그림" /opt/homebrew/bin/blender -b -P scripts/render_blender_chen.py -- frames {out}/viz/chen-nl-frames
+07|encode-chen-nl|1|4|cr|render-chen-nl-frames|/opt/local/bin/ffmpeg -y -loglevel error -framerate 30 -i {out}/viz/chen-nl-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 {out}/viz/chen-nl-process.mp4
+06|render-hu-nl-still|9|4|cr|-|/opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_hu_nl.py -- still {out}/viz/hu-nl-still.png
+06|render-hu-nl-frames|9|4|cr|render-hu-nl-still|/opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_hu_nl.py -- frames {out}/viz/hu-nl-frames
+06|encode-hu-nl|1|4|cr|render-hu-nl-frames|/opt/local/bin/ffmpeg -y -loglevel error -framerate 24 -i {out}/viz/hu-nl-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 {out}/viz/hu-nl-process.mp4

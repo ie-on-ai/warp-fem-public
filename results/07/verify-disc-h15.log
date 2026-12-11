@@ -1,0 +1,14 @@
+published: {"Kbar_ritz_47": 0.73966, "ebar_ritz_48": 1.47941, "Kbar_freund_49": 0.88388, "ebar_freund_50": 1.38107}
+  h=15.0 ebar=0.0276 Kbar_centre 0.0271 Kbar_mean 0.0271 neg 0
+  h=15.0 ebar=0.2762 Kbar_centre 0.2450 Kbar_mean 0.2533 neg 0
+  h=15.0 ebar=0.5524 Kbar_centre 0.4035 Kbar_mean 0.4459 neg 0
+  h=15.0 ebar=0.8286 Kbar_centre 0.4979 Kbar_mean 0.5905 neg 0
+  h=15.0 ebar=1.1049 Kbar_centre 0.5563 Kbar_mean 0.7054 neg 0
+  h=15.0 ebar=1.2430 Kbar_centre 0.5769 Kbar_mean 0.7552 neg 0
+  h=15.0 ebar=1.3811 Kbar_centre 0.5936 Kbar_mean 0.8011 neg 0
+  h=15.0 ebar=1.5192 Kbar_centre 0.6070 Kbar_mean 0.8437 neg 2
+  -> bifurcation: {"e_cr": 0.00407, "ebar_cr": 1.47401, "Kbar_cr_centre": 0.60291, "Kbar_cr_mean": 0.83009, "K_over_KStoney_centre": 0.41749}
+  Kbar_cr_centre / Kbar_freund_49 = 0.6821
+  ebar_cr / ebar_freund_50 = 1.0673
+  Kbar_cr_centre / Kbar_ritz_47 = 0.8151
+  ebar_cr / ebar_ritz_48 = 0.9963

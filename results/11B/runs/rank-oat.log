@@ -1,0 +1,30 @@
+primary        q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1201
+Rtop-lo        q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1250
+Rtop-hi        q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1141
+Rbot-lo        q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1203
+T_below-lo     q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1226
+T_below-hi     q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1177
+T_air-lo       q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1194
+T_air-hi       q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1210
+Rp-lo          q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1186
+Rp-hi          q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1234
+d_o-lo         q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1211
+zc_clear-hi    q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1197
+lam_conc-lo    q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1200
+lam_conc-hi    q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1202
+lam_cushion-lo q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1198
+lam_cushion-hi q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1205
+th_cushion-hi  q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1192
+lam_aer-lo     q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1207
+lam_aer-hi     q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1193
+th_aer-hi      q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1196
+th_mortar-hi   q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1166
+lam_mortar-lo  q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1240
+lam_mortar-hi  q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1164
+th_conc-hi     q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1200
+A_c-lo         q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1201
+A_c-hi         q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1201
+drop200-lo     q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.1263
+drop200-hi     q_up order 100-150-200-250 dT_s order 100-150-200-250 gap 0.0923
+oat: distinct q_up orders 1, dT_s orders 1
+done oat 8s

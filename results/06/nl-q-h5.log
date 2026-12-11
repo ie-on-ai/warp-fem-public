@@ -1,0 +1,18 @@
+hu_nl_run path h=5.0 full=False linear=False imp=0 alpha=1 nu=paper whole=0 cu230=0: 4260 elements, 52704 dofs, cell <= 5.2 mm
+  a_rel   T= 230.0  L      -35.3  S      -48.1  D      -83.4 um  K1 -0.00078 K2 -0.00078 1/m  w/h 0.07  neg None  eig []  (30 s)
+  step1   T=  25.0  L      -90.7  S     -123.5  D     -214.4 um  K1 -0.00201 K2 -0.00201 1/m  w/h 0.19  neg None  eig []  (41 s)
+  b_cure  T= 230.0  L      -35.3  S      -48.1  D      -83.4 um  K1 -0.00078 K2 -0.00078 1/m  w/h 0.07  neg None  eig []  (42 s)
+  step2   T=  25.0  L     +878.7  S    +1239.1  D    +2241.2 um  K1 +0.01665 K2 +0.01799 1/m  w/h 1.96  neg None  eig []  (103 s)
+  c_cure  T= 230.0  L    -1304.5  S    -1956.9  D    -3309.8 um  K1 -0.02838 K2 +0.04462 1/m  w/h 2.90  neg None  eig []  (115 s)
+  step3   T=  25.0  L     +747.2  S    +3125.2  D    +4485.1 um  K1 +0.00440 K2 +0.05548 1/m  w/h 3.92  neg None  eig []  (235 s)
+  d_cure  T= 230.0  L    -1229.4  S    -2509.1  D    -3858.7 um  K1 -0.02478 K2 +0.05213 1/m  w/h 3.38  neg None  eig []  (240 s)
+  step4   T=  25.0  L     +368.1  S    +5356.0  D    +6714.3 um  K1 -0.00553 K2 +0.09565 1/m  w/h 5.88  neg None  eig []  (422 s)
+  e_cure  T= 230.0  L    -1057.9  S    -3031.5  D    -4259.9 um  K1 -0.01981 K2 +0.05143 1/m  w/h 3.73  neg None  eig []  (691 s)
+  step5   T=  25.0  L     +189.5  S    +7447.0  D    +8962.7 um  K1 -0.00782 K2 +0.13249 1/m  w/h 7.84  neg None  eig []  (764 s)
+    support flat-up  : L   +1847.6 S   +1270.8 D   +4139.9 um  ptp 4140.6  neg 0  its 137  (212.6 s)
+      snap-through (flat-down) at g = 0.2453 -> 0.2469: D +4870.8 -> +4728.4 um (lambda_min before +3.02e-07)
+    support flat-down: L   +2033.2 S   +2034.0 D   +2100.1 um  ptp 2100.1  neg 0  its 133  (1295.6 s)
+    support pins-up  : L    -397.5 S  +13936.8 D  +21356.4 um  ptp 21774.3  neg 0  its 76  (76.8 s)
+      snap-through (pins-down) at g = 0.2453 -> 0.2469: D +4790.1 -> +4673.2 um (lambda_min before +1.27e-07)
+    support pins-down: L   +2746.6 S   +1524.9 D    +408.2 um  ptp 2746.6  neg 0  its 122  (906.9 s)
+done in 5176 s; assemble 1217 s, factor 3820 s, 3438 Newton iterations

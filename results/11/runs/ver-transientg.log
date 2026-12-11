@@ -1,0 +1,6 @@
+transient dt 10.0 err 0.0051971626955593115
+transient dt 5.0 err 0.002700585832573262
+transient dt 2.5 err 0.0013542185065684152
+transient dt 1.25 err 0.0006516733445232639
+transient dt 0.625 err 0.0002932419916070129
+done transient {'check': 'transient', 'energy_residual_max': 3.691710739189835e-10, 'energy_note': 'max over steps of |stored + surface losses - heat from water| / heat from water, all columns', 'seconds': 12.819171905517578}

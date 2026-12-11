@@ -1,0 +1,84 @@
+== P-el-n16 (dofs 68013, 35.26 s, 1.94691072 GB): does not reproduce
+  step1: W=+0.1600 mm (edge +0.1600) meas 0.160 ratio 1.000 agree=True w/t=0.20
+  step2: W=+1.7596 mm (edge +1.7587) meas 0.887 ratio 1.984 agree=False w/t=1.36
+  step3: W=+1.1587 mm (edge +1.1582) meas 0.620 ratio 1.869 agree=False w/t=1.11
+== P-ve-n16 (dofs 68013, 580.27 s, 4.03595264 GB): does not reproduce
+  step1: W=+0.1284 mm (edge +0.1284) meas 0.160 ratio 0.803 agree=True w/t=0.16
+  step2: W=+1.4927 mm (edge +1.4920) meas 0.887 ratio 1.683 agree=False w/t=1.15
+  step3: W=+1.0058 mm (edge +1.0054) meas 0.620 ratio 1.622 agree=False w/t=0.96
+== patch ratios (homog/resolved, central package), finest patch-h1.0: {'step1/centre_pkg': 1.0, 'step2/centre_pkg': 0.9533, 'step3/centre_pkg': 0.9524}
+  VE patch (h = 3): {'step1/centre_pkg': 1.0, 'step2/centre_pkg': 0.9277, 'step3/centre_pkg': 0.9366}
+  W_hc el (patch-h1.0): {'step1': 0.16, 'step2': 1.8457, 'step3': 1.2167}
+  W_hc ve (patch-ve-h3): {'step1': 0.1284, 'step2': 1.6091, 'step3': 1.0739}
+  replica R-pi-r16-el step1: W=+0.1749 paper 0.175 ratio 1.000
+  replica R-pi-r16ox-el step1: W=+0.1328 paper 0.175 ratio 0.759
+  replica R-pi-r12ox-el step1: W=+0.0885 paper 0.175 ratio 0.505
+  replica R-mould-r16-el step2: W=+1.9615 paper 2.247 ratio 0.873
+  replica R-pi-r16-ve step1: W=+0.1404 paper 0.172 ratio 0.817
+  replica R-pi-r16ox-ve step1: W=+0.0983 paper 0.172 ratio 0.572
+  replica R-pi-r12ox-ve step1: W=+0.0627 paper 0.172 ratio 0.365
+  replica R-mould-r16-ve step2: W=+1.6842 paper 1.473 ratio 1.143
+  replica R-mould-r16-ve step3: W=+1.1469 paper 1.022 ratio 1.122
+== mesh el:
+  n=8 dofs=16713 step1=+0.15998 step2=+1.75909 step3=+1.15850 rss=0.503693312 wall=21.45
+  n=12 dofs=38043 step1=+0.15998 step2=+1.75929 step3=+1.15857 rss=1.089978368 wall=37.54
+  n=16 dofs=68013 step1=+0.15998 step2=+1.75959 step3=+1.15872 rss=1.94691072 wall=35.26
+  n=24 dofs=148635 step1=+0.15998 step2=+1.76006 step3=+1.15897 rss=4.58563584 wall=162.72
+  n=32 dofs=267327 step1=+0.15998 step2=+1.76034 step3=+1.15914 rss=7.832518656 wall=180.77
+  richardson step1: {'order': None, 'extrapolated': None, 'note': 'no order in [0.05, 8]'}
+  richardson step2: {'order': 0.5242398372479231, 'extrapolated': 1.7620384674192042, 'rel_err_finest': -0.0009642463759026421}
+  richardson step3: {'order': 0.16233238312001874, 'extrapolated': 1.1626087152625186, 'rel_err_finest': -0.002986063989280297}
+== mesh ve:
+  n=8 dofs=16713 step1=+0.12844 step2=+1.49220 step3=+1.00554 rss=0.976142336 wall=105.95
+  n=12 dofs=38043 step1=+0.12844 step2=+1.49241 step3=+1.00563 rss=2.055929856 wall=265.33
+  n=16 dofs=68013 step1=+0.12844 step2=+1.49273 step3=+1.00579 rss=4.03595264 wall=580.27
+  n=24 dofs=148635 step1=+0.12844 step2=+1.49319 step3=+1.00603 rss=10.208886784 wall=1036.58
+  richardson step1: {'order': None, 'extrapolated': None, 'note': 'non-monotone'}
+  richardson step2: {'order': None, 'extrapolated': None, 'note': 'no order in [0.05, 8]'}
+  richardson step3: {'order': None, 'extrapolated': None, 'note': 'no order in [0.05, 8]'}
+  P-el-n12-z2: step1 +0.15998 (+9.73e-06) step2 +1.75930 (+6.44e-06) step3 +1.15858 (+8.03e-06)
+  P-el-n12-g3: step1 +0.15998 (-8.45e-09) step2 +1.75929 (+7.26e-09) step3 +1.15857 (-1.56e-07)
+  P-ve-n12-z2: step1 +0.12844 (+9.94e-06) step2 +1.49242 (+6.95e-06) step3 +1.00564 (+7.46e-06)
+  P-ve-n12-g3: step1 +0.12844 (-8.26e-08) step2 +1.49241 (+1.08e-07) step3 +1.00563 (+3.39e-08)
+  P-ve-n12-c30: step1 +0.12837 (-5.18e-04) step2 +1.48976 (-1.77e-03) step3 +1.00421 (-1.42e-03)
+  P-ve-n12-c60: step1 +0.12842 (-1.06e-04) step2 +1.49187 (-3.62e-04) step3 +1.00534 (-2.89e-04)
+  P-ve-n12-c240: step1 +0.12844 (+2.74e-05) step2 +1.49255 (+9.19e-05) step3 +1.00571 (+7.31e-05)
+== calibration el: alpha1 = 4.802 ppm/C (physical False); step 3 predicted 0.7196 vs 0.620 (ratio 1.161) -> hold-out passes
+== calibration ve: alpha1 = 5.161 ppm/C (physical True); step 3 predicted 0.7025 vs 0.620 (ratio 1.133) -> hold-out passes
+  B-el-cu120: step1=+0.4449 step2=+2.0442 step3=+1.4435
+  B-el-embedded: step1=+0.1161 step2=+1.7488 step3=+1.1346
+  B-el-fcu0.6: step1=+0.1455 step2=+1.5467 step3=+1.0056
+  B-el-fcu0: step1=+0.1748 step2=+1.9762 step3=+1.3151
+  B-el-grind375: step1=+0.1600 step2=+1.7593 step3=+1.2915
+  B-el-ox300: step1=+0.0577 step2=+1.6570 step3=+1.0563
+  B-ve-cool10min: step1=+0.1284 step2=+1.5772 step3=+1.0532
+  B-ve-cu120: step1=+0.4133 step2=+1.7773 step3=+1.2905
+  B-ve-embedded: step1=+0.0932 step2=+1.4830 step3=+0.9857
+  B-ve-fcu0.6: step1=+0.1168 step2=+1.2885 step3=+0.8573
+  B-ve-fcu0: step1=+0.1403 step2=+1.7005 step3=+1.1575
+  B-ve-grind375: step1=+0.1284 step2=+1.4924 step3=+1.1010
+  B-ve-ox300: step1=+0.0262 step2=+1.3901 step3=+0.9034
+  D-gl1000: step1=+0.1600 step3=+1.1586 bonded=+4.8427 debond=+2.0050
+  D-gl700: step1=+0.1600 step3=+1.1586 bonded=+5.7451 debond=+4.6924
+  D-gl800: step1=+0.1600 step3=+1.1586 bonded=+5.4617 debond=+3.5735
+  D-gl900: step1=+0.1600 step3=+1.1586 bonded=+5.1558 debond=+2.6989
+  D-si1000: step1=+0.1600 step3=+1.1587 bonded=-2.2711 debond=-3.7115
+  D-si700: step1=+0.1600 step3=+1.1587 bonded=-2.1537 debond=-5.0194
+  D-si800: step1=+0.1600 step3=+1.1587 bonded=-2.2071 debond=-4.4473
+  D-si900: step1=+0.1600 step3=+1.1587 bonded=-2.2447 debond=-4.0275
+  P-ve-n16-full: step1=+0.1526 step2=+1.5762 step3=+1.0579
+  V-emc2: step1=+0.1284 step2=+1.8216 step3=+1.1705
+  V-emc3: step1=+0.1284 step2=+2.4800 step3=+1.5002
+  V-mould400: step1=+0.1284 step2=+1.1717 step3=+0.9982
+  V-mould450: step1=+0.1284 step2=+1.3365 step3=+1.0020
+  V-mould550: step1=+0.1284 step2=+1.6379 step3=+1.0090
+  V-mould700: step1=+0.1284 step2=+2.0023 step3=+1.0176
+  sens emc_shift: step2: dW/dec=+0.0745 mm step3: dW/dec=+0.0394 mm
+  sens emc_shift_half: step2: dW/dec=+0.0746 mm step3: dW/dec=+0.0395 mm
+  sens emc_slope: step2: S=+0.2851 step3: S=+0.2272
+  sens emc_Escale: step2: S=+0.6364 step3: S=+0.5688
+  sens a_emc1: step2: S=+1.5441 step3: S=+1.1475
+  sens die_t: step2: S=-0.8368 step3: S=-0.0965
+  sens die_t_half: step2: S=-0.8368 step3: S=-0.0965
+  sens pi_shift: step2: dW/dec=+0.0023 mm step3: dW/dec=+0.0035 mm
+== cost: 70 runs; largest peak RSS 10.21 GB (ve n=24, dofs 148635)

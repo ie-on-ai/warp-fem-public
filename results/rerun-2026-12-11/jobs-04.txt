@@ -1,0 +1,21 @@
+04|staged-check|3|4|c04|-|.venv/bin/python scripts/hu_staged_check.py {out}/staged-check.json
+04|P-h50|1.5|4|c04|-|.venv/bin/python scripts/hu_run.py forward P 50 results-rerun/04/runs/P-h50.json nzg=1 degree=2 thin_et=1
+04|P-h35.355|2|4|c04|-|.venv/bin/python scripts/hu_run.py forward P 35.355 results-rerun/04/runs/P-h35.355.json nzg=1 degree=2 thin_et=1
+04|P-h25|3|4|c04|-|.venv/bin/python scripts/hu_run.py forward P 25 results-rerun/04/runs/P-h25.json nzg=1 degree=2 thin_et=1
+04|P-cu230-h25|3|4|c04|-|.venv/bin/python scripts/hu_run.py forward P-cu230 25 results-rerun/04/runs/P-cu230-h25.json nzg=1 degree=2 thin_et=1
+04|P-whole-h25|3|4|c04|-|.venv/bin/python scripts/hu_run.py forward P-whole 25 results-rerun/04/runs/P-whole-h25.json nzg=1 degree=2 thin_et=1
+04|paper-actual-h25|3|4|c04|-|.venv/bin/python scripts/hu_run.py forward paper-actual 25 results-rerun/04/runs/paper-actual-h25.json nzg=1 degree=2 thin_et=1
+04|paper-actual-whole-h25|3|4|c04|-|.venv/bin/python scripts/hu_run.py forward paper-actual-whole 25 results-rerun/04/runs/paper-actual-whole-h25.json nzg=1 degree=2 thin_et=1
+04|P-h25-thinet0.1|3|4|c04|-|.venv/bin/python scripts/hu_run.py forward P 25 results-rerun/04/runs/P-h25-thinet0.1.json nzg=1 degree=2 thin_et=0.1
+04|P-h25-thinet10|3|4|c04|-|.venv/bin/python scripts/hu_run.py forward P 25 results-rerun/04/runs/P-h25-thinet10.json nzg=1 degree=2 thin_et=10
+04|P-h25-nzg2|3|4|c04|-|.venv/bin/python scripts/hu_run.py forward P 25 results-rerun/04/runs/P-h25-nzg2.json nzg=2 degree=2 thin_et=1
+04|paper-actual-Q1-h10|4|4|c04|-|.venv/bin/python scripts/hu_run.py forward paper-actual 10 results-rerun/04/runs/paper-actual-Q1-h10.json nzg=4 degree=1 thin_et=1
+04|paper-actual-Q1-h9|4|4|c04|-|.venv/bin/python scripts/hu_run.py forward paper-actual 9 results-rerun/04/runs/paper-actual-Q1-h9.json nzg=4 degree=1 thin_et=1
+04|paper-actual-Q1-h8|4|4|c04|-|.venv/bin/python scripts/hu_run.py forward paper-actual 8 results-rerun/04/runs/paper-actual-Q1-h8.json nzg=4 degree=1 thin_et=1
+04|mem-P-h25|3|4|c04|-|.venv/bin/python scripts/hu_run.py forward P 25 results-rerun/04/runs/mem-P-h25.json nzg=1 degree=2 thin_et=1
+04|P-h17.678|7|4|c04|-|.venv/bin/python scripts/hu_run.py forward P 17.678 results-rerun/04/runs/P-h17.678.json nzg=1 degree=2 thin_et=1
+04|mem-P-h17.678|7|4|c04|-|.venv/bin/python scripts/hu_run.py forward P 17.678 results-rerun/04/runs/mem-P-h17.678.json nzg=1 degree=2 thin_et=1
+04|crosscheck-export-h50|3|4|c04|-|.venv/bin/python scripts/hu_crosscheck_export.py {out}/crosscheck-P-h50.npz 50
+04|skfem-ref-P-h50|3|4|c04|crosscheck-export-h50|../physicsnemo/.venv/bin/python scripts/hu_skfem_reference.py {out}/crosscheck-P-h50.npz {out}/skfem-ref-P-h50.json
+04|solver-diag|8.5|4|c04big|-|.venv/bin/python scripts/hu_solver_diag.py {out}/solver-diag.json
+04|gradients-P-h25|10|4|c04big|-|.venv/bin/python scripts/hu_gradients.py {out}/gradients-P-h25.json 25

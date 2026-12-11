@@ -1,0 +1,3 @@
+primary f0 16.395 l/h/m2; q_up order ['200']; dT_s order ['200']
+ 200 mm: q_up 84.72 W/m2 (16.94 W/m pipe), q_down 9.98, dT_s 5.849 K, dT_pitch 5.843 K, Ts mean 28.47 max 32.53 C, drop 5.00 K, L 25.0 m
+done primary 0s

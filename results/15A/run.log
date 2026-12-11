@@ -1,0 +1,270 @@
+10:22:49 start Vnom16 free=80% :: uq15a_verify nom16
+10:22:49 start Va free=80% :: uq15a_verify a
+10:22:49 start Vb free=80% :: uq15a_verify b
+10:24:16 start Vplumb free=81% :: uq15a_plumb (n=4 coarse, 55 runs)
+10:29:01 done Vnom16 rc=0 rss=4.48GB :: nom16: ALL PASS (3 checks, 371 s)
+10:31:40 done Vplumb rc=0 rss=0.39GB :: no effect: ['emc_a2', 'emc_Tg']
+10:32:05 done Va rc=0 rss=2.71GB :: a: ALL PASS (11 checks, 555 s)
+10:38:03 done Vb rc=0 rss=2.51GB :: b: ALL PASS (15 checks, 913 s)
+10:38:03 start Vc free=79% :: uq15a_verify c
+10:38:03 start Vnl free=79% :: uq15a_verify nl
+10:41:54 done Vnl rc=0 rss=3.29GB :: nl: ALL PASS (3 checks, 231 s)
+10:51:34 done Vc rc=0 rss=3.13GB :: c: ALL PASS (12 checks, 811 s)
+10:52:37 start 15A-nominal free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=0
+10:52:37 start 15A-si_E-hi free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+10:52:37 start 15A-si_E-lo free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+10:55:46 done 15A-nominal rc=0 rss=2.15GB :: w0 189.0 s step1=+0.12844 step2=+1.49241 step3=+1.00563
+10:55:46 start 15A-si_nu-lo free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+10:55:58 done 15A-si_E-lo rc=0 rss=2.96GB :: w1 200.6 s step1=+0.18190 step2=+1.88732 step3=+1.35775
+10:55:58 start 15A-si_nu-hi free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+10:56:10 done 15A-si_E-hi rc=0 rss=2.86GB :: w2 212.2 s step1=+0.09926 step2=+1.23171 step3=+0.79772
+10:56:10 start 15A-si_a-lo free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+10:58:59 done 15A-si_nu-lo rc=0 rss=2.22GB :: w0 192.3 s step1=+0.14308 step2=+1.61343 step3=+1.10818
+10:58:59 start 15A-si_a-hi free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+10:59:13 done 15A-si_nu-hi rc=0 rss=2.96GB :: w1 195.2 s step1=+0.11372 step2=+1.36262 step3=+0.90007
+10:59:13 start 15A-cu_E-lo free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+10:59:15 done 15A-si_a-lo rc=0 rss=2.86GB :: w2 185.1 s step1=+0.13051 step2=+1.75453 step3=+1.13848
+10:59:15 start 15A-cu_E-hi free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:02:16 done 15A-si_a-hi rc=0 rss=2.50GB :: w0 197.4 s step1=+0.12636 step2=+1.23029 step3=+0.87279
+11:02:16 start 15A-cu_nu-lo free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:02:31 done 15A-cu_E-lo rc=0 rss=2.96GB :: w1 197.3 s step1=+0.12892 step2=+1.55191 step3=+1.04825
+11:02:31 start 15A-cu_nu-hi free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:02:31 done 15A-cu_E-hi rc=0 rss=2.86GB :: w2 196.6 s step1=+0.12796 step2=+1.43336 step3=+0.96338
+11:02:31 start 15A-cu_a-lo free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:05:38 done 15A-cu_nu-lo rc=0 rss=2.56GB :: w0 202.1 s step1=+0.12865 step2=+1.51892 step3=+1.02462
+11:05:38 start 15A-cu_a-hi free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:05:50 done 15A-cu_nu-hi rc=0 rss=2.96GB :: w1 199.2 s step1=+0.12815 step2=+1.45635 step3=+0.97982
+11:05:50 start 15A-sio2_E-lo free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:05:53 done 15A-cu_a-lo rc=0 rss=2.86GB :: w2 201.6 s step1=+0.12856 step2=+1.56230 step3=+1.05498
+11:05:53 start 15A-sio2_E-hi free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:08:51 done 15A-cu_a-hi rc=0 rss=2.56GB :: w0 192.5 s step1=+0.12831 step2=+1.42252 step3=+0.95628
+11:08:51 start 15A-sio2_nu-lo free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:09:00 done 15A-sio2_E-lo rc=0 rss=2.96GB :: w1 190.5 s step1=+0.12869 step2=+1.48617 step3=+1.00164
+11:09:00 start 15A-sio2_nu-hi free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:09:03 done 15A-sio2_E-hi rc=0 rss=2.86GB :: w2 190.1 s step1=+0.12818 step2=+1.49861 step3=+1.00960
+11:09:03 start 15A-sio2_a-lo free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:12:04 done 15A-sio2_nu-lo rc=0 rss=2.60GB :: w0 193.6 s step1=+0.12853 step2=+1.49006 step3=+1.00413
+11:12:04 start 15A-sio2_a-hi free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:12:17 done 15A-sio2_nu-hi rc=0 rss=2.96GB :: w1 196.8 s step1=+0.12831 step2=+1.49545 step3=+1.00757
+11:12:17 start 15A-pi_nu-lo free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:12:19 done 15A-sio2_a-lo rc=0 rss=2.86GB :: w2 196.1 s step1=+0.12844 step2=+1.49390 step3=+1.00669
+11:12:19 start 15A-pi_nu-hi free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:15:15 done 15A-sio2_a-hi rc=0 rss=2.99GB :: w0 190.4 s step1=+0.12843 step2=+1.49092 step3=+1.00458
+11:15:15 start 15A-pi_a-lo free=75% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:15:25 done 15A-pi_nu-lo rc=0 rss=3.03GB :: w1 187.9 s step1=+0.11382 step2=+1.48791 step3=+0.99816
+11:15:25 start 15A-pi_a-hi free=77% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:15:28 done 15A-pi_nu-hi rc=0 rss=2.86GB :: w2 188.8 s step1=+0.14736 step2=+1.49824 step3=+1.01531
+11:15:28 start 15A-emc_nu-lo free=77% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:18:18 done 15A-pi_a-lo rc=0 rss=2.99GB :: w0 183.1 s step1=+0.08770 step2=+1.47968 step3=+0.98463
+11:18:18 start 15A-emc_nu-hi free=78% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:18:28 done 15A-pi_a-hi rc=0 rss=3.03GB :: w1 182.8 s step1=+0.16917 step2=+1.50514 step3=+1.02664
+11:18:28 start 15A-emc_a1-lo free=78% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:18:31 done 15A-emc_nu-lo rc=0 rss=2.86GB :: w2 182.6 s step1=+0.12844 step2=+1.40164 step3=+0.95099
+11:18:31 start 15A-emc_a1-hi free=78% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:21:19 done 15A-emc_nu-hi rc=0 rss=2.99GB :: w0 181.4 s step1=+0.12844 step2=+1.59897 step3=+1.07181
+11:21:19 start 15A-emc_a2-lo free=78% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:21:28 done 15A-emc_a1-lo rc=0 rss=3.03GB :: w1 179.5 s step1=+0.12844 step2=+0.80108 step3=+0.65945
+11:21:28 start 15A-emc_a2-hi free=78% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:21:30 done 15A-emc_a1-hi rc=0 rss=2.86GB :: w2 179.6 s step1=+0.12844 step2=+2.18374 step3=+1.35182
+11:21:30 start 15A-emc_Tg-lo free=78% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:24:13 done 15A-emc_a2-lo rc=0 rss=2.99GB :: w0 174.1 s step1=+0.12844 step2=+1.49241 step3=+1.00563
+11:24:13 start 15A-emc_Tg-hi free=78% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:24:22 done 15A-emc_a2-hi rc=0 rss=3.03GB :: w1 174.3 s step1=+0.12844 step2=+1.49241 step3=+1.00563
+11:24:22 start 15A-emc_Efac-lo free=78% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:24:26 done 15A-emc_Tg-lo rc=0 rss=2.86GB :: w2 175.5 s step1=+0.12844 step2=+1.49241 step3=+1.00563
+11:24:26 start 15A-emc_Efac-hi free=78% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:27:56 done 15A-emc_Tg-hi rc=0 rss=2.99GB :: w0 222.5 s step1=+0.12844 step2=+1.49241 step3=+1.00563
+11:27:56 start 15A-emc_shift-lo free=78% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:28:06 done 15A-emc_Efac-lo rc=0 rss=3.03GB :: w1 224.0 s step1=+0.12844 step2=+1.18548 step3=+0.82948
+11:28:06 start 15A-emc_shift-hi free=78% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:28:13 done 15A-emc_Efac-hi rc=0 rss=2.86GB :: w2 227.1 s step1=+0.12844 step2=+1.75827 step3=+1.17279
+11:28:13 start 15A-pi_Efac-lo free=78% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:31:03 done 15A-emc_shift-lo rc=0 rss=2.99GB :: w0 186.7 s step1=+0.12844 step2=+1.45372 step3=+0.98521
+11:31:03 start 15A-pi_Efac-hi free=78% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:31:07 done 15A-emc_shift-hi rc=0 rss=3.03GB :: w1 181.3 s step1=+0.12844 step2=+1.52807 step3=+1.02455
+11:31:07 start 15A-pi_shift-lo free=78% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:31:16 done 15A-pi_Efac-lo rc=0 rss=2.86GB :: w2 182.8 s step1=+0.08994 step2=+1.48055 step3=+0.98594
+11:31:16 start 15A-pi_shift-hi free=78% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:34:38 done 15A-pi_shift-lo rc=0 rss=3.03GB :: w1 211.0 s step1=+0.12509 step2=+1.49123 step3=+1.00384
+11:34:38 start 15A-uf_Exy-hi free=78% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:34:44 done 15A-pi_Efac-hi rc=0 rss=2.99GB :: w0 221.3 s step1=+0.16691 step2=+1.50427 step3=+1.02532
+11:34:44 start 15A-uf_Exy-lo free=78% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:34:58 done 15A-pi_shift-hi rc=0 rss=2.86GB :: w2 221.7 s step1=+0.13155 step2=+1.49346 step3=+1.00728
+11:34:58 start 15A-uf_Ez-lo free=78% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:38:06 done 15A-uf_Exy-hi rc=0 rss=3.03GB :: w1 207.9 s step1=+0.12844 step2=+1.56331 step3=+1.11428
+11:38:06 start 15A-uf_Gz-lo free=78% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:38:13 done 15A-uf_Exy-lo rc=0 rss=2.99GB :: w0 208.6 s step1=+0.12844 step2=+1.42137 step3=+0.89669
+11:38:13 start 15A-uf_Ez-hi free=78% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:38:31 done 15A-uf_Ez-lo rc=0 rss=2.86GB :: w2 213.1 s step1=+0.12844 step2=+1.49241 step3=+1.00563
+11:38:31 start 15A-uf_Gz-hi free=78% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:41:51 done 15A-uf_Gz-lo rc=0 rss=3.03GB :: w1 224.8 s step1=+0.12844 step2=+1.49241 step3=+1.00563
+11:41:51 start 15A-uf_nu-hi free=78% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:41:57 done 15A-uf_Ez-hi rc=0 rss=2.99GB :: w0 224.2 s step1=+0.12844 step2=+1.49241 step3=+1.00563
+11:41:57 start 15A-uf_nu-lo free=78% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:42:12 done 15A-uf_Gz-hi rc=0 rss=2.86GB :: w2 221.3 s step1=+0.12844 step2=+1.49241 step3=+1.00563
+11:42:12 start 15A-uf_a-lo free=78% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:45:25 done 15A-uf_nu-hi rc=0 rss=3.03GB :: w1 214.2 s step1=+0.12844 step2=+1.54213 step3=+1.08183
+11:45:25 start 15A-f_cu-lo free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:45:31 done 15A-uf_nu-lo rc=0 rss=2.99GB :: w0 214.5 s step1=+0.12844 step2=+1.45737 step3=+0.95191
+11:45:31 start 15A-uf_a-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:45:52 done 15A-uf_a-lo rc=0 rss=2.86GB :: w2 219.5 s step1=+0.12844 step2=+1.41524 step3=+0.88788
+11:45:52 start 15A-f_cu-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:49:21 done 15A-f_cu-lo rc=0 rss=3.03GB :: w1 236.2 s step1=+0.14032 step2=+1.70052 step3=+1.15747
+11:49:21 start 15A-cu_T-hi free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:49:27 done 15A-uf_a-hi rc=0 rss=2.99GB :: w0 236.0 s step1=+0.12844 step2=+1.56958 step3=+1.12339
+11:49:27 start 15A-ox_T-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:49:49 done 15A-f_cu-hi rc=0 rss=2.86GB :: w2 237.6 s step1=+0.11680 step2=+1.28854 step3=+0.85729
+11:49:49 start 15A-pi_T-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:53:40 done 15A-cu_T-hi rc=0 rss=3.22GB :: w1 259.0 s step1=+0.41335 step2=+1.77732 step3=+1.29055
+11:53:40 start 15A-t_heat-lo free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:53:52 done 15A-ox_T-hi rc=0 rss=3.32GB :: w0 264.4 s step1=+0.02616 step2=+1.39014 step3=+0.90336
+11:53:52 start 15A-emc_T-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:54:01 done 15A-pi_T-hi rc=0 rss=2.86GB :: w2 252.2 s step1=+0.19041 step2=+1.55254 step3=+1.06560
+11:54:01 start 15A-t_heat-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:56:36 done 15A-t_heat-lo rc=0 rss=3.22GB :: w1 175.8 s step1=+0.12844 step2=+1.49213 step3=+1.00543
+11:56:36 start 15A-T_room-lo free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:56:54 done 15A-t_heat-hi rc=0 rss=2.86GB :: w2 172.2 s step1=+0.12844 step2=+1.49261 step3=+1.00578
+11:56:54 start 15A-T_room-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:56:55 done 15A-emc_T-hi rc=0 rss=3.32GB :: w0 183.1 s step1=+0.12844 step2=+1.68948 step3=+1.15078
+11:56:55 start 15A-t_cool-lo free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:59:28 done 15A-T_room-lo rc=0 rss=3.22GB :: w1 171.6 s step1=+0.13635 step2=+1.58184 step3=+1.06449
+11:59:28 start 15A-T_c1-lo free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:59:51 done 15A-t_cool-lo rc=0 rss=3.32GB :: w0 176.4 s step1=+0.13588 step2=+1.57799 step3=+1.05392
+11:59:51 start 15A-R_wafer-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+11:59:54 done 15A-T_room-hi rc=0 rss=2.86GB :: w2 180.1 s step1=+0.12061 step2=+1.40333 step3=+0.94701
+11:59:54 start 15A-T_c1-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:03:05 done 15A-T_c1-lo rc=0 rss=3.22GB :: w1 217.0 s step1=+0.12860 step2=+1.49350 step3=+1.00651
+12:03:05 start 15A-T_sio2-hi free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:03:34 done 15A-T_c1-hi rc=0 rss=2.86GB :: w2 220.4 s step1=+0.12827 step2=+1.49132 step3=+1.00476
+12:03:34 start 15A-T_rdl1-lo free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:03:43 done 15A-R_wafer-hi rc=0 rss=3.32GB :: w0 231.8 s step1=+0.13258 step2=+1.55123 step3=+1.04376
+12:03:43 start 15A-T_sio2-lo free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:06:27 done 15A-T_sio2-hi rc=0 rss=3.22GB :: w1 202.6 s step1=+0.12842 step2=+1.49638 step3=+1.00855
+12:06:27 start 15A-T_pi1-lo free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:07:02 done 15A-T_rdl1-lo rc=0 rss=2.86GB :: w2 207.6 s step1=+0.12851 step2=+1.50996 step3=+1.01810
+12:07:02 start 15A-T_pi1-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:07:06 done 15A-T_sio2-lo rc=0 rss=3.32GB :: w0 202.3 s step1=+0.12846 step2=+1.48843 step3=+1.00271
+12:07:06 start 15A-T_rdl1-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:09:21 done 15A-T_pi1-lo rc=0 rss=3.22GB :: w1 173.5 s step1=+0.12403 step2=+1.49139 step3=+1.00326
+12:09:21 start 15A-T_rdl2-hi free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:09:51 done 15A-T_pi1-hi rc=0 rss=2.86GB :: w2 169.5 s step1=+0.13284 step2=+1.49343 step3=+1.00800
+12:09:51 start 15A-T_pi2-lo free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:09:59 done 15A-T_rdl1-hi rc=0 rss=3.32GB :: w0 173.6 s step1=+0.12836 step2=+1.47489 step3=+0.99319
+12:09:59 start 15A-T_rdl2-lo free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:12:09 done 15A-T_rdl2-hi rc=0 rss=3.22GB :: w1 167.7 s step1=+0.13142 step2=+1.47654 step3=+0.99554
+12:12:09 start 15A-die1_sx-lo free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:12:42 done 15A-T_pi2-lo rc=0 rss=2.86GB :: w2 170.8 s step1=+0.12402 step2=+1.49124 step3=+1.00315
+12:12:42 start 15A-die1_sx-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:12:49 done 15A-T_rdl2-lo rc=0 rss=3.32GB :: w0 169.7 s step1=+0.12545 step2=+1.50828 step3=+1.01572
+12:12:49 start 15A-T_pi2-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:14:58 done 15A-die1_sx-lo rc=0 rss=3.22GB :: w1 169.2 s step1=+0.12844 step2=+1.53308 step3=+1.02282
+12:14:58 start 15A-die1_sy-hi free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:15:32 done 15A-die1_sx-hi rc=0 rss=2.86GB :: w2 170.1 s step1=+0.12844 step2=+1.45345 step3=+0.98913
+12:15:32 start 15A-die1_t-lo free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:15:35 done 15A-T_pi2-hi rc=0 rss=3.32GB :: w0 166.5 s step1=+0.13286 step2=+1.49358 step3=+1.00811
+12:15:35 start 15A-die1_sy-lo free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:17:50 done 15A-die1_sy-hi rc=0 rss=3.22GB :: w1 172.4 s step1=+0.12844 step2=+1.47272 step3=+0.99730
+12:17:50 start 15A-die1_hb-lo free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:18:25 done 15A-die1_t-lo rc=0 rss=2.86GB :: w2 173.0 s step1=+0.12844 step2=+1.49375 step3=+1.00567
+12:18:25 start 15A-die1_hb-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:18:28 done 15A-die1_sy-lo rc=0 rss=3.32GB :: w0 172.3 s step1=+0.12844 step2=+1.51252 step3=+1.01414
+12:18:28 start 15A-die1_t-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:20:43 done 15A-die1_hb-lo rc=0 rss=3.22GB :: w1 172.9 s step1=+0.12844 step2=+1.49189 step3=+1.00302
+12:20:43 start 15A-die2_sx-hi free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:21:16 done 15A-die1_hb-hi rc=0 rss=2.86GB :: w2 170.4 s step1=+0.12844 step2=+1.49293 step3=+1.00826
+12:21:16 start 15A-die2_sy-lo free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:21:18 done 15A-die1_t-hi rc=0 rss=3.32GB :: w0 170.6 s step1=+0.12844 step2=+1.49107 step3=+1.00560
+12:21:18 start 15A-die2_sx-lo free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:23:33 done 15A-die2_sx-hi rc=0 rss=3.22GB :: w1 169.9 s step1=+0.12844 step2=+1.45368 step3=+0.98206
+12:23:33 start 15A-die2_t-lo free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:24:07 done 15A-die2_sy-lo rc=0 rss=2.86GB :: w2 171.2 s step1=+0.12844 step2=+1.53243 step3=+1.02984
+12:24:07 start 15A-die2_t-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:24:09 done 15A-die2_sx-lo rc=0 rss=3.32GB :: w0 170.7 s step1=+0.12844 step2=+1.53243 step3=+1.02984
+12:24:09 start 15A-die2_sy-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:26:25 done 15A-die2_t-lo rc=0 rss=3.22GB :: w1 171.3 s step1=+0.12844 step2=+1.49316 step3=+1.00565
+12:26:25 start 15A-die2_hb-hi free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:26:58 done 15A-die2_sy-hi rc=0 rss=3.32GB :: w0 169.1 s step1=+0.12844 step2=+1.45368 step3=+0.98206
+12:26:58 start 15A-die2_hb-lo free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:27:02 done 15A-die2_t-hi rc=0 rss=2.86GB :: w2 174.7 s step1=+0.12844 step2=+1.49166 step3=+1.00562
+12:27:02 start 15A-die3_sx-lo free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:29:18 done 15A-die2_hb-hi rc=0 rss=3.22GB :: w1 173.1 s step1=+0.12844 step2=+1.49248 step3=+1.00681
+12:29:18 start 15A-die3_sy-lo free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:29:49 done 15A-die2_hb-lo rc=0 rss=3.32GB :: w0 170.5 s step1=+0.12844 step2=+1.49234 step3=+1.00446
+12:29:49 start 15A-die3_sx-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:29:50 done 15A-die3_sx-lo rc=0 rss=2.86GB :: w2 168.7 s step1=+0.12844 step2=+1.49938 step3=+1.01364
+12:29:50 start 15A-die3_sy-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:32:06 done 15A-die3_sy-lo rc=0 rss=3.22GB :: w1 168.2 s step1=+0.12844 step2=+1.49938 step3=+1.01364
+12:32:06 start 15A-die3_t-hi free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:32:44 done 15A-die3_sx-hi rc=0 rss=3.32GB :: w0 175.5 s step1=+0.12844 step2=+1.48549 step3=+0.99772
+12:32:44 start 15A-die3_t-lo free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:32:47 done 15A-die3_sy-hi rc=0 rss=2.86GB :: w2 177.1 s step1=+0.12844 step2=+1.48549 step3=+0.99772
+12:32:47 start 15A-die3_hb-lo free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:35:02 done 15A-die3_t-hi rc=0 rss=3.22GB :: w1 175.9 s step1=+0.12844 step2=+1.49227 step3=+1.00546
+12:35:02 start 15A-pkg-lo free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:35:35 done 15A-die3_t-lo rc=0 rss=3.32GB :: w0 171.2 s step1=+0.12844 step2=+1.49255 step3=+1.00580
+12:35:35 start 15A-die3_hb-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:35:38 done 15A-die3_hb-lo rc=0 rss=2.86GB :: w2 170.6 s step1=+0.12844 step2=+1.49232 step3=+1.00548
+12:35:38 start 15A-pkg-hi free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:37:53 done 15A-pkg-lo rc=0 rss=3.22GB :: w1 170.8 s step1=+0.12844 step2=+1.43212 step3=+0.97298
+12:37:53 start 15A-mould_h-hi free=79% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:38:24 done 15A-die3_hb-hi rc=0 rss=3.32GB :: w0 168.2 s step1=+0.12844 step2=+1.49250 step3=+1.00579
+12:38:24 start 15A-mould_h-lo free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:38:27 done 15A-pkg-hi rc=0 rss=2.86GB :: w2 169.1 s step1=+0.12844 step2=+1.54948 step3=+1.03639
+12:38:27 start 15A-grind_h-lo free=79% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:40:41 done 15A-mould_h-hi rc=0 rss=3.22GB :: w1 168.6 s step1=+0.12844 step2=+1.49392 step3=+1.00567
+12:41:11 done 15A-mould_h-lo rc=0 rss=3.32GB :: w0 167.1 s step1=+0.12844 step2=+1.49090 step3=+1.00560
+12:41:11 start 15A-grind_h-hi free=79% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=1
+12:41:14 done 15A-grind_h-lo rc=0 rss=2.86GB :: w2 167.3 s step1=+0.12844 step2=+1.49241 step3=+1.00564
+12:43:47 done 15A-grind_h-hi rc=0 rss=3.32GB :: w0 156.3 s step1=+0.12844 step2=+1.49241 step3=+1.00562
+12:43:48 start 15A-rv02 free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:43:48 start 15A-rv01 free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:43:48 start 15A-rv00 free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:47:09 done 15A-rv01 rc=0 rss=2.38GB :: w1 201.5 s step1=+0.08393 step2=+0.49166 step3=+0.31249
+12:47:09 start 15A-rv04 free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:47:16 done 15A-rv02 rc=0 rss=2.32GB :: w2 208.8 s step1=+0.11295 step2=+4.41109 step3=+2.75912
+12:47:16 start 15A-rv05 free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:49:56 done 15A-rv00 rc=0 rss=2.57GB :: w0 368.8 s step1=+0.08046 step2=+1.44663 step3=+1.00517
+12:49:56 start 15A-rv03 free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:50:59 done 15A-rv04 rc=0 rss=2.65GB :: w1 230.0 s step1=-0.05040 step2=+0.66064 step3=+0.68992
+12:50:59 start 15A-rv07 free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:51:04 done 15A-rv05 rc=0 rss=2.85GB :: w2 228.0 s step1=+1.57856 step2=+4.12508 step3=+3.68771
+12:51:04 start 15A-rv08 free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:53:50 done 15A-rv03 rc=0 rss=3.64GB :: w0 233.4 s step1=+0.03715 step2=+1.27588 step3=+1.49943
+12:53:50 start 15A-rv06 free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:54:39 done 15A-rv08 rc=0 rss=2.85GB :: w2 215.2 s step1=+0.27246 step2=+2.04892 step3=+1.65989
+12:54:39 start 15A-rv11 free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:55:40 done 15A-rv07 rc=0 rss=2.68GB :: w1 281.1 s step1=+1.48170 step2=+5.38690 step3=+4.12264
+12:55:40 start 15A-rv10 free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:56:55 done 15A-rv06 rc=0 rss=3.64GB :: w0 185.4 s step1=+0.08031 step2=+1.13612 step3=+0.82346
+12:56:55 start 15A-rv09 free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:58:47 done 15A-rv11 rc=0 rss=3.45GB :: w2 247.2 s step1=+0.81126 step2=+3.50837 step3=+2.64839
+12:58:47 start 15A-rv14 free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+12:59:52 done 15A-rv10 rc=0 rss=2.68GB :: w1 252.0 s step1=+0.43331 step2=+3.61672 step3=+2.50584
+12:59:52 start 15A-rv13 free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+13:00:33 done 15A-rv09 rc=0 rss=3.64GB :: w0 218.2 s step1=+0.03744 step2=+1.85185 step3=+1.01879
+13:00:33 start 15A-rv12 free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+13:02:12 done 15A-rv14 rc=0 rss=3.45GB :: w2 204.9 s step1=+0.14365 step2=+3.39009 step3=+2.01313
+13:02:48 done 15A-rv13 rc=0 rss=2.68GB :: w1 176.3 s step1=+0.15568 step2=+2.56214 step3=+1.74793
+13:04:46 done 15A-rv12 rc=0 rss=3.64GB :: w0 252.9 s step1=+0.70739 step2=+2.86697 step3=+2.02763
+13:04:46 start 15A-rv15 free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=54
+13:08:44 done 15A-rv15 rc=0 rss=3.64GB :: w0 237.7 s step1=+0.81179 step2=+0.89265 step3=+0.94089
+13:08:45 start 15A-corner-step1-max free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=48
+13:08:45 start 15A-corner-step1-min free=80% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=45
+13:08:45 start 15A-corner-step2-min free=80% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=47
+13:12:36 done 15A-corner-step2-min rc=0 rss=2.13GB :: w2 231.4 s step1=+0.00347 step2=-0.35313 step3=-0.26301
+13:12:36 start 15A-corner-step3-max free=81% :: w2 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=51
+13:12:41 done 15A-corner-step1-min rc=0 rss=2.09GB :: w0 236.2 s step1=-0.08852 step2=+0.54811 step3=+0.22639
+13:12:41 start 15A-corner-step2-max free=81% :: w0 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=51
+13:12:56 done 15A-corner-step1-max rc=0 rss=3.02GB :: w1 251.0 s step1=+0.88464 step2=+3.12774 step3=+2.61825
+13:12:56 start 15A-corner-step3-min free=80% :: w1 {"protocol": "15A-hashed", "n": 12, "ncool": 120} nx=47
+13:16:29 done 15A-corner-step3-max rc=0 rss=2.39GB :: w2 232.7 s step1=+0.82152 step2=+7.39953 step3=+5.68097
+13:16:35 done 15A-corner-step3-min rc=0 rss=3.02GB :: w1 219.6 s step1=+0.00347 step2=-0.35313 step3=-0.26471
+13:16:42 done 15A-corner-step2-max rc=0 rss=2.52GB :: w0 240.9 s step1=+0.82152 step2=+7.39953 step3=+5.68532
+13:16:42 start 15A-nl-step2-max free=81% :: w1 {"protocol": "15A-hashed", "nl": true, "h": 7.5, "ncool": 60} nx=51
+13:16:42 start 15A-nl-step3-min free=81% :: w2 {"protocol": "15A-hashed", "nl": true, "h": 7.5, "ncool": 60} nx=47
+13:16:42 start 15A-nl-step2-min free=81% :: w0 {"protocol": "15A-hashed", "nl": true, "h": 7.5, "ncool": 60} nx=47
+13:21:26 done 15A-nl-step2-max rc=1 rss=2.77GB :: w1 283.4 s RuntimeError: no convergence at T = 20.0
+13:23:07 done 15A-nl-step3-min rc=0 rss=3.28GB :: w2 384.9 s step1=+0.00509 step2=-0.27145 step3=-0.20413
+13:23:09 done 15A-nl-step2-min rc=0 rss=3.27GB :: w0 386.4 s step1=+0.00509 step2=-0.27145 step3=-0.20266
+13:23:09 start 15A-nl-step3-max free=80% :: w0 {"protocol": "15A-hashed", "nl": true, "h": 7.5, "ncool": 60} nx=51
+13:27:18 done 15A-nl-step3-max rc=1 rss=3.27GB :: w0 249.4 s RuntimeError: no convergence at T = 20.0

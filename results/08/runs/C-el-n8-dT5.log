@@ -1,0 +1,12 @@
+C-el-n8-dT5: n=8 dofs=16713 free=16226 nqp=51840 setup 0s
+  ramp -> T=120.0 t=600  W=-0.244559  newton=59  assemble=112s factor=2s
+ RECORD pi_hot: W=-0.244559 K2/K1=0.9964618680276918 neg=0 maxprinE=1.82e-03
+  ramp -> T=25.0 t=11400  W=+0.158187  newton=154  assemble=293s factor=6s
+ RECORD step1: W=+0.158187 K2/K1=0.9985217195317597 neg=0 maxprinE=3.07e-03
+  ramp -> T=125.0 t=12000  W=-0.264447  newton=216  assemble=410s factor=8s
+ RECORD mould_hot: W=-0.264447 K2/K1=0.9958725014605304 neg=0 maxprinE=3.05e-03
+  ramp -> T=25.0 t=22800  W=+1.333441  newton=317  assemble=601s factor=13s
+ RECORD step2: W=+1.333441 K2/K1=0.9604211610627537 neg=0 maxprinE=3.09e-03
+  ramp -> T=25.0 t=22800  W=+0.946262  newton=323  assemble=613s factor=14s
+ RECORD step3: W=+0.946262 K2/K1=0.9717509504756496 neg=0 maxprinE=3.06e-03
+C-el-n8-dT5 [el n=8 dofs=16713 720s] step1: W=+0.158187 step2: W=+1.333441 step3: W=+0.946262

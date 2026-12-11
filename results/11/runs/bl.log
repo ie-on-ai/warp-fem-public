@@ -1,0 +1,3 @@
+scripts/floor_compare.py:203: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho_f = float(spearmanr(fm[v], fs[v]).statistic)
+done baseline dT_c=3.864 K {'P1_heat': False, 'P2_return': False, 'P3_flux': False, 'S1_order': False, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}

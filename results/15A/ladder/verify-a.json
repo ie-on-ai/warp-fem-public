@@ -1,0 +1,132 @@
+{
+ "step": "a",
+ "not_blind": true,
+ "checks": [
+  {
+   "name": "nominal-n12 step1 vs stored P-ve-n12",
+   "got": 0.1284369967902202,
+   "ref": 0.1284369967902202,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "nominal-n12 step2 vs stored P-ve-n12",
+   "got": 1.4924095039406537,
+   "ref": 1.4924095039406537,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "nominal-n12 step3 vs stored P-ve-n12",
+   "got": 1.0056335191498804,
+   "ref": 1.0056335191498804,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "emc_Efac+5% step1 vs stored S-Escale+",
+   "got": 0.12843699219383967,
+   "ref": 0.12843699219383967,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "emc_Efac+5% step2 vs stored S-Escale+",
+   "got": 1.5393300538298997,
+   "ref": 1.5393300538298997,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "emc_Efac+5% step3 vs stored S-Escale+",
+   "got": 1.0341079318632147,
+   "ref": 1.0341079318632147,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "emc_Efac-5% step1 vs stored S-Escale-",
+   "got": 0.1284370044816208,
+   "ref": 0.1284370044816208,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "emc_Efac-5% step2 vs stored S-Escale-",
+   "got": 1.4443543036640194,
+   "ref": 1.4443543036640194,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "emc_Efac-5% step3 vs stored S-Escale-",
+   "got": 0.9769089403004985,
+   "ref": 0.9769089403004985,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "FD S(emc_Efac) step2 vs stored sensitivity",
+   "got": 0.636392021861964,
+   "ref": 0.636392021861964,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "FD S(emc_Efac) step3 vs stored sensitivity",
+   "got": 0.5687856507713647,
+   "ref": 0.5687856507713647,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  }
+ ],
+ "runs": {
+  "nominal-n12": {
+   "x": {},
+   "n": 12,
+   "W": {
+    "step1": 0.1284369967902202,
+    "step2": 1.4924095039406537,
+    "step3": 1.0056335191498804
+   },
+   "s": 182.81553966598585
+  },
+  "emc_Efac+5%": {
+   "x": {
+    "emc_Efac": 1.05
+   },
+   "n": 12,
+   "W": {
+    "step1": 0.12843699219383967,
+    "step2": 1.5393300538298997,
+    "step3": 1.0341079318632147
+   },
+   "s": 188.56053512496874
+  },
+  "emc_Efac-5%": {
+   "x": {
+    "emc_Efac": 0.95
+   },
+   "n": 12,
+   "W": {
+    "step1": 0.1284370044816208,
+    "step2": 1.4443543036640194,
+    "step3": 0.9769089403004985
+   },
+   "s": 183.65831100009382
+  }
+ },
+ "all_pass": true,
+ "wall_s": 555.0923270829953
+}

@@ -1,0 +1,15 @@
+emu-d3-n8 1.5 .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d3-n8.json 8 3 5
+emu-d4-n8 1.5 .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d4-n8.json 8 4 5
+emu-d5-n8 1.5 .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d5-n8.json 8 5 5
+emu-d6-n8 1.5 .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d6-n8.json 8 6 5
+emu-d7-n8 1.5 .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d7-n8.json 8 7 5
+emu-d8-n8 1.5 .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d8-n8.json 8 8 5
+emu-d9-n8 1.5 .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d9-n8.json 8 9 5
+lad-regress-n8 1.5 .venv/bin/python scripts/twin_lad_regress.py results/09/runs/lad-regress-n8.json
+lad-linear-n8 1.5 .venv/bin/python scripts/twin_lad_linear.py results/09/runs/lad-linear-n8.json
+lad-mesh-n8 1.5 .venv/bin/python scripts/twin_lad_mesh.py results/09/runs/lad-mesh-n8.json 8
+lad-grad-n8-D5 1.5 .venv/bin/python scripts/twin_grad_check.py results/09/runs/lad-grad-n8-D5.json 8 5 25 100 150
+lad-mesh-n12 3 .venv/bin/python scripts/twin_lad_mesh.py results/09/runs/lad-mesh-n12.json 12
+lad-crosscheck-n12 3 .venv/bin/python scripts/twin_lad_crosscheck.py results/09/runs/lad-crosscheck-n12.json
+lad-plate 3 .venv/bin/python scripts/twin_lad_plate.py results/09/runs/lad-plate.json
+lad-skfem-shrink-n12 3 .venv/bin/python scripts/twin_lad_skfem_shrink.py results/09/runs/lad-skfem-shrink-n12.json

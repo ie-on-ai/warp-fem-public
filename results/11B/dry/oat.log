@@ -1,0 +1,30 @@
+primary        q_up order 200 dT_s order 200 gap 0.0000
+Rtop-lo        q_up order 200 dT_s order 200 gap 0.0000
+Rtop-hi        q_up order 200 dT_s order 200 gap 0.0000
+Rbot-lo        q_up order 200 dT_s order 200 gap 0.0000
+T_below-lo     q_up order 200 dT_s order 200 gap 0.0000
+T_below-hi     q_up order 200 dT_s order 200 gap 0.0000
+T_air-lo       q_up order 200 dT_s order 200 gap 0.0000
+T_air-hi       q_up order 200 dT_s order 200 gap 0.0000
+Rp-lo          q_up order 200 dT_s order 200 gap 0.0000
+Rp-hi          q_up order 200 dT_s order 200 gap 0.0000
+d_o-lo         q_up order 200 dT_s order 200 gap 0.0000
+zc_clear-hi    q_up order 200 dT_s order 200 gap 0.0000
+lam_conc-lo    q_up order 200 dT_s order 200 gap 0.0000
+lam_conc-hi    q_up order 200 dT_s order 200 gap 0.0000
+lam_cushion-lo q_up order 200 dT_s order 200 gap 0.0000
+lam_cushion-hi q_up order 200 dT_s order 200 gap 0.0000
+th_cushion-hi  q_up order 200 dT_s order 200 gap 0.0000
+lam_aer-lo     q_up order 200 dT_s order 200 gap 0.0000
+lam_aer-hi     q_up order 200 dT_s order 200 gap 0.0000
+th_aer-hi      q_up order 200 dT_s order 200 gap 0.0000
+th_mortar-hi   q_up order 200 dT_s order 200 gap 0.0000
+lam_mortar-lo  q_up order 200 dT_s order 200 gap 0.0000
+lam_mortar-hi  q_up order 200 dT_s order 200 gap 0.0000
+th_conc-hi     q_up order 200 dT_s order 200 gap 0.0000
+A_c-lo         q_up order 200 dT_s order 200 gap 0.0000
+A_c-hi         q_up order 200 dT_s order 200 gap 0.0000
+drop200-lo     q_up order 200 dT_s order 200 gap 0.0000
+drop200-hi     q_up order 200 dT_s order 200 gap 0.0000
+oat: distinct q_up orders 1, dT_s orders 1
+done oat 3s

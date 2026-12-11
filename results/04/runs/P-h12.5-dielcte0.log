@@ -1,0 +1,1 @@
+P h=12.5 nzg=1 deg=2 thin_et=1.0 {'diel_cte': 0.0} dofs 168777 527.0 s (factor 479.7 s) || step1: L -91.1 S -124.0 D -215.0 um (w/h 0.19) | step2: L -171.6 S -233.5 D -405.1 um (w/h 0.35) | step3: L -274.2 S -373.7 D -649.7 um (w/h 0.57) | step4: L -356.5 S -485.8 D -844.2 um (w/h 0.74) | step5: L -442.2 S -602.4 D -1046.3 um (w/h 0.92)

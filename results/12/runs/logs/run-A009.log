@@ -1,0 +1,2 @@
+P A009 overrides {"Rp": 0.245, "Rtop": 0.085, "dT_room": -0.22, "lam_scr": 1.2} extra {"dtsup": 0.0, "fscale": 1.05}
+done A009 wall 80s heat_total_kWh 181.429

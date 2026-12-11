@@ -1,0 +1,15 @@
+repro primary    max rel diff of the 19 quantities 0.00e+00, max abs diff of the series 0.00e+00  (65 s)
+repro Rp-hi      max rel diff of the 19 quantities 0.00e+00, max abs diff of the series 0.00e+00  (63 s)
+repro Rp-lo      max rel diff of the 19 quantities 0.00e+00, max abs diff of the series 0.00e+00  (61 s)
+repro Rtop-hi    max rel diff of the 19 quantities 0.00e+00, max abs diff of the series 0.00e+00  (60 s)
+repro fscale-lo  max rel diff of the 19 quantities 0.00e+00, max abs diff of the series 0.00e+00  (61 s)
+repro item P1 total ratio                             ours 0.99744449 stored 0.99744449 rel 0.00e+00
+repro item P2 median (K)                              ours 0.21462834 stored 0.21462834 rel 0.00e+00
+repro item P2 p90 (K)                                 ours 0.86998944 stored 0.86998944 rel 0.00e+00
+repro item P3 mean difference (W/m2)                  ours -0.64666603 stored -0.64666603 rel 0.00e+00
+repro item S2 up model mean (W)                       ours 1578.5521 stored 1578.5521 rel 0.00e+00
+repro item S2 up model mean (W), s2-window-check      ours 1578.5521 stored 1578.5521 rel 0.00e+00
+repro item S2 down model mean (W), protocol window    ours -791.06854 stored -791.06854 rel 0.00e+00
+slope dP1_total/dRp  wrapper -120.201360  stored -120.201360  rel 0.00e+00
+slope small step -124.210602 vs range secant -120.201360 (rel 3.34e-02)
+done repro worst relative difference 0.00e+00 (<= 1e-6)

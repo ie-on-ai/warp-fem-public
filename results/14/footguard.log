@@ -1,0 +1,19 @@
+2026-11-30 17:41:38 footguard start cap=36GB until 23:41:38 pattern=(scripts/(uq14|cheng|hu)_|warp-fem/\.venv/bin/python)
+2026-11-30 17:51:18 footprint 0.9GB (peak so far 0.9GB) pids 53529 53538 53539 
+2026-11-30 18:00:59 footprint 0.7GB (peak so far 2.8GB) pids 8366 8374 8375 
+2026-11-30 18:06:00 footprint 2.6GB (peak so far 3.5GB) pids 11795 11796 
+2026-11-30 18:11:04 footprint 2.3GB (peak so far 3.9GB) pids 15105 15872 15873 
+2026-11-30 18:18:31 footprint 0.9GB (peak so far 3.9GB) pids 30584 30630 30631 30632 
+2026-11-30 18:23:36 footprint 10.5GB (peak so far 10.5GB) pids 75343 75365 75366 75367 75368 
+2026-11-30 18:28:39 footprint 10.2GB (peak so far 10.6GB) pids 75343 75365 75366 75367 75368 
+2026-11-30 18:33:40 footprint 10.4GB (peak so far 10.6GB) pids 75343 75365 75366 75367 75368 
+2026-11-30 18:38:41 footprint 10.4GB (peak so far 10.6GB) pids 75343 75365 75366 75367 75368 
+2026-11-30 18:43:41 footprint 10.4GB (peak so far 10.6GB) pids 75343 85358 85376 85377 85378 
+2026-11-30 18:48:44 footprint 10.4GB (peak so far 10.6GB) pids 75343 85358 85376 85377 85378 
+2026-11-30 18:53:48 footprint 7.2GB (peak so far 10.6GB) pids 36280 36281 36282 36283 75343 
+2026-11-30 18:58:50 footprint 2.0GB (peak so far 10.6GB) pids 75343 82173 82174 82175 82176 
+2026-11-30 23:41:41 footguard end (peak 10.6GB)
+2026-11-30 23:43:08 footguard renewed by the main session: 2 A1 end runs at 168.5 C must be rerun (the 04-A1 end jobs ran at 68.03 C)
+2026-11-30 23:43:10 footguard start cap=36GB until 02:43:10 pattern=(scripts/(uq14|cheng|hu)_|warp-fem/\.venv/bin/python)
+2026-11-30 23:45:53 footprint 1.2GB (peak so far 1.2GB) pids 78328 78339 78340 78341 
+2026-11-30 23:52:37 footguard stopped by the main session: campaign 14 done (A2 reruns finished 23:50), no matching process running; peak 10.6 GB, no kill.

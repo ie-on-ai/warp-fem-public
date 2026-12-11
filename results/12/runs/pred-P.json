@@ -1,0 +1,18 @@
+{
+ "id": "P",
+ "level": 3,
+ "period": "comp",
+ "nodes": 1494,
+ "P_overrides": {},
+ "extra": {
+  "fscale": 1.0,
+  "dtsup": 0.0
+ },
+ "wall_s": 77.81520009040833,
+ "heat_total_kWh": 184.87799781784216,
+ "n_ret": {
+  "C1": 519,
+  "C2": 518,
+  "C3": 517
+ }
+}

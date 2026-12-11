@@ -1,0 +1,15 @@
+# est_GB script tag args
+# started 6.0 chen_nls_run.py S-ve-n16 mode=ve n=16
+# started 3.5 chen_nls_run.py S-ve-n12 mode=ve n=12
+# started 3.0 chen_nls_run.py S-el-n12 mode=el n=12
+# started 4.5 chen_nls_run.py S-el-n16 mode=el n=16
+# started 3.5 chen_nls_run.py C-ve-n12-c240 mode=ve n=12 ncool=240
+# started 1.5 chen_nls_run.py C-el-n8-dT5 mode=el n=8 dTmax=5
+# started 3.5 chen_nls_run.py C-el-n12-z2 mode=el n=12 nel_mould=2
+# started 1.5 chen_nls_run.py L-el-n8-a1e-3 mode=el n=8 alpha_scale=1e-3
+1.5 chen_nls_run.py L-el-n8-lin mode=el n=8 alpha_scale=1e-3 linear=1
+1.5 chen_nls_run.py L-ve-n8-a1e-3 mode=ve n=8 alpha_scale=1e-3
+1.5 chen_nls_run.py L-ve-n8-lin mode=ve n=8 alpha_scale=1e-3 linear=1
+1.5 chen_nls_verify.py verify-disc-n12 disc 12
+4.0 chen_nls_verify.py verify-disc-n16 disc 16
+5.7 chen_nls_run.py C-ve-n12-z2 mode=ve n=12 nel_mould=2

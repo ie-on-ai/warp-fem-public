@@ -1,0 +1,21 @@
+diag eig: n=8 dofs=16713 free=16226
+  ramp -> T=120.0 t=600  W=-0.244559  newton=32  assemble=56s factor=2s
+   DIAG eig: clamped [0.270788, 0.274711, 0.279555] condensed [0.00021368270320186458, 0.0004007373930718329, 0.006419089133312874] rq_uz_clamped 69.7322 cos2theta share [0.0, 1.0, 0.0] inactive dofs 7212
+ RECORD pi_hot: W=-0.244559 K2/K1=0.9964618680273865 neg=0 maxprinE=1.82e-03
+  ramp -> T=25.0 t=11400  W=+0.158187  newton=82  assemble=146s factor=5s
+   DIAG eig: clamped [0.266662, 0.270557, 0.275388] condensed [0.00020231194285510453, 0.000403592588015416, 0.006269715470707525] rq_uz_clamped 68.6422 cos2theta share [0.0, 1.0, 0.0] inactive dofs 7212
+ RECORD step1: W=+0.158187 K2/K1=0.9985217195305295 neg=0 maxprinE=3.07e-03
+  ramp -> T=125.0 t=12000  W=-0.264447  newton=115  assemble=206s factor=7s
+   DIAG eig: clamped [0.266726, 0.270582, 0.275342] condensed [0.00021306890019762788, 0.0003926317568562463, 0.006345789957756365] rq_uz_clamped 68.6801 cos2theta share [0.0, 1.0, 0.0] inactive dofs 7212
+ RECORD mould_hot: W=-0.264447 K2/K1=0.9958725014598355 neg=0 maxprinE=3.05e-03
+  ramp -> T=25.0 t=22800  W=+1.333441  newton=175  assemble=320s factor=13s
+   DIAG eig: clamped [0.000309, 0.000525, 0.007506] condensed [0.0003089088716432901, 0.0005247841103990391, 0.007505844925739231] rq_uz_clamped 41.9005 cos2theta share [1.0, 0.0, 0.0] inactive dofs 0
+ RECORD step2: W=+1.333441 K2/K1=0.9604211610629687 neg=0 maxprinE=3.09e-03
+  ramp -> T=25.0 t=22800  W=+0.946262  newton=181  assemble=333s factor=14s
+   DIAG eig: clamped [0.235226, 0.240451, 0.244209] condensed [0.0003356686779399057, 0.00039530181823133737, 0.006927075021412098] rq_uz_clamped 52.3217 cos2theta share [1.0, 0.0, 0.0] inactive dofs 3606
+ RECORD step3: W=+0.946262 K2/K1=0.9717509504757085 neg=0 maxprinE=3.06e-03
+pi_hot: W -0.244559 (08 -0.244559) clamped 2.7079e-01 (08 2.7079e-01) condensed 2.1368e-04 4.0074e-04 6.4191e-03 rq_uz_clamped 6.9732e+01
+step1: W +0.158187 (08 +0.158187) clamped 2.6666e-01 (08 2.6666e-01) condensed 2.0231e-04 4.0359e-04 6.2697e-03 rq_uz_clamped 6.8642e+01
+mould_hot: W -0.264447 (08 -0.264447) clamped 2.6673e-01 (08 2.6673e-01) condensed 2.1307e-04 3.9263e-04 6.3458e-03 rq_uz_clamped 6.8680e+01
+step2: W +1.333441 (08 +1.333441) clamped 3.0891e-04 (08 3.0891e-04) condensed 3.0891e-04 5.2478e-04 7.5058e-03 rq_uz_clamped 4.1901e+01
+step3: W +0.946262 (08 +0.946262) clamped 2.3523e-01 (08 2.3523e-01) condensed 3.3567e-04 3.9530e-04 6.9271e-03 rq_uz_clamped 5.2322e+01

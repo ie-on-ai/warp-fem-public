@@ -1,0 +1,8 @@
+1d 2-D level 1 rel_err 2.40e-13
+1d 2-D level 2 rel_err 1.74e-13
+1d 2-D level 3 rel_err 7.05e-13
+1d 2-D level 4 rel_err 2.62e-12
+1d 3-D h 0.01 rel_err 1.37e-12
+1d 3-D h 0.005 rel_err 2.44e-12
+1d 3-D h 0.0033 rel_err 8.24e-12
+done 1d 0s

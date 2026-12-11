@@ -1,0 +1,12 @@
+C-ve-n12-c240: n=12 dofs=38043 free=37304 nqp=120960 setup 0s
+  ramp -> T=120.0 t=600  W=-0.244541  newton=20  assemble=89s factor=6s
+ RECORD pi_hot: W=-0.244541 K2/K1=0.9963653044819872 neg=0 maxprinE=1.88e-03
+  ramp -> T=25.0 t=11400  W=+0.127499  newton=502  assemble=2309s factor=13s
+ RECORD step1: W=+0.127499 K2/K1=0.9990134976051596 neg=0 maxprinE=3.12e-03
+  ramp -> T=125.0 t=12000  W=-0.263637  newton=528  assemble=2437s factor=18s
+ RECORD mould_hot: W=-0.263637 K2/K1=0.9957847974299923 neg=0 maxprinE=3.10e-03
+  ramp -> T=25.0 t=22800  W=+1.189748  newton=1246  assemble=5767s factor=36s
+ RECORD step2: W=+1.189748 K2/K1=0.966754035911083 neg=0 maxprinE=3.15e-03
+  ramp -> T=25.0 t=22800  W=+0.849281  newton=1252  assemble=5796s factor=39s
+ RECORD step3: W=+0.849281 K2/K1=0.9760179524623895 neg=0 maxprinE=3.08e-03
+C-ve-n12-c240 [ve n=12 dofs=38043 6594s] step1: W=+0.127499 step2: W=+1.189748 step3: W=+0.849281

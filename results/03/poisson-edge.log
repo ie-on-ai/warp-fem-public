@@ -1,0 +1,7 @@
+nu_a=0.2 nu_b=0.28 n=12 lx=7.5 nz=1 fit<=0.5: kappa fem +1.17839415e-03 closed +1.17780985e-03 rel +4.96e-04
+nu_a=0.3 nu_b=0.3 n=12 lx=7.5 nz=1 fit<=0.5: kappa fem +1.23991948e-03 closed +1.23991758e-03 rel +1.53e-06
+nu_a=0.0 nu_b=0.0 n=12 lx=7.5 nz=1 fit<=0.5: kappa fem +1.23991758e-03 closed +1.23991758e-03 rel -4.36e-09
+nu_a=0.2 nu_b=0.28 n=12 lx=15.0 nz=1 fit<=0.5: kappa fem +1.17801655e-03 closed +1.17780985e-03 rel +1.76e-04
+nu_a=0.2 nu_b=0.28 n=24 lx=15.0 nz=1 fit<=0.5: kappa fem +1.17810156e-03 closed +1.17780985e-03 rel +2.48e-04
+nu_a=0.2 nu_b=0.28 n=12 lx=7.5 nz=1 fit<=0.25: kappa fem +1.17837468e-03 closed +1.17780985e-03 rel +4.80e-04
+nu_a=0.2 nu_b=0.28 n=12 lx=7.5 nz=3 fit<=0.5: kappa fem +1.17842089e-03 closed +1.17780985e-03 rel +5.19e-04

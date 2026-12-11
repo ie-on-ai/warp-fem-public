@@ -1,0 +1,12 @@
+{
+ "note": "Numbers the site clip chen-wafer shows or its page states. Drawing settings from scripts/render_blender_chen_site.py (S_W, ZC, ZF, ZM, FPS); W values from results/07-chen-nonlinear.md lines 26-28; stage temperatures from results/05-chen2022-fowlp.md lines 110-117.",
+ "clip": {"seconds": 14.5, "about_seconds": 15, "fps": 30, "frames": 435, "final_hold_seconds": 2.0, "step_dots": 6},
+ "magnification": {"deflection": 40, "thickness_carrier": 12, "thickness_mould_and_dies": 12, "thickness_film": 150},
+ "wafer_diameter_mm": 300,
+ "stage_temperature_C": [25, 120, 25, 125, 25, 25],
+ "W_mm": {
+  "left_linear_model": [0.128, 1.493, 1.006],
+  "right_nonlinear_plate": [0.128, 1.192, 0.851],
+  "measured_chen_2022": [0.160, 0.887, 0.620]
+ }
+}

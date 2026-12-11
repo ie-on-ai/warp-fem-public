@@ -1,0 +1,1 @@
+done verdict prediction=not decidable under the protocol screening=fit items={'P1_heat': 'agrees', 'P2_return': 'not decidable', 'S1_order': 'agrees', 'S2a_up_sign': 'agrees', 'S2b_up_ratio': 'agrees', 'S2c_down_sign': 'agrees', 'S2d_down_ratio': 'agrees', 'P3_flux': 'disagrees'}

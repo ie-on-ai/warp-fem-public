@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+# Run logs are part of the campaign records; the global *.log ignore must not hide them.
+!results/**/*.log
+# Campaign 11: the Annex 71 data (CC BY-SA 4.0) and anything copied from it stay out of git.
+results/11/private/
+results/12/private/
+results/11B/private/
+# Campaign 14: downloaded public papers and figure crops stay out of git.
+results/14/private/
+# Campaign 15: per-day and per-interval data, downloaded files and run records of parts 15A and 15C stay out of git.
+results/15A/private/
+results/15C/private/
+# Campaign 16: downloaded figure images stay out of git.
+results/16/private/

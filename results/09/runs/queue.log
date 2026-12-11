@@ -1,0 +1,79 @@
+10:23:01 start chk-grad-n8-D0 free=76% :: (pre-hash, started by hand, logged afterwards from its .time/.log files) twin_grad_check.py N=8 D0 T25,100,150
+10:26:42 done chk-grad-n8-D0 rc=0 rss=1.28 :: AD 5.5 s, forward 3.9 s per pass; AD vs FD best-step rel diff <= 2.8e-6 on 4 unknowns incl. shrink
+10:27:08 start truth-n8 free=76% :: (pre-hash, started by hand, logged afterwards) twin_truth.py N=8, 10 designs x 3 T
+10:29:55 done truth-n8 rc=0 rss=1.24 :: 30 truth FEM + adjoint passes, 5.5 s each
+10:31:51 start emu-d0-n8 free=77% :: est=1.5GB .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d0-n8.json 8 0 5
+10:31:51 start emu-d2-n8 free=77% :: est=1.5GB .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d2-n8.json 8 2 5
+10:31:51 start emu-d1-n8 free=77% :: est=1.5GB .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d1-n8.json 8 1 5
+10:39:36 done emu-d1-n8 rc=0 rss=1.25 :: design 1 emulator nodes complete: 75 adjoint passes, 465 s
+10:39:37 done emu-d2-n8 rc=0 rss=1.26 :: design 2 emulator nodes complete: 75 adjoint passes, 466 s
+10:39:37 done emu-d0-n8 rc=0 rss=1.26 :: design 0 emulator nodes complete: 75 adjoint passes, 466 s
+10:39:38 start emu-d3-n8 free=78% :: est=1.5GB .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d3-n8.json 8 3 5
+10:39:41 start emu-d4-n8 free=77% :: est=1.5GB .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d4-n8.json 8 4 5
+10:39:44 start emu-d5-n8 free=77% :: est=1.5GB .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d5-n8.json 8 5 5
+10:47:16 done emu-d3-n8 rc=0 rss=1.25 :: design 3 emulator nodes complete: 75 adjoint passes, 457 s
+10:47:18 done emu-d4-n8 rc=0 rss=1.25 :: design 4 emulator nodes complete: 75 adjoint passes, 457 s
+10:47:19 start emu-d6-n8 free=77% :: est=1.5GB .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d6-n8.json 8 6 5
+10:47:22 start emu-d7-n8 free=77% :: est=1.5GB .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d7-n8.json 8 7 5
+10:47:22 done emu-d5-n8 rc=0 rss=1.24 :: design 5 emulator nodes complete: 75 adjoint passes, 458 s
+10:47:25 start emu-d8-n8 free=77% :: est=1.5GB .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d8-n8.json 8 8 5
+10:54:59 done emu-d6-n8 rc=0 rss=1.25 :: design 6 emulator nodes complete: 75 adjoint passes, 459 s
+10:55:00 start emu-d9-n8 free=76% :: est=1.5GB .venv/bin/python scripts/twin_emu_nodes.py results/09/runs/emu-d9-n8.json 8 9 5
+10:55:03 done emu-d7-n8 rc=0 rss=1.24 :: design 7 emulator nodes complete: 75 adjoint passes, 460 s
+10:55:03 start lad-regress-n8 free=77% :: est=1.5GB .venv/bin/python scripts/twin_lad_regress.py results/09/runs/lad-regress-n8.json
+10:55:07 done emu-d8-n8 rc=0 rss=1.25 :: design 8 emulator nodes complete: 75 adjoint passes, 461 s
+10:55:16 start lad-linear-n8 free=76% :: est=1.5GB .venv/bin/python scripts/twin_lad_linear.py results/09/runs/lad-linear-n8.json
+10:55:53 done lad-regress-n8 rc=0 rss=1.21 :: REGRESSION worst 0.00e+00 (accept 1e-09) -> PASS
+10:55:59 start lad-mesh-n8 free=78% :: est=1.5GB .venv/bin/python scripts/twin_lad_mesh.py results/09/runs/lad-mesh-n8.json 8
+10:56:08 done lad-linear-n8 rc=0 rss=1.22 :: LINEARITY worst 1.09e-12 (accept 1e-08) -> PASS
+10:56:12 done lad-mesh-n8 rc=0 rss=1.21 :: N=8 dofs=21675 T=150: W=+30.961843 um ptp=36.961825 um w/h=0.0618 (4 s, rss 1.21 GB)
+10:56:12 start lad-grad-n8-D5 free=76% :: est=1.5GB .venv/bin/python scripts/twin_grad_check.py results/09/runs/lad-grad-n8-D5.json 8 5 25 100 150
+10:56:16 start lad-mesh-n12 free=77% :: est=3GB .venv/bin/python scripts/twin_lad_mesh.py results/09/runs/lad-mesh-n12.json 12
+10:57:06 done lad-mesh-n12 rc=0 rss=3.52 :: N=12 dofs=46875 T=150: W=+30.145506 um ptp=36.740609 um w/h=0.0614 (17 s, rss 3.52 GB)
+10:57:09 start lad-crosscheck-n12 free=77% :: est=3GB .venv/bin/python scripts/twin_lad_crosscheck.py results/09/runs/lad-crosscheck-n12.json
+10:58:00 done lad-crosscheck-n12 rc=0 rss=3.53 :: CROSSCHECK worst rel ptp 2.49e-07 (accept 1e-05) -> PASS
+10:58:02 start lad-plate free=76% :: est=3GB .venv/bin/python scripts/twin_lad_plate.py results/09/runs/lad-plate.json
+10:58:47 done lad-plate rc=0 rss=2.70 :: PLATE CLOSED FORM -> PASS
+10:58:56 start lad-skfem-shrink-n12 free=78% :: est=3GB .venv/bin/python scripts/twin_lad_skfem_shrink.py results/09/runs/lad-skfem-shrink-n12.json
+11:00:14 done lad-grad-n8-D5 rc=0 rss=1.22 ::    shrink   AD -9.98127327e+04  FD1e-2 -9.98127327e+04  FD1e-3 -9.98127327e+04  best rel diff 2.0e-12
+11:00:24 done lad-skfem-shrink-n12 rc=0 rss=11.74 :: SHRINKAGE CROSSCHECK worst rel 2.23e-07 (accept 1e-05) -> PASS
+11:02:27 done emu-d9-n8 rc=0 rss=1.24 :: design 9 emulator nodes complete: 75 adjoint passes, 446 s
+11:02:52 start lad-mesh-n16 free=74% :: est=7.5GB .venv/bin/python scripts/twin_lad_mesh.py results/09/runs/lad-mesh-n16.json 16
+11:02:55 start emu-check-n8 free=75% :: est=1.5GB .venv/bin/python scripts/twin_emu_check.py results/09/runs/emu-check-n8.json 8
+11:02:59 start lad-zero-noise free=74% :: est=0.5GB .venv/bin/python scripts/twin_lad_zero_noise.py results/09/runs/lad-zero-noise.json
+11:02:59 done lad-zero-noise rc=0 rss=0.07 :: ZERO NOISE RECOVERY -> PASS
+11:03:02 start info-rank free=74% :: est=0.5GB .venv/bin/python scripts/twin_info_rank.py results/09/runs/info-rank.json
+11:03:02 done info-rank rc=0 rss=0.03 :: emulator Jacobian vs truth-n8 adjoint Jacobian (max over 27 x 4, relative to max): 1.43e-04
+11:05:09 done lad-mesh-n16 rc=0 rss=7.45 :: N=16 dofs=81675 T=150: W=+29.721530 um ptp=36.564240 um w/h=0.0611 (46 s, rss 7.45 GB)
+11:13:01 done emu-check-n8 rc=0 rss=1.24 :: EMULATOR CHECK max|dW| 5.685e-03 um (rms 2.27e-03); Jacobian column rel err [1.50e-05 8.36e-04 4.31e-07 1.50e-05] -> PASS
+11:13:07 start strat-seq free=76% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/strat-seq.json seq 1.0 1.0
+11:13:07 start strat-all free=76% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/strat-all.json all 1.0 1.0
+11:13:07 start strat-rand free=76% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/strat-rand.json rand 1.0 1.0
+11:13:08 done strat-all rc=0 rss=0.07 :: all: sigma=1.0 tolscale=1.0 median 27.0 q25 27.0 q75 27.0 min 27 max 27 not-reached(28) 0/100 (0 s)
+11:13:11 done strat-rand rc=0 rss=0.07 :: rand: sigma=1.0 tolscale=1.0 median 6.0 q25 4.0 q75 10.0 min 3 max 26 not-reached(28) 0/100 (3 s)
+11:13:11 done strat-seq rc=0 rss=0.07 :: seq: sigma=1.0 tolscale=1.0 median 3.0 q25 3.0 q75 4.0 min 3 max 22 not-reached(28) 0/100 (3 s)
+11:15:17 start sens-tol0.5 free=76% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/sens-tol0.5.json seq,rand,all 1.0 0.5
+11:15:17 start sens-sigma2.0 free=76% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/sens-sigma2.0.json seq,rand,all 2.0 1.0
+11:15:17 start sens-sigma0.5 free=76% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/sens-sigma0.5.json seq,rand,all 0.5 1.0
+11:15:17 start sens-tol2.0 free=76% :: est=0.5GB .venv/bin/python scripts/twin_strategies.py results/09/runs/sens-tol2.0.json seq,rand,all 1.0 2.0
+11:15:23 done sens-sigma2.0 rc=0 rss=0.07 :: all: sigma=2.0 tolscale=1.0 median 27.0 q25 27.0 q75 27.0 min 27 max 28 not-reached(28) 15/100 (0 s)
+11:15:23 done sens-tol0.5 rc=0 rss=0.07 :: all: sigma=1.0 tolscale=0.5 median 27.0 q25 27.0 q75 28.0 min 27 max 28 not-reached(28) 27/100 (0 s)
+11:15:23 done sens-sigma0.5 rc=0 rss=0.07 :: all: sigma=0.5 tolscale=1.0 median 27.0 q25 27.0 q75 27.0 min 27 max 27 not-reached(28) 0/100 (0 s)
+11:15:23 done sens-tol2.0 rc=0 rss=0.07 :: all: sigma=1.0 tolscale=2.0 median 27.0 q25 27.0 q75 27.0 min 27 max 27 not-reached(28) 0/100 (0 s)
+11:16:25 start live-adj-seed1000 free=76% :: est=1.5GB .venv/bin/python scripts/twin_live_adj.py results/09/runs/live-adj-seed1000.json 1000 6
+11:17:31 start stretch-size-n8 free=76% :: est=1.5GB .venv/bin/python scripts/twin_stretch_truth.py results/09/runs/stretch-size-n8.json 8 size
+11:19:58 done stretch-size-n8 rc=0 rss=1.26 :: design 9 T=150 s2=2e-04: W +24.4994 -> +28.2390  (dW +3.7396 um)
+11:20:41 start stretch-truth-s1e-3 free=76% :: est=1.5GB .venv/bin/python scripts/twin_stretch_truth.py results/09/runs/stretch-truth-s1e-3.json 8 truth 1e-3
+11:20:41 start stretch-truth-s4e-4 free=76% :: est=1.5GB .venv/bin/python scripts/twin_stretch_truth.py results/09/runs/stretch-truth-s4e-4.json 8 truth 4e-4
+11:22:49 done stretch-truth-s1e-3 rc=0 rss=1.23 :: design 9 T=150: W=+43.197260 ptp=44.621268
+11:22:50 done stretch-truth-s4e-4 rc=0 rss=1.23 :: design 9 T=150: W=+31.978566 ptp=36.518997
+11:23:15 start stretch-strat-s4e-4 free=76% :: est=0.5GB .venv/bin/python scripts/twin_stretch_strategies.py results/09/runs/stretch-strat-s4e-4.json results/09/runs/stretch-truth-s4e-4.json
+11:23:15 start stretch-strat-s1e-3 free=76% :: est=0.5GB .venv/bin/python scripts/twin_stretch_strategies.py results/09/runs/stretch-strat-s1e-3.json results/09/runs/stretch-truth-s1e-3.json
+11:23:25 done stretch-strat-s4e-4 rc=0 rss=0.12 :: s2=0.0004 all: counts median 27.0 IQR 27.0-27.0 not reached 7/100; k=27 error median [ 2.1243e-02 -5.2400e-02  1.2460e+00 -5.0152e-05] (tol [5.0e-02 1.1e-01 9.0e+00 2.1e-
+11:23:28 done stretch-strat-s1e-3 rc=0 rss=0.12 :: s2=0.001 all: counts median 28.0 IQR 27.0-28.0 not reached 55/100; k=27 error median [ 4.3989e-02 -1.1174e-01  4.7584e+00 -9.7711e-05] (tol [5.0e-02 1.1e-01 9.0e+00 2.1e-
+11:31:40 done live-adj-seed1000 rc=0 rss=1.28 :: LIVE ADJOINT seed 1000: 6/6 steps choose the same candidate as the emulator run
+11:31:52 start lad-grad-n12-D0 free=75% :: est=3.5GB .venv/bin/python scripts/twin_grad_check.py results/09/runs/lad-grad-n12-D0.json 12 0 25 100
+11:25:00 start report-numbers free=76% :: (run by hand, logged afterwards) .venv/bin/python scripts/twin_report_numbers.py
+11:25:08 done report-numbers rc=0 rss=0.1 :: derived numbers for the report (mesh order, w/h, paired differences, bound hits), analysis only; log results/09/runs/report-numbers.log
+11:41:44 done lad-grad-n12-D0 rc=0 rss=3.51 ::    shrink   AD -9.56103750e+04  FD1e-2 -9.56103750e+04  FD1e-3 -9.56103750e+04  best rel diff 4.3e-12
+11:50:00 note correction: four mis-launched sens-* attempts of 11:14:17 (ids with spaces, rc=1, no output) were deleted from this log at ~11:15 (done lines) and ~11:28 (start lines); verbatim text in queue-removed-lines.txt. Correct runs are the sens-* lines from 11:15:17.

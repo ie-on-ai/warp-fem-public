@@ -1,0 +1,8 @@
+18:18:27 start smoke03-b free=84% :: w1 {"vehicles": ["TV1", "TV2"], "n": 4} nx=2
+18:18:27 start smoke03-a free=84% :: w0 {"vehicles": ["TV1"], "n": 4} nx=0
+18:18:27 done smoke03-a rc=0 rss=0.28GB :: w0 0.7 s TV1=95.9506
+18:18:28 done smoke03-b rc=0 rss=0.31GB :: w1 1.4 s TV1=92.4182 TV2=79.7208
+18:18:28 start smoke04-b free=84% :: w1 {"h": 100.0, "grad": true, "final": "step3"} nx=2
+18:18:28 start smoke04-a free=84% :: w0 {"h": 100.0} nx=0
+18:18:33 done smoke04-a rc=0 rss=0.45GB :: w0 4.5 s step5 D=12661.39
+18:18:38 done smoke04-b rc=0 rss=1.12GB :: w1 9.6 s step5 D=12679.26 final=step3

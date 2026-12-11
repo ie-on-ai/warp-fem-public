@@ -1,0 +1,4 @@
+closed p=0.10 rel_diff levels 1-4: 9.47e-03 1.53e-03 1.06e-03 2.14e-03
+closed p=0.20 rel_diff levels 1-4: 2.73e-02 7.45e-03 1.66e-03 2.51e-04
+closed p=0.25 rel_diff levels 1-4: 3.67e-02 1.06e-02 2.62e-03 9.56e-05
+done closed 0s

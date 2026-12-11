@@ -1,0 +1,1 @@
+rand: sigma=2.0 tolscale=1.0 median 14.0 q25 7.0 q75 22.0 min 3 max 28 not-reached(28) 13/100 (3 s)

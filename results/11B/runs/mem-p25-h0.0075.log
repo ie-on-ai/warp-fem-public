@@ -1,0 +1,2 @@
+mem3d p=0.25 h=0.0075 nodes 50592
+done mem3d 1s

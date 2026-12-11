@@ -1,0 +1,99 @@
+{
+ "primary": {
+  "max_rel_diff_19_quantities": 0.0,
+  "max_abs_diff_series": 0.0,
+  "stored": "results/11/private/runs/pred-cmp-primary.npz",
+  "overrides": {},
+  "extra": {},
+  "wall_s": 65.24848103523254
+ },
+ "Rp-hi": {
+  "max_rel_diff_19_quantities": 0.0,
+  "max_abs_diff_series": 0.0,
+  "stored": "results/11/private/runs/pred-cmp-Rp-hi.npz",
+  "overrides": {
+   "Rp": 0.245
+  },
+  "extra": {},
+  "wall_s": 63.208104848861694
+ },
+ "Rp-lo": {
+  "max_rel_diff_19_quantities": 0.0,
+  "max_abs_diff_series": 0.0,
+  "stored": "results/11/private/runs/pred-cmp-Rp-lo.npz",
+  "overrides": {
+   "Rp": 0.115
+  },
+  "extra": {},
+  "wall_s": 60.805448055267334
+ },
+ "Rtop-hi": {
+  "max_rel_diff_19_quantities": 0.0,
+  "max_abs_diff_series": 0.0,
+  "stored": "results/11/private/runs/pred-cmp-Rtop-hi.npz",
+  "overrides": {
+   "Rtop": 0.12
+  },
+  "extra": {},
+  "wall_s": 59.8612847328186
+ },
+ "fscale-lo": {
+  "max_rel_diff_19_quantities": 0.0,
+  "max_abs_diff_series": 0.0,
+  "stored": "results/11/private/runs/pred-cmp-fscale-lo.npz",
+  "overrides": {},
+  "extra": {
+   "fscale": 0.95
+  },
+  "wall_s": 61.12943696975708
+ },
+ "items_of_11_primary": {
+  "P1 total ratio": {
+   "ours": 0.9974444856237716,
+   "stored": 0.9974444856237716,
+   "rel_diff": 0.0
+  },
+  "P2 median (K)": {
+   "ours": 0.21462834424833233,
+   "stored": 0.21462834424833233,
+   "rel_diff": 0.0
+  },
+  "P2 p90 (K)": {
+   "ours": 0.8699894443774872,
+   "stored": 0.8699894443774872,
+   "rel_diff": 0.0
+  },
+  "P3 mean difference (W/m2)": {
+   "ours": -0.6466660288768323,
+   "stored": -0.6466660288768323,
+   "rel_diff": 0.0
+  },
+  "S2 up model mean (W)": {
+   "ours": 1578.5521290839101,
+   "stored": 1578.5521290839101,
+   "rel_diff": 0.0
+  },
+  "S2 up model mean (W), s2-window-check": {
+   "ours": 1578.5521290839101,
+   "stored": 1578.5521290839101,
+   "rel_diff": 0.0
+  },
+  "S2 down model mean (W), protocol window": {
+   "ours": -791.0685366986983,
+   "stored": -791.0685366986983,
+   "rel_diff": 0.0
+  }
+ },
+ "slope_dP1_total_dRp": {
+  "wrapper": -120.2013599499255,
+  "stored_11_runs": -120.2013599499255,
+  "rel_diff": 0.0
+ },
+ "slope_small_step": {
+  "small": -124.2106016227827,
+  "range_secant": -120.2013599499255,
+  "rel_diff": 0.03335437864036983,
+  "step": "+-1 % of Rp"
+ },
+ "worst_rel_diff": 0.0
+}

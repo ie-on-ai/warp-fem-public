@@ -1,0 +1,1 @@
+paper-actual h=12.5 nzg=1 deg=2 thin_et=1.0 {} dofs 168777 297.8 s (factor 269.3 s) || step1: L -36.4 S -49.6 D -86.0 um (w/h 0.08) | step2: L +1261.5 S +1717.0 D +2978.5 um (w/h 2.61) | step3: L +7110.5 S +9595.8 D +16213.3 um (w/h 14.19) | step4: L +9250.7 S +12493.6 D +21152.3 um (w/h 18.51) | step5: L +10884.9 S +14712.9 D +24971.2 um (w/h 21.85)

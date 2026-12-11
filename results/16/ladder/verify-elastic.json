@@ -1,0 +1,86 @@
+{
+ "step": "elastic",
+ "checks": [
+  {
+   "name": "TV1 W (elastic limit) vs 03 stored json",
+   "got": 92.75611270218855,
+   "ref": 92.7561106846038,
+   "rel": 2.1751502227383677e-08,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "TV1 W (elastic limit) vs printed",
+   "got": 92.75611270218855,
+   "ref": 92.7561,
+   "rel": 1.3694181344278033e-07,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "TV2 W (elastic limit) vs 03 stored json",
+   "got": 78.98726394072553,
+   "ref": 78.98726240255056,
+   "rel": 1.9473709098392683e-08,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "TV2 W (elastic limit) vs printed",
+   "got": 78.98726394072553,
+   "ref": 78.9873,
+   "rel": 4.56519902292668e-07,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "TV3 W (elastic limit) vs 03 stored json",
+   "got": 66.99043248518296,
+   "ref": 66.99043121307882,
+   "rel": 1.898934101300073e-08,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "TV3 W (elastic limit) vs printed",
+   "got": 66.99043248518296,
+   "ref": 66.9904,
+   "rel": 4.849229586668625e-07,
+   "tol": 1e-06,
+   "ok": true
+  }
+ ],
+ "not_blind": true,
+ "W": {
+  "TV1": 92.75611270218855,
+  "TV2": 78.98726394072553,
+  "TV3": 66.99043248518296
+ },
+ "timing": {
+  "TV1": {
+   "pre_s": 10.601345582981594,
+   "residual": 0.831658124923706,
+   "n_factor": 1,
+   "solve": 9.612185874953866,
+   "cg_iters": 24,
+   "total": 26.449519665911794
+  },
+  "TV2": {
+   "pre_s": 10.502404000028037,
+   "residual": 0.7855215418385342,
+   "n_factor": 1,
+   "solve": 9.04435766604729,
+   "cg_iters": 24,
+   "total": 25.74992037494667
+  },
+  "TV3": {
+   "pre_s": 10.506306208088063,
+   "residual": 0.7927286658668891,
+   "n_factor": 1,
+   "solve": 9.455680250073783,
+   "cg_iters": 24,
+   "total": 26.145167125039734
+  }
+ },
+ "all_pass": true
+}

@@ -1,0 +1,8 @@
+main written 33
+studies written 4
+{"workers": 3, "threads": 4, "jobs": 33, "rc": [0, 0, 0]}
+{"workers": 3, "threads": 4, "jobs": 4, "rc": [0, 0, 0]}
+N = 16: extrapolated peak 3.25 GB (exponent -0.00) <= 8 GB: run
+mesh16 written 1
+{"workers": 1, "threads": 6, "jobs": 1, "rc": [0]}
+report written; missing: []

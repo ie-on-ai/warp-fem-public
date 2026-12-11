@@ -1,0 +1,7 @@
+step 1: live-adjoint choice 21 (design 7, T 25), emulator-run choice 21; max |J_emu - J_live| / max|J| = 2.68e-04  (155 s)
+step 2: live-adjoint choice 17 (design 5, T 150), emulator-run choice 17; max |J_emu - J_live| / max|J| = 2.69e-04  (161 s)
+step 3: live-adjoint choice 16 (design 5, T 100), emulator-run choice 16; max |J_emu - J_live| / max|J| = 2.63e-04  (157 s)
+step 4: live-adjoint choice 15 (design 5, T 25), emulator-run choice 15; max |J_emu - J_live| / max|J| = 2.39e-04  (147 s)
+step 5: live-adjoint choice 0 (design 0, T 25), emulator-run choice 0; max |J_emu - J_live| / max|J| = 2.68e-04  (147 s)
+step 6: live-adjoint choice 23 (design 7, T 150), emulator-run choice 23; max |J_emu - J_live| / max|J| = 2.55e-04  (147 s)
+LIVE ADJOINT seed 1000: 6/6 steps choose the same candidate as the emulator run

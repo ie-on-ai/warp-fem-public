@@ -1,0 +1,36 @@
+warp 1.19.0, device cpu, scipy SuperLU for the linear solves
+exact (sympy): kappa = +7.137344208069e-04; bt.timoshenko_curvature = +7.137344208069e-04
+  dkappa/dalpha_EMC  exact = +9.645059740634e+01
+  dkappa/dE_EMC      exact = +1.936146516428e-08
+  dkappa/ddT         exact = -7.137344208069e-06
+  dkappa/dt_EMC      exact = +1.400538028673e-03
+  dkappa/dE_Si       exact = -2.978686948351e-09
+  dkappa/dalpha_Si   exact = -9.645059740634e+01
+  dkappa/dt_Si       exact = -2.267791658818e-03
+  dkappa/dnu_Si      exact = +0.000000000000e+00
+  dkappa/dnu_EMC     exact = +0.000000000000e+00
+warm-up (incl. JIT compile or cache load): 3.73 s
+
+== level 1: 1+1 rows x 25 cols, 510 dofs; kappa +7.137344208920e-04 (01 model +7.137344208922e-04, rel err vs exact +1.19e-10)
+   AD timings: total 0.0033 s | setup 0.0009 assembly(K+R) 0.0011 to_scipy 0.0002 factor 0.0003 solve_fwd 0.0000 solve_adj 0.0000 backward kernels 0.0007
+   t_EMC: stretch field +1.4005380295e-03, top-only field +1.4005380295e-03; max|dkappa/dX_x| 1.028e-04
+   forward only (no tape): 0.0024 s
+   param        AD (warp tape+adjoint)                exact    rel err           FD h=0.001    rel err           FD h=1e-05    rel err  (th/k) dk/dth
+   alpha_EMC       +9.645059741785e+01  +9.645059740634e+01  +1.19e-10                                                                      +1.351351
+   E_EMC           +1.936146516259e-08  +1.936146516428e-08  -8.73e-11                                                                      +0.542540
+   dT              -7.137344208922e-06  -7.137344208069e-06  +1.19e-10  -7.137344209728e-06  +2.32e-10  -7.137344153034e-06  -7.71e-09      +1.000000
+   t_EMC           +1.400538029548e-03  +1.400538028673e-03  +6.25e-10                                                                      +0.588680
+   E_Si            -2.978686947920e-09  -2.978686948351e-09  -1.44e-10                                                                      -0.542540
+   alpha_Si        -9.645059741782e+01  -9.645059740634e+01  +1.19e-10                                                                      -0.351351
+   t_Si            -2.267791658829e-03  -2.267791658818e-03  +4.91e-12                                                                      -1.588680
+   nu_Si           -2.961225429049e-13  +0.000000000000e+00        n/a                                                                      -0.000000
+   nu_EMC          +1.758631688669e-13  +0.000000000000e+00        n/a                                                                      +0.000000
+
+== Newton on t_EMC for kappa = kappa0/2 = +3.5686721040e-04 (level 1); exact root of the formula (sympy nsolve from 0.1): t_EMC = 0.127733401425 mm
+   iter 0: t_EMC = 0.300000000000 mm, kappa = +7.1373442089e-04, (kappa-target)/target = +1.000e+00, dkappa/dt_EMC = +1.400538e-03
+   iter 1: t_EMC = 0.045192773806 mm, kappa = +1.2658802092e-04, (kappa-target)/target = -6.453e-01, dkappa/dt_EMC = +2.843449e-03
+   iter 2: t_EMC = 0.126178631623 mm, kappa = +3.5272648339e-04, (kappa-target)/target = -1.160e-02, dkappa/dt_EMC = +2.666960e-03
+   iter 3: t_EMC = 0.127731233612 mm, kappa = +3.5686144508e-04, (kappa-target)/target = -1.616e-05, dkappa/dt_EMC = +2.659512e-03
+   iter 4: t_EMC = 0.127733401426 mm, kappa = +3.5686721046e-04, (kappa-target)/target = +1.580e-10, dkappa/dt_EMC = +2.659501e-03
+   iter 5: t_EMC = 0.127733401405 mm, kappa = +3.5686721045e-04, (kappa-target)/target = +1.181e-10, dkappa/dt_EMC = +2.659501e-03
+   final t_EMC - exact root = -1.961e-11 mm

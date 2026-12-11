@@ -1,0 +1,3 @@
+primary        q_up order 200 dT_s order 200 gap 0.0000
+alt: distinct q_up orders 1, dT_s orders 1
+done alt 0s

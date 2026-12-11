@@ -1,0 +1,24 @@
+small load el (CTE x 1e-3, n = 8): nonlinear/linear - 1 = +2.14e-07 +6.99e-05 +3.87e-05
+small load ve (CTE x 1e-3, n = 8): nonlinear/linear - 1 = -6.60e-08 +5.65e-05 +2.87e-05
+check substep_dT5_vs_dT10_n8_el: -2.00e-12 -8.47e-14 -7.78e-13
+check through_thickness_z2_vs_z1_n12_el: +3.84e-12 -4.22e-06 -9.12e-06
+check timestep_c240_vs_c120_n12_ve: +2.70e-05 +6.56e-05 +5.72e-05
+check through_thickness_z2_vs_z1_n12_ve: +5.84e-12 -4.72e-06 -1.02e-05
+== VE  solid n = 16 against 07's plate (agreement rule 1 %)
+  step1: W_solid 0.127494  W_plate 0.127951  plate/solid-1 +0.3583%  AGREE  mesh err |W16-W24| 6.15e-07  robust=True  | 05 linear 0.1284 (solid/lin 0.993)  meas x0.797 in +-25 %  w/t 0.161
+  step2: W_solid 1.190054  W_plate 1.192260  plate/solid-1 +0.1854%  AGREE  mesh err |W16-W24| 4.45e-04  robust=True  | 05 linear 1.4927 (solid/lin 0.797)  meas x1.342 out of +-25 %  w/t 0.920
+  step3: W_solid 0.849391  W_plate 0.850708  plate/solid-1 +0.1551%  AGREE  mesh err |W16-W24| 2.09e-04  robust=True  | 05 linear 1.0058 (solid/lin 0.845)  meas x1.370 out of +-25 %  w/t 0.814
+== EL  solid n = 16 against 07's plate (agreement rule 1 %)
+  step1: W_solid 0.158179  W_plate 0.158654  plate/solid-1 +0.3001%  AGREE  mesh err richardson 2.14e-06  robust=True  | 05 linear 0.1600 (solid/lin 0.989)  meas x0.989 in +-25 %  w/t 0.199
+  step2: W_solid 1.334183  W_plate 1.337052  plate/solid-1 +0.2150%  AGREE  mesh err richardson 1.78e-03  robust=True  | 05 linear 1.7596 (solid/lin 0.758)  meas x1.504 out of +-25 %  w/t 1.031
+  step3: W_solid 0.946496  W_plate 0.948244  plate/solid-1 +0.1847%  AGREE  mesh err richardson 7.74e-03  robust=False  | 05 linear 1.1587 (solid/lin 0.817)  meas x1.527 out of +-25 %  w/t 0.907
+verdict: plate confirmed in full
+profiles step 2 el: max |plate - solid| axis 0.0023 mm (0.17% of W), diagonal 0.0033 mm (0.25%)
+profiles step 2 ve: max |plate - solid| axis 0.0018 mm (0.15% of W), diagonal 0.0025 mm (0.21%)
+mesh el n=8: 0.158187 1.333441 0.946262
+mesh el n=12: 0.158181 1.333800 0.946343
+mesh el n=16: 0.158179 1.334183 0.946496
+mesh el n=24: 0.158178 1.334610 0.946706
+mesh ve n=12: 0.127495 1.189670 0.849233
+mesh ve n=16: 0.127494 1.190054 0.849391
+mesh ve n=24: 0.127494 1.190499 0.849600

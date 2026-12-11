@@ -1,0 +1,16 @@
+== design 5 (0.45, 0.15) N=8 dofs=21675 setup 0.0 s
+-- T=25 W=-9.035177 (fw -9.035177) ptp=26.313538  AD 6.4 s  forward 4.2 s  rss 1.22 GB
+   emc_cte  AD -3.33241235e+02  FD1e-2 -3.33241235e+02  FD1e-3 -3.33241234e+02  best rel diff 5.6e-12
+   emc_E    AD -1.04903951e+02  FD1e-2 -1.04909508e+02  FD1e-3 -1.04904147e+02  best rel diff 1.9e-06
+   T_bond   AD +2.12201871e+00  FD1e-2 +2.12201688e+00  FD1e-3 +2.12201878e+00  best rel diff 3.2e-08
+   shrink   AD -1.13299187e+05  FD1e-2 -1.13299187e+05  FD1e-3 -1.13299187e+05  best rel diff 2.1e-11
+-- T=100 W=-43.968510 (fw -43.968510) ptp=48.131225  AD 6.1 s  forward 4.2 s  rss 1.22 GB
+   emc_cte  AD -2.26507701e+02  FD1e-2 -2.26507701e+02  FD1e-3 -2.26507701e+02  best rel diff 1.0e-12
+   emc_E    AD -6.70493112e+01  FD1e-2 -6.70529819e+01  FD1e-3 -6.70494910e+01  best rel diff 2.7e-06
+   T_bond   AD +2.12116282e+00  FD1e-2 +2.12116100e+00  FD1e-3 +2.12116289e+00  best rel diff 3.2e-08
+   shrink   AD -1.12341079e+05  FD1e-2 -1.12341079e+05  FD1e-3 -1.12341079e+05  best rel diff 2.2e-11
+-- T=150 W=8.885666 (fw 8.885666) ptp=22.509350  AD 5.8 s  forward 4.0 s  rss 1.22 GB
+   emc_cte  AD -8.49655887e+01  FD1e-2 -8.49655887e+01  FD1e-3 -8.49655887e+01  best rel diff 6.7e-13
+   emc_E    AD -3.62819465e+01  FD1e-2 -3.62831752e+01  FD1e-3 -3.62821175e+01  best rel diff 4.7e-06
+   T_bond   AD +2.12107868e+00  FD1e-2 +2.12107686e+00  FD1e-3 +2.12107875e+00  best rel diff 3.2e-08
+   shrink   AD -9.98127327e+04  FD1e-2 -9.98127327e+04  FD1e-3 -9.98127327e+04  best rel diff 2.0e-12

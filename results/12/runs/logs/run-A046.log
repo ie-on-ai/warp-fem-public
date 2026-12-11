@@ -1,0 +1,2 @@
+P A046 overrides {"L": 103.0, "Rp": 0.115, "Rtop": 0.12, "dT_room": 0.21, "lam_scr": 1.2} extra {"dtsup": 0.0, "fscale": 1.05}
+done A046 wall 67s heat_total_kWh 184.376

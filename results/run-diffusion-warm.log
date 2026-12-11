@@ -1,0 +1,40 @@
+Warp 1.19.0 initialized:
+   CUDA not enabled in this build
+   Devices:
+     "cpu"      : "arm"
+   Kernel cache:
+     ~/Library/Caches/warp/1.19.0
+Module warp._src.fem.space.restriction.dyn.fill_element_node_indices_705d2fe1 cea050d load on device 'cpu' took 0.65 ms  (cached)
+Module warp.fem.utils 72d338f load on device 'cpu' took 0.11 ms  (cached)
+Module warp.fem.space.restriction c8c4e6f load on device 'cpu' took 0.08 ms  (cached)
+Module __main__.linear_form_1722f245 c27507e load on device 'cpu' took 0.17 ms  (cached)
+Module warp._src.fem.field.virtual.dyn.dispatch_linear_kernel_fn_6689062f c465bc6 load on device 'cpu' took 0.11 ms  (cached)
+Module __main__.diffusion_form_324d2c15 d046e5f load on device 'cpu' took 0.11 ms  (cached)
+Module warp._src.fem.field.virtual.dyn.dispatch_bilinear_kernel_fn_192e35cd 5613c02 load on device 'cpu' took 0.10 ms  (cached)
+Module _bsr_accumulate_triplet_values_89c51218 435d473 load on device 'cpu' took 0.16 ms  (cached)
+Module warp._src.fem.space.restriction.dyn.fill_element_node_indices_3d04ed1f aa1ba46 load on device 'cpu' took 0.12 ms  (cached)
+Module __main__.y_boundary_projector_form_79cf4984 14638aa load on device 'cpu' took 0.15 ms  (cached)
+Module __main__.y_boundary_value_form_e6d7df00 ac6b46f load on device 'cpu' took 0.11 ms  (cached)
+Module warp.fem.dirichlet ca9b0d2 load on device 'cpu' took 0.10 ms  (cached)
+Module make_bsr_mv_kernel__locals__bsr_mv_kernel_3f0c6c5c 41ce57c load on device 'cpu' took 0.09 ms  (cached)
+Module warp.fem.linalg a889b2f load on device 'cpu' took 0.08 ms  (cached)
+Module warp.sparse 28a4ccb load on device 'cpu' took 0.14 ms  (cached)
+Module _bsr_assign_copy_blocks_25808539 67ad333 load on device 'cpu' took 0.07 ms  (cached)
+Module make_bsr_mm_count_coeffs__locals__bsr_mm_count_coeffs_65a0dbd4 663e62b load on device 'cpu' took 0.10 ms  (cached)
+Module _bsr_axpy_add_block_afd50a07 dd4d7a8 load on device 'cpu' took 0.11 ms  (cached)
+Module _bsr_mm_compute_values_e9110762 5b979fa load on device 'cpu' took 0.11 ms  (cached)
+Module _bsr_get_diag_kernel_5fe2732f fe204cc load on device 'cpu' took 0.16 ms  (cached)
+Module _extract_inverse_diagonal_scalar_fd2a1187 8675876 load on device 'cpu' took 0.09 ms  (cached)
+Module _create_tiled_dot_kernels__locals__block_dot_kernel_ade8352a f777f27 load on device 'cpu' took 0.09 ms  (cached)
+Module _create_tiled_dot_kernels__locals__block_sum_kernel_04a92477 9b58765 load on device 'cpu' took 0.08 ms  (cached)
+Module warp.optim.linear 547bb1a load on device 'cpu' took 0.12 ms  (cached)
+Module _diag_mv_kernel_55845888 59230c5 load on device 'cpu' took 0.08 ms  (cached)
+cg: at iteration 0 error = 	 212.35330414488493  	 tol: 0.021235329785207535
+cg: at iteration 10 error = 	 19.20304633451137  	 tol: 0.021235329785207535
+cg: at iteration 20 error = 	 9.500202377573004  	 tol: 0.021235329785207535
+cg: at iteration 30 error = 	 5.897979920682622  	 tol: 0.021235329785207535
+cg: at iteration 40 error = 	 5.058425582388121  	 tol: 0.021235329785207535
+cg: at iteration 50 error = 	 4.057022627731907  	 tol: 0.021235329785207535
+cg: at iteration 60 error = 	 4.2366982030607705  	 tol: 0.021235329785207535
+cg: at iteration 70 error = 	 0.006426174012224164  	 tol: 0.021235329785207535
+cg: terminated after 70 iterations with error = 	 0.006426174012224164 (OK)

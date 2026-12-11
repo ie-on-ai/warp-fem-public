@@ -1,0 +1,41 @@
+# id  est_GB  what   (first column = run id; every planned run; pre-hash runs first)
+chk-grad-n8-D0 1.5 pre-hash: adjoint vs FD, TV1 N=8, 3 temperatures (not blind)
+truth-n8 1.5 pre-hash: truth FEM + adjoint Jacobian, 10 designs x 3 T, N=8 (not blind)
+lad-regress-n8 1.5 twin kernel s=0 vs 03 kernel, TV1-3
+lad-crosscheck-n12 3 compat N=12 vs stored scikit-fem S4, TV1-3
+lad-skfem-shrink-n12 3 shrinkage cross-code: scikit-fem with eigenstrain vs warp, TV1
+lad-plate 3 three-layer plate closed form with shrinkage and T2
+lad-grad-n8-D5 1.5 adjoint vs FD, design 5, N=8
+lad-grad-n12-D0 3.5 adjoint vs FD, TV1, N=12
+lad-linear-n8 1.5 linearity in (cte, s)
+lad-mesh-n8 1.5 mesh study, TV1 truth values, 3 T
+lad-mesh-n12 3 mesh study
+lad-mesh-n16 5 mesh study
+emu-d0-n8 1.5 emulator nodes design 0 (25 nodes x 3 T adjoint)
+emu-d1-n8 1.5 emulator nodes design 1
+emu-d2-n8 1.5 emulator nodes design 2
+emu-d3-n8 1.5 emulator nodes design 3
+emu-d4-n8 1.5 emulator nodes design 4
+emu-d5-n8 1.5 emulator nodes design 5
+emu-d6-n8 1.5 emulator nodes design 6
+emu-d7-n8 1.5 emulator nodes design 7
+emu-d8-n8 1.5 emulator nodes design 8
+emu-d9-n8 1.5 emulator nodes held-out design
+emu-check-n8 1.5 off-grid FEM+adjoint points vs emulator
+lad-zero-noise 0.5 zero noise, all 27 candidates
+info-rank 0.5 J^T J rank / condition at truth
+strat-seq 0.5 sequential D-optimal, 100 seeds
+strat-rand 0.5 random order, 100 seeds
+strat-all 0.5 all candidates, 100 seeds
+sens-sigma0.5 0.5 sensitivity sigma 0.5 um
+sens-sigma2.0 0.5 sensitivity sigma 2.0 um
+sens-tol0.5 0.5 sensitivity tolerances x0.5
+sens-tol2.0 0.5 sensitivity tolerances x2
+live-adj-seed1000 1.5 sequential with live adjoint Jacobians, one seed
+stretch-size-n8 1.5 stretch sizing of s2 (declared before the stretch hash)
+stretch-truth-s4e-4 1.5 truth FEM with s2 = 4e-4, 30 cases
+stretch-truth-s1e-3 1.5 truth FEM with s2 = 1e-3, 30 cases
+stretch-strat-s4e-4 0.5 three strategies, 100 seeds, under model error
+stretch-strat-s1e-3 0.5 three strategies, 100 seeds, under model error
+report-numbers 0.5 derived numbers for the report (analysis only)
+# NOT RUN (declared): lad-mesh-n24 (estimated 16-20 GB from N=8/12/16 RSS 1.2/3.5/7.45 GB, above the 8 GB per-solve budget); the mesh study has N=8,12,16

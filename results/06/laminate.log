@@ -1,0 +1,23 @@
+| step | region | A11 (N/mm) | A12 (N/mm) | B11 (N) | D11 (N mm) | D12 (N mm) | N* (N/mm) | M* (N) | kappa_lin (1/m) | areal mass (kg/m2) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | outside | 8.91220e+04 | 1.96091e+04 | 4.90798e+04 | 3.60379e+04 | 7.93104e+03 | +0.0405 | +0.0445 | -0.00202 | 2.6443 |
+| 1 | inside | 8.91220e+04 | 1.96091e+04 | 4.90798e+04 | 3.60379e+04 | 7.93104e+03 | +0.0405 | +0.0445 | -0.00202 | 2.6443 |
+| 2 | outside | 8.91570e+04 | 1.96196e+04 | 4.91186e+04 | 3.60808e+04 | 7.94390e+03 | -0.5304 | -0.5874 | +0.02682 | 2.6570 |
+| 2 | inside | 8.91570e+04 | 1.96196e+04 | 4.91186e+04 | 3.60808e+04 | 7.94390e+03 | -0.5304 | -0.5874 | +0.02682 | 2.6570 |
+| 3 | outside | 8.92070e+04 | 1.96346e+04 | 4.91745e+04 | 3.61433e+04 | 7.96265e+03 | -1.3458 | -1.4991 | +0.06867 | 2.6750 |
+| 3 | inside | 8.95314e+04 | 1.97519e+04 | 4.95366e+04 | 3.65475e+04 | 8.10884e+03 | -1.2006 | -1.3371 | +0.06021 | 2.6933 |
+| 4 | outside | 8.92420e+04 | 1.96451e+04 | 4.92140e+04 | 3.61880e+04 | 7.97604e+03 | -1.9166 | -2.1436 | +0.09840 | 2.6877 |
+| 4 | inside | 8.96391e+04 | 1.97887e+04 | 4.96580e+04 | 3.66844e+04 | 8.15563e+03 | -1.7396 | -1.9457 | +0.08751 | 2.7100 |
+| 5 | outside | 8.92770e+04 | 1.96556e+04 | 4.92538e+04 | 3.62333e+04 | 7.98964e+03 | -2.4874 | -2.7933 | +0.12849 | 2.7003 |
+| 5 | inside | 8.97116e+04 | 1.98128e+04 | 4.97405e+04 | 3.67783e+04 | 8.18678e+03 | -2.2936 | -2.5763 | +0.11591 | 2.7248 |
+glass  t  1100.00 um  inside: glass(glass, f=1, T0=25 C) | outside: glass(glass, f=1, T0=25 C)
+wal    t     0.91 um  inside: wal(wal, f=1, T0=360 C) | outside: wal(wal, f=1, T0=360 C)
+rel    t     1.56 um  inside: rel(rel, f=1, T0=230 C) | outside: rel(rel, f=1, T0=230 C)
+rp1    t     9.10 um  inside: diel(pi1, f=1, T0=230 C) | outside: diel(pi1, f=1, T0=230 C)
+rm1    t     9.10 um  inside: cu(cu1, f=0.2660, T0=25 C) + diel(pi2, f=0.7340, T0=230 C) | outside: diel(pi2, f=1, T0=230 C)
+rp2    t     3.90 um  inside: diel(pi2, f=1, T0=230 C) | outside: diel(pi2, f=1, T0=230 C)
+rm2    t     5.20 um  inside: cu(cu2, f=0.1043, T0=25 C) + diel(pi3, f=0.8957, T0=230 C) | outside: diel(pi3, f=1, T0=230 C)
+rp3    t     3.90 um  inside: diel(pi3, f=1, T0=230 C) | outside: diel(pi3, f=1, T0=230 C)
+rm3    t     5.20 um  inside: cu(cu3, f=0.0539, T0=25 C) + diel(pi4, f=0.9461, T0=230 C) | outside: diel(pi4, f=1, T0=230 C)
+rp4    t     3.90 um  inside: diel(pi4, f=1, T0=230 C) | outside: diel(pi4, f=1, T0=230 C)
+N*, M*: thermal + birth-strain resultants at 25 C (N = A eps0 + B kappa - N*), x-component; M* about the glass bottom. kappa_lin: free laminate, small deflection, + = corners up.

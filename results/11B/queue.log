@@ -1,0 +1,146 @@
+04:06:22 start v-1d free=81% :: scripts/kfloor_verify.py 1d results/11B/runs/verify-1d.json
+04:06:23 done v-1d rc=0 rss=0.17GB :: rss=0.17 footprint=0.13 done 1d 0s
+04:06:23 start v-closed free=81% :: scripts/kfloor_verify.py closed results/11B/runs/verify-closed.json
+04:06:23 done v-closed rc=0 rss=0.17GB :: rss=0.17 footprint=0.14 done closed 0s
+04:06:36 start v-1d free=81% :: scripts/kfloor_verify.py 1d results/11B/runs/verify-1d.json
+04:06:36 done v-1d rc=0 rss=0.16GB :: rss=0.16 footprint=0.13 done 1d 0s
+04:06:36 start v-closed free=81% :: scripts/kfloor_verify.py closed results/11B/runs/verify-closed.json
+04:06:37 done v-closed rc=0 rss=0.17GB :: rss=0.17 footprint=0.14 done closed 0s
+04:06:37 start v-straight free=81% :: scripts/kfloor_verify.py straight results/11B/runs/verify-straight.json
+04:06:38 done v-straight rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done straight 0s
+04:06:42 start v-mesh2d free=81% :: scripts/kfloor_verify.py mesh2d results/11B/runs/verify-mesh2d.json
+04:06:43 done v-mesh2d rc=0 rss=0.17GB :: rss=0.17 footprint=0.14 done mesh2d 0s
+04:06:43 start v-circuit3d free=81% :: scripts/kfloor_verify.py circuit3d results/11B/runs/verify-circuit3d.json
+04:07:04 done v-circuit3d rc=0 rss=2.97GB :: rss=2.97 footprint=2.94 done circuit3d 21s
+04:07:11 start mem-p25-h0.0075 free=81% :: scripts/kfloor_verify.py mem3d results/11B/runs/mem-p25-h0.0075.json 0.25 0.0075 0.5
+04:07:12 done mem-p25-h0.0075 rc=0 rss=0.3GB :: rss=0.3 footprint=0.27 done mem3d 1s
+04:07:12 start mem-p25-h0.005 free=81% :: scripts/kfloor_verify.py mem3d results/11B/runs/mem-p25-h0.005.json 0.25 0.005 0.5
+04:07:16 done mem-p25-h0.005 rc=0 rss=0.76GB :: rss=0.76 footprint=0.73 done mem3d 4s
+04:07:16 start mem-p10-h0.0075 free=81% :: scripts/kfloor_verify.py mem3d results/11B/runs/mem-p10-h0.0075.json 0.10 0.0075 0.5
+04:07:18 done mem-p10-h0.0075 rc=0 rss=0.2GB :: rss=0.2 footprint=0.17 done mem3d 1s
+04:07:18 start mem-p10-h0.005 free=81% :: scripts/kfloor_verify.py mem3d results/11B/runs/mem-p10-h0.005.json 0.10 0.005 0.5
+04:07:21 done mem-p10-h0.005 rc=0 rss=0.38GB :: rss=0.38 footprint=0.35 done mem3d 3s
+04:08:37 start selftest-rank free=81% :: scripts/kfloor_rank.py selftest results/11B/runs/selftest-rank.json
+04:08:38 done selftest-rank rc=0 rss=0.14GB :: rss=0.14 footprint=0.11 selftest rows 3 monotone drop: True
+04:10:09 start mem-p25-h0.00333 free=81% :: scripts/kfloor_verify.py mem3d results/11B/runs/mem-p25-h0.00333.json 0.25 0.0033333 0.5
+04:10:29 done mem-p25-h0.00333 rc=0 rss=3.27GB :: rss=3.27 footprint=3.24 done mem3d 19s
+04:13:01 hash written (19:12:57Z); first ranking run follows
+04:13:02 start rank-primary free=81% :: scripts/kfloor_rank.py primary results/11B/runs/rank-primary.json
+04:13:02 done rank-primary rc=0 rss=0.17GB :: rss=0.17 footprint=0.14 done primary 0s
+04:13:02 start rank-oat free=81% :: scripts/kfloor_rank.py oat results/11B/runs/rank-oat.json
+04:13:10 done rank-oat rc=0 rss=0.19GB :: rss=0.19 footprint=0.16 done oat 8s
+04:13:10 start rank-alt free=81% :: scripts/kfloor_rank.py alt results/11B/runs/rank-alt.json
+04:13:11 done rank-alt rc=0 rss=0.17GB :: rss=0.17 footprint=0.14 done alt 0s
+04:13:11 start rank-joint free=81% :: scripts/kfloor_rank.py joint results/11B/runs/rank-joint.json
+04:13:28 done rank-joint rc=0 rss=0.2GB :: rss=0.2 footprint=0.16 done joint 16s
+04:13:28 start select3d free=81% :: scripts/kfloor_run3d.py select results/11B/runs/rank-primary.json results/11B/runs/select3d.json
+04:13:29 done select3d rc=0 rss=0.13GB :: rss=0.13 footprint=0.1 selection {'top_pick': '100', 'tops': ['100'], 'low': '250', 'selected': ['100', '250'], 'single_top_pick': True}
+04:13:32 start solve3d-100-7.5 free=81% :: scripts/kfloor_run3d.py solve 100 7.5 results/11B/runs/solve3d-100-7.5.json
+04:13:33 done solve3d-100-7.5 rc=0 rss=0.2GB :: rss=0.2 footprint=0.17 pitch 100 h 7.50 mm: nodes 20672, 3-D vs 2-D q_up 5.20e-03 dT_s 6.09e-02, water vs slab 3.7e-08, fp 28 cg 2985, 1 s
+04:13:33 start solve3d-100-5 free=81% :: scripts/kfloor_run3d.py solve 100 5 results/11B/runs/solve3d-100-5.json
+04:13:36 done solve3d-100-5 rc=0 rss=0.38GB :: rss=0.38 footprint=0.35 pitch 100 h 5.00 mm: nodes 62620, 3-D vs 2-D q_up 1.51e-03 dT_s 5.26e-02, water vs slab 2.3e-08, fp 29 cg 4436, 3 s
+04:13:36 start solve3d-100-3.3333 free=81% :: scripts/kfloor_run3d.py solve 100 3.3333 results/11B/runs/solve3d-100-3.3333.json
+04:13:50 done solve3d-100-3.3333 rc=0 rss=1.4GB :: rss=1.4 footprint=1.37 pitch 100 h 3.33 mm: nodes 216383, 3-D vs 2-D q_up 2.64e-03 dT_s 5.33e-02, water vs slab 2.1e-08, fp 29 cg 6734, 13 s
+04:13:50 start solve3d-250-7.5 free=81% :: scripts/kfloor_run3d.py solve 250 7.5 results/11B/runs/solve3d-250-7.5.json
+04:13:52 done solve3d-250-7.5 rc=0 rss=0.3GB :: rss=0.3 footprint=0.27 pitch 250 h 7.50 mm: nodes 50592, 3-D vs 2-D q_up 1.15e-02 dT_s 2.34e-02, water vs slab 2.7e-08, fp 13 cg 1707, 1 s
+04:13:52 start solve3d-250-5 free=81% :: scripts/kfloor_run3d.py solve 250 5 results/11B/runs/solve3d-250-5.json
+04:13:56 done solve3d-250-5 rc=0 rss=0.76GB :: rss=0.76 footprint=0.73 pitch 250 h 5.00 mm: nodes 153520, 3-D vs 2-D q_up 3.80e-03 dT_s 1.41e-02, water vs slab 2.4e-08, fp 13 cg 2546, 4 s
+04:13:56 start solve3d-250-3.3333 free=81% :: scripts/kfloor_run3d.py solve 250 3.3333 results/11B/runs/solve3d-250-3.3333.json
+04:14:16 done solve3d-250-3.3333 rc=0 rss=3.27GB :: rss=3.27 footprint=3.24 pitch 250 h 3.33 mm: nodes 535748, 3-D vs 2-D q_up 5.15e-03 dT_s 1.69e-02, water vs slab 2.3e-08, fp 13 cg 3860, 19 s
+04:14:16 start judge3d free=81% :: scripts/kfloor_run3d.py judge results/11B/runs/judge3d.json 100:results/11B/runs/solve3d-100-7.5.json,results/11B/runs/solve3d-100-5.json,results/11B/runs/solve3d-100-3.3333.json 250:results/11B/runs/solve3d-250-7.5.json,results/11B/runs/solve3d-250-5.json,results/11B/runs/solve3d-250-3.3333.json
+04:14:17 done judge3d rc=0 rss=0.12GB :: rss=0.12 footprint=0.1 3-D check: order q_up equal True, order dT_s equal True, bands ok True -> agrees True
+04:14:17 start extra3d-150 free=81% :: scripts/kfloor_run3d.py solve 150 3.3333 results/11B/runs/extra3d-150.json
+04:14:34 done extra3d-150 rc=0 rss=2.01GB :: rss=2.01 footprint=1.98 pitch 150 h 3.33 mm: nodes 322838, 3-D vs 2-D q_up 3.91e-03 dT_s 3.03e-02, water vs slab 3.1e-08, fp 19 cg 5065, 17 s
+04:14:34 start extra3d-200 free=81% :: scripts/kfloor_run3d.py solve 200 3.3333 results/11B/runs/extra3d-200.json
+04:14:56 done extra3d-200 rc=0 rss=2.63GB :: rss=2.63 footprint=2.6 pitch 200 h 3.33 mm: nodes 429293, 3-D vs 2-D q_up 4.66e-03 dT_s 2.11e-02, water vs slab 2.6e-08, fp 15 cg 4233, 20 s
+04:30:01 amendment A1 verification (bend model, 200 mm only) starts
+04:30:01 start bv-drop-200-6 free=81% :: scripts/kfloor_bend_run.py case 200 6 1 drop results/11B/runs/bend-verify/bend200-drop-6.json
+04:30:03 done bv-drop-200-6 rc=0 rss=0.48GB :: rss=0.48 footprint=0.35 p 200 hp 6.00 bend 1 drop: nodes 15317 tets 75775; window q_up vs section 3.45e-03, dT 3.35e-02; whole strip vs 2-D: q_up 6.93e-02 dT_s 6.95e-02; water vs slab 1.7e-08; fp 18 cg 1929 solve 0 s
+04:30:03 start bv-drop-200-4 free=81% :: scripts/kfloor_bend_run.py case 200 4 1 drop results/11B/runs/bend-verify/bend200-drop-4.json
+04:30:07 done bv-drop-200-4 rc=0 rss=0.75GB :: rss=0.75 footprint=0.56 p 200 hp 4.00 bend 1 drop: nodes 37989 tets 198155; window q_up vs section 4.82e-03, dT 2.37e-02; whole strip vs 2-D: q_up 6.85e-02 dT_s 6.54e-02; water vs slab 1.5e-08; fp 18 cg 2752 solve 1 s
+04:30:17 start bv-drop-200-2.6667 free=81% :: scripts/kfloor_bend_run.py case 200 2.6667 1 drop results/11B/runs/bend-verify/bend200-drop-2.6667.json
+04:30:28 done bv-drop-200-2.6667 rc=0 rss=1.39GB :: rss=1.39 footprint=0.93 p 200 hp 2.67 bend 1 drop: nodes 104472 tets 569335; window q_up vs section 3.67e-03, dT 2.58e-02; whole strip vs 2-D: q_up 6.79e-02 dT_s 6.74e-02; water vs slab 1.6e-08; fp 18 cg 3946 solve 4 s
+04:30:28 start bv-uni-b1-200-6 free=81% :: scripts/kfloor_bend_run.py case 200 6 1 uniform results/11B/runs/bend-verify/b1200-uni-6.json
+04:30:30 done bv-uni-b1-200-6 rc=0 rss=0.47GB :: rss=0.47 footprint=0.35 p 200 hp 6.00 bend 1 uniform: nodes 15317 tets 75775; window q_up vs section 3.21e-03, dT 9.61e-03; uniform water; fp 0 cg 190 solve 0 s
+04:30:30 start bv-uni-b1-200-4 free=81% :: scripts/kfloor_bend_run.py case 200 4 1 uniform results/11B/runs/bend-verify/b1200-uni-4.json
+04:30:33 done bv-uni-b1-200-4 rc=0 rss=0.75GB :: rss=0.75 footprint=0.55 p 200 hp 4.00 bend 1 uniform: nodes 37989 tets 198155; window q_up vs section 4.82e-03, dT 7.44e-03; uniform water; fp 0 cg 267 solve 0 s
+04:30:33 start bv-uni-b1-200-2.6667 free=81% :: scripts/kfloor_bend_run.py case 200 2.6667 1 uniform results/11B/runs/bend-verify/b1200-uni-2.6667.json
+04:30:41 done bv-uni-b1-200-2.6667 rc=0 rss=1.39GB :: rss=1.39 footprint=0.93 p 200 hp 2.67 bend 1 uniform: nodes 104472 tets 569335; window q_up vs section 3.60e-03, dT 4.44e-03; uniform water; fp 0 cg 382 solve 0 s
+04:30:41 start bv-uni-b0-200-6 free=81% :: scripts/kfloor_bend_run.py case 200 6 0 uniform results/11B/runs/bend-verify/b0200-uni-6.json
+04:30:42 done bv-uni-b0-200-6 rc=0 rss=0.45GB :: rss=0.45 footprint=0.34 p 200 hp 6.00 bend 0 uniform: nodes 14421 tets 70759; window q_up vs section 3.22e-03, dT 9.94e-03; uniform water; fp 0 cg 188 solve 0 s
+04:30:43 start bv-uni-b0-200-4 free=81% :: scripts/kfloor_bend_run.py case 200 4 0 uniform results/11B/runs/bend-verify/b0200-uni-4.json
+04:30:45 done bv-uni-b0-200-4 rc=0 rss=0.73GB :: rss=0.73 footprint=0.55 p 200 hp 4.00 bend 0 uniform: nodes 36251 tets 189071; window q_up vs section 2.69e-03, dT 1.03e-02; uniform water; fp 0 cg 258 solve 0 s
+04:30:45 start bv-uni-b0-200-2.6667 free=81% :: scripts/kfloor_bend_run.py case 200 2.6667 0 uniform results/11B/runs/bend-verify/b0200-uni-2.6667.json
+04:30:53 done bv-uni-b0-200-2.6667 rc=0 rss=1.32GB :: rss=1.32 footprint=0.87 p 200 hp 2.67 bend 0 uniform: nodes 100590 tets 549564; window q_up vs section 1.48e-03, dT 6.15e-03; uniform water; fp 0 cg 375 solve 0 s
+04:30:53 start bv-count-100-6 free=81% :: scripts/kfloor_bend_run.py count 100 6 results/11B/runs/bend-verify/count-100-6.json
+04:30:54 done bv-count-100-6 rc=0 rss=0.36GB :: rss=0.36 footprint=0.31 count p 100 hp 6.00: nodes 5791 tets 26512
+04:30:54 start bv-count-100-4 free=81% :: scripts/kfloor_bend_run.py count 100 4 results/11B/runs/bend-verify/count-100-4.json
+04:30:55 done bv-count-100-4 rc=0 rss=0.39GB :: rss=0.39 footprint=0.34 count p 100 hp 4.00: nodes 13308 tets 64892
+04:30:55 start bv-count-100-2.6667 free=81% :: scripts/kfloor_bend_run.py count 100 2.6667 results/11B/runs/bend-verify/count-100-2.6667.json
+04:30:58 done bv-count-100-2.6667 rc=0 rss=0.48GB :: rss=0.48 footprint=0.4 count p 100 hp 2.67: nodes 33806 tets 173451
+04:30:58 start bv-count-250-6 free=81% :: scripts/kfloor_bend_run.py count 250 6 results/11B/runs/bend-verify/count-250-6.json
+04:31:00 done bv-count-250-6 rc=0 rss=0.43GB :: rss=0.43 footprint=0.38 count p 250 hp 6.00: nodes 21654 tets 108990
+04:31:00 start bv-count-250-4 free=81% :: scripts/kfloor_bend_run.py count 250 4 results/11B/runs/bend-verify/count-250-4.json
+04:31:03 done bv-count-250-4 rc=0 rss=0.63GB :: rss=0.63 footprint=0.42 count p 250 hp 4.00: nodes 54611 tets 289730
+04:31:03 start bv-count-250-2.6667 free=81% :: scripts/kfloor_bend_run.py count 250 2.6667 results/11B/runs/bend-verify/count-250-2.6667.json
+04:31:14 done bv-count-250-2.6667 rc=0 rss=1.18GB :: rss=1.18 footprint=0.67 count p 250 hp 2.67: nodes 154087 tets 853385
+04:35:06 amendment A1 verification, serpentine layout (200 mm only) starts
+04:35:06 start bv2-drop-200-6 free=81% :: scripts/kfloor_bend_run.py case 200 6 1 drop results/11B/runs/bend-verify-serp/bend200-drop-6.json
+04:35:10 done bv2-drop-200-6 rc=0 rss=0.93GB :: rss=0.93 footprint=0.74 p 200 hp 6.00 bend 1 drop: nodes 35737 tets 189608; window q_up vs section 4.21e-03, dT 1.71e-01; whole strip vs 2-D: q_up 2.01e-02 dT_s 2.69e-01; water vs slab 1.2e-08; fp 15 cg 1803 solve 1 s
+04:35:10 start bv2-drop-200-4 free=81% :: scripts/kfloor_bend_run.py case 200 4 1 drop results/11B/runs/bend-verify-serp/bend200-drop-4.json
+04:35:19 done bv2-drop-200-4 rc=0 rss=1.41GB :: rss=1.41 footprint=0.95 p 200 hp 4.00 bend 1 drop: nodes 90618 tets 497962; window q_up vs section 2.28e-03, dT 1.70e-01; whole strip vs 2-D: q_up 1.91e-02 dT_s 2.67e-01; water vs slab 1.2e-08; fp 15 cg 2537 solve 2 s
+04:35:19 start bv2-drop-200-2.6667 free=81% :: scripts/kfloor_bend_run.py case 200 2.6667 1 drop results/11B/runs/bend-verify-serp/bend200-drop-2.6667.json
+04:35:49 done bv2-drop-200-2.6667 rc=0 rss=2.84GB :: rss=2.84 footprint=1.92 p 200 hp 2.67 bend 1 drop: nodes 257224 tets 1454401; window q_up vs section 1.21e-03, dT 1.67e-01; whole strip vs 2-D: q_up 1.84e-02 dT_s 2.67e-01; water vs slab 1.3e-08; fp 15 cg 3650 solve 9 s
+04:35:49 start bv2-uni-b1-200-6 free=81% :: scripts/kfloor_bend_run.py case 200 6 1 uniform results/11B/runs/bend-verify-serp/b1200-uni-6.json
+04:35:53 done bv2-uni-b1-200-6 rc=0 rss=0.93GB :: rss=0.93 footprint=0.74 p 200 hp 6.00 bend 1 uniform: nodes 35737 tets 189608; window q_up vs section 3.71e-03, dT 1.24e-02; uniform water; fp 0 cg 222 solve 0 s
+04:35:53 start bv2-uni-b1-200-4 free=81% :: scripts/kfloor_bend_run.py case 200 4 1 uniform results/11B/runs/bend-verify-serp/b1200-uni-4.json
+04:36:00 done bv2-uni-b1-200-4 rc=0 rss=1.42GB :: rss=1.42 footprint=0.94 p 200 hp 4.00 bend 1 uniform: nodes 90618 tets 497962; window q_up vs section 2.14e-03, dT 9.01e-03; uniform water; fp 0 cg 315 solve 0 s
+04:36:00 start bv2-uni-b1-200-2.6667 free=81% :: scripts/kfloor_bend_run.py case 200 2.6667 1 uniform results/11B/runs/bend-verify-serp/b1200-uni-2.6667.json
+04:36:22 done bv2-uni-b1-200-2.6667 rc=0 rss=2.84GB :: rss=2.84 footprint=1.91 p 200 hp 2.67 bend 1 uniform: nodes 257224 tets 1454401; window q_up vs section 1.16e-03, dT 4.65e-03; uniform water; fp 0 cg 454 solve 1 s
+04:36:22 start bv2-uni-b0-200-6 free=81% :: scripts/kfloor_bend_run.py case 200 6 0 uniform results/11B/runs/bend-verify-serp/b0200-uni-6.json
+04:36:25 done bv2-uni-b0-200-6 rc=0 rss=0.86GB :: rss=0.86 footprint=0.67 p 200 hp 6.00 bend 0 uniform: nodes 35292 tets 187084; window q_up vs section 3.59e-03, dT 1.71e-02; uniform water; fp 0 cg 210 solve 0 s
+04:36:25 start bv2-uni-b0-200-4 free=81% :: scripts/kfloor_bend_run.py case 200 4 0 uniform results/11B/runs/bend-verify-serp/b0200-uni-4.json
+04:36:32 done bv2-uni-b0-200-4 rc=0 rss=1.39GB :: rss=1.39 footprint=0.92 p 200 hp 4.00 bend 0 uniform: nodes 89816 tets 493415; window q_up vs section 2.02e-03, dT 1.15e-02; uniform water; fp 0 cg 287 solve 0 s
+04:36:32 start bv2-uni-b0-200-2.6667 free=81% :: scripts/kfloor_bend_run.py case 200 2.6667 0 uniform results/11B/runs/bend-verify-serp/b0200-uni-2.6667.json
+04:36:54 done bv2-uni-b0-200-2.6667 rc=0 rss=2.94GB :: rss=2.94 footprint=2.05 p 200 hp 2.67 bend 0 uniform: nodes 254870 tets 1442273; window q_up vs section 1.06e-03, dT 4.82e-03; uniform water; fp 0 cg 418 solve 1 s
+04:36:54 start bv2-straightdrop-200 free=81% :: scripts/kfloor_bend_run.py case 200 2.6667 0 drop results/11B/runs/bend-verify-serp/straight-200-drop-2.6667.json
+04:37:23 done bv2-straightdrop-200 rc=0 rss=2.93GB :: rss=2.93 footprint=2.01 p 200 hp 2.67 bend 0 drop: nodes 254870 tets 1442273; window q_up vs section 1.13e-03, dT 1.67e-01; whole strip vs 2-D: q_up 7.77e-03 dT_s 1.29e-01; water vs slab 1.5e-08; fp 14 cg 3428 solve 9 s
+04:37:23 start bv2-count-100-6 free=81% :: scripts/kfloor_bend_run.py count 100 6 results/11B/runs/bend-verify-serp/count-100-6.json
+04:37:25 done bv2-count-100-6 rc=0 rss=0.71GB :: rss=0.71 footprint=0.66 count p 100 hp 6.00: nodes 12679 tets 64819
+04:37:25 start bv2-count-100-4 free=81% :: scripts/kfloor_bend_run.py count 100 4 results/11B/runs/bend-verify-serp/count-100-4.json
+04:37:27 done bv2-count-100-4 rc=0 rss=0.76GB :: rss=0.76 footprint=0.7 count p 100 hp 4.00: nodes 30271 tets 159411
+04:37:28 start bv2-count-100-2.6667 free=81% :: scripts/kfloor_bend_run.py count 100 2.6667 results/11B/runs/bend-verify-serp/count-100-2.6667.json
+04:37:33 done bv2-count-100-2.6667 rc=0 rss=0.93GB :: rss=0.93 footprint=0.66 count p 100 hp 2.67: nodes 79756 tets 433010
+04:37:33 start bv2-count-250-6 free=81% :: scripts/kfloor_bend_run.py count 250 6 results/11B/runs/bend-verify-serp/count-250-6.json
+04:37:37 done bv2-count-250-6 rc=0 rss=0.81GB :: rss=0.81 footprint=0.65 count p 250 hp 6.00: nodes 51106 tets 274247
+04:37:37 start bv2-count-250-4 free=81% :: scripts/kfloor_bend_run.py count 250 4 results/11B/runs/bend-verify-serp/count-250-4.json
+04:37:47 done bv2-count-250-4 rc=0 rss=1.21GB :: rss=1.21 footprint=0.81 count p 250 hp 4.00: nodes 132713 tets 737355
+04:37:47 start bv2-count-250-2.6667 free=81% :: scripts/kfloor_bend_run.py count 250 2.6667 results/11B/runs/bend-verify-serp/count-250-2.6667.json
+04:38:17 done bv2-count-250-2.6667 rc=0 rss=2.76GB :: rss=2.76 footprint=1.75 count p 250 hp 2.67: nodes 383072 tets 2186193
+04:40:08 amendment A1 hash written; first bend run on a selected spacing follows
+04:40:08 start bend-drop-100-6 free=81% :: scripts/kfloor_bend_run.py case 100 6 1 drop results/11B/runs/bend/bend-100-drop-6.json
+04:40:10 done bend-drop-100-6 rc=0 rss=0.71GB :: rss=0.71 footprint=0.66 p 100 hp 6.00 bend 1 drop: nodes 12679 tets 64819; window q_up vs section 2.78e-03, dT 7.96e-01; whole strip vs 2-D: q_up 1.42e-02 dT_s 5.16e-01; water vs slab 2.3e-08; fp 26 cg 2460 solve 0 s
+04:40:10 start bend-drop-100-4 free=81% :: scripts/kfloor_bend_run.py case 100 4 1 drop results/11B/runs/bend/bend-100-drop-4.json
+04:40:14 done bend-drop-100-4 rc=0 rss=0.85GB :: rss=0.85 footprint=0.7 p 100 hp 4.00 bend 1 drop: nodes 30271 tets 159411; window q_up vs section 1.81e-03, dT 8.07e-01; whole strip vs 2-D: q_up 1.37e-02 dT_s 5.21e-01; water vs slab 2.2e-08; fp 26 cg 3398 solve 1 s
+04:40:14 start bend-drop-100-2.6667 free=81% :: scripts/kfloor_bend_run.py case 100 2.6667 1 drop results/11B/runs/bend/bend-100-drop-2.6667.json
+04:40:24 done bend-drop-100-2.6667 rc=0 rss=1.27GB :: rss=1.27 footprint=0.97 p 100 hp 2.67 bend 1 drop: nodes 79756 tets 433010; window q_up vs section 4.24e-04, dT 8.11e-01; whole strip vs 2-D: q_up 1.31e-02 dT_s 5.14e-01; water vs slab 2.0e-08; fp 26 cg 4782 solve 4 s
+04:40:24 start bend-uni-100 free=81% :: scripts/kfloor_bend_run.py case 100 2.6667 1 uniform results/11B/runs/bend/bend-100-uniform-2.6667.json
+04:40:31 done bend-uni-100 rc=0 rss=1.27GB :: rss=1.27 footprint=0.97 p 100 hp 2.67 bend 1 uniform: nodes 79756 tets 433010; window q_up vs section 8.62e-04, dT 1.30e-02; uniform water; fp 0 cg 321 solve 0 s
+04:40:31 start straight-uni-100 free=81% :: scripts/kfloor_bend_run.py case 100 2.6667 0 uniform results/11B/runs/bend/straight-100-uniform-2.6667.json
+04:40:37 done straight-uni-100 rc=0 rss=1.27GB :: rss=1.27 footprint=0.97 p 100 hp 2.67 bend 0 uniform: nodes 79178 tets 429634; window q_up vs section 8.03e-04, dT 1.04e-02; uniform water; fp 0 cg 302 solve 0 s
+04:40:37 start straight-drop-100 free=81% :: scripts/kfloor_bend_run.py case 100 2.6667 0 drop results/11B/runs/bend/straight-100-drop-2.6667.json
+04:40:46 done straight-drop-100 rc=0 rss=1.27GB :: rss=1.27 footprint=0.97 p 100 hp 2.67 bend 0 drop: nodes 79178 tets 429634; window q_up vs section 3.45e-04, dT 8.07e-01; whole strip vs 2-D: q_up 1.20e-02 dT_s 5.09e-01; water vs slab 2.4e-08; fp 26 cg 4515 solve 3 s
+04:40:46 start bend-drop-250-6 free=81% :: scripts/kfloor_bend_run.py case 250 6 1 drop results/11B/runs/bend/bend-250-drop-6.json
+04:40:52 done bend-drop-250-6 rc=0 rss=1.09GB :: rss=1.09 footprint=0.81 p 250 hp 6.00 bend 1 drop: nodes 51106 tets 274247; window q_up vs section 3.09e-03, dT 9.76e-02; whole strip vs 2-D: q_up 2.40e-02 dT_s 2.71e-01; water vs slab 1.1e-08; fp 13 cg 1729 solve 1 s
+04:40:52 start bend-drop-250-4 free=81% :: scripts/kfloor_bend_run.py case 250 4 1 drop results/11B/runs/bend/bend-250-drop-4.json
+04:41:05 done bend-drop-250-4 rc=0 rss=1.99GB :: rss=1.99 footprint=1.48 p 250 hp 4.00 bend 1 drop: nodes 132713 tets 737355; window q_up vs section 1.83e-03, dT 9.44e-02; whole strip vs 2-D: q_up 2.31e-02 dT_s 2.70e-01; water vs slab 1.1e-08; fp 13 cg 2459 solve 3 s
+04:41:05 start bend-drop-250-2.6667 free=81% :: scripts/kfloor_bend_run.py case 250 2.6667 1 drop results/11B/runs/bend/bend-250-drop-2.6667.json
+04:41:52 done bend-drop-250-2.6667 rc=0 rss=4.49GB :: rss=4.49 footprint=3.47 p 250 hp 2.67 bend 1 drop: nodes 383072 tets 2186193; window q_up vs section 1.16e-03, dT 9.26e-02; whole strip vs 2-D: q_up 2.24e-02 dT_s 2.69e-01; water vs slab 1.1e-08; fp 13 cg 3497 solve 14 s
+04:41:52 start bend-uni-250 free=81% :: scripts/kfloor_bend_run.py case 250 2.6667 1 uniform results/11B/runs/bend/bend-250-uniform-2.6667.json
+04:42:26 done bend-uni-250 rc=0 rss=4.49GB :: rss=4.49 footprint=3.48 p 250 hp 2.67 bend 1 uniform: nodes 383072 tets 2186193; window q_up vs section 1.14e-03, dT 4.94e-03; uniform water; fp 0 cg 494 solve 2 s
+04:42:26 start straight-uni-250 free=81% :: scripts/kfloor_bend_run.py case 250 2.6667 0 uniform results/11B/runs/bend/straight-250-uniform-2.6667.json
+04:43:03 done straight-uni-250 rc=0 rss=4.48GB :: rss=4.48 footprint=3.45 p 250 hp 2.67 bend 0 uniform: nodes 380165 tets 2170726; window q_up vs section 1.00e-03, dT 6.01e-03; uniform water; fp 0 cg 456 solve 2 s
+04:43:03 start straight-drop-250 free=81% :: scripts/kfloor_bend_run.py case 250 2.6667 0 drop results/11B/runs/bend/straight-250-drop-2.6667.json
+04:43:52 done straight-drop-250 rc=0 rss=4.52GB :: rss=4.52 footprint=3.49 p 250 hp 2.67 bend 0 drop: nodes 380165 tets 2170726; window q_up vs section 1.04e-03, dT 8.96e-02; whole strip vs 2-D: q_up 6.92e-03 dT_s 6.84e-02; water vs slab 1.5e-08; fp 12 cg 3268 solve 13 s
+04:43:52 start bend-judge free=81% :: scripts/kfloor_bend_run.py judge results/11B/runs/bend/judge-bend.json 100:results/11B/runs/bend/bend-100-drop-6.json,results/11B/runs/bend/bend-100-drop-4.json,results/11B/runs/bend/bend-100-drop-2.6667.json 250:results/11B/runs/bend/bend-250-drop-6.json,results/11B/runs/bend/bend-250-drop-4.json,results/11B/runs/bend/bend-250-drop-2.6667.json
+04:43:53 done bend-judge rc=0 rss=0.12GB :: rss=0.12 footprint=0.1 bend check: (a) order equal True, (b) window ok True -> agrees True

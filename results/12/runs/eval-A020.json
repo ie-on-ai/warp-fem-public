@@ -1,0 +1,83 @@
+{
+ "id": "A020",
+ "items": {
+  "P1_heat": {
+   "total_ratio": 1.1316087762607414,
+   "day_fraction_within": 0.8571428571428571,
+   "ok": true
+  },
+  "P2_return": {
+   "n": 1554,
+   "median": -0.5726774024600818,
+   "p90_abs": 1.0387390879827647,
+   "per_circuit": {
+    "C1": {
+     "n": 519,
+     "median": -0.8812793281034779,
+     "p90_abs": 1.212142930057535
+    },
+    "C2": {
+     "n": 518,
+     "median": -0.623142023751905,
+     "p90_abs": 0.8595928176876442
+    },
+    "C3": {
+     "n": 517,
+     "median": -0.0589415900813961,
+     "p90_abs": 0.3022455801109971
+    }
+   },
+   "ok": false
+  },
+  "P3_flux": {
+   "n_days": 14,
+   "mean_diff": -0.7874480643459549,
+   "model_mean": 0.7987400899937953,
+   "measured_mean": 1.5861881543397502,
+   "day_fraction_within": 0.14285714285714285,
+   "spearman": 0.9516483516483516,
+   "ok": false
+  },
+  "S1_order": {
+   "spearman": 0.9912087912087912,
+   "ok": true
+  },
+  "S2a_up_sign": {
+   "model_mean_W": 1765.8586747748138,
+   "measured_mean_W": 1798.4126984126985,
+   "ok": true
+  },
+  "S2b_up_ratio": {
+   "ratio": 0.9818984687626943,
+   "ok": true
+  },
+  "S2c_down_sign": {
+   "model_mean_W": -901.5698852044062,
+   "measured_mean_W": -924.404761904762,
+   "ok": true
+  },
+  "S2d_down_ratio": {
+   "ratio": 0.9752977508972326,
+   "ok": true
+  }
+ },
+ "margins": {
+  "P1_total": 0.0183912237392585,
+  "P1_days": 0.0071428571428571175,
+  "P2_p90": -0.03873908798276471,
+  "P2_median": -0.07267740246008181,
+  "S1_spearman": 0.1912087912087912,
+  "S2b_up": 0.2818984687626943,
+  "S2d_down": 0.27529775089723263
+ },
+ "ok": {
+  "P1_heat": true,
+  "P2_return": false,
+  "P3_flux": false,
+  "S1_order": true,
+  "S2a_up_sign": true,
+  "S2b_up_ratio": true,
+  "S2c_down_sign": true,
+  "S2d_down_ratio": true
+ }
+}

@@ -1,0 +1,20 @@
+07|small-el-h10|2.0|4|c07small|-|.venv/bin/python scripts/rerun_chen_nl_run.py small-el-h10 mode=el h=10 alpha=1e-3 imp=0
+07|small-ve-h10|2.5|4|c07small|-|.venv/bin/python scripts/rerun_chen_nl_run.py small-ve-h10 mode=ve h=10 alpha=1e-3 imp=0
+07|lin-el-h7.5|3.5|4|c07lin|-|.venv/bin/python scripts/rerun_chen_nl_run.py lin-el-h7.5 mode=el h=7.5 linear=1 imp=0
+07|lin-ve-h7.5|4.0|4|c07lin|-|.venv/bin/python scripts/rerun_chen_nl_run.py lin-ve-h7.5 mode=ve h=7.5 linear=1 imp=0
+07|nl-el-h7.5|4.0|4|c07nl|-|.venv/bin/python scripts/rerun_chen_nl_run.py nl-el-h7.5 mode=el h=7.5 supports=1 save=1
+07|nl-ve-h7.5|5.0|4|c07nl|-|.venv/bin/python scripts/rerun_chen_nl_run.py nl-ve-h7.5 mode=ve h=7.5 supports=1 save=1
+07|nl-el-h15|1.0|4|c07nl|-|.venv/bin/python scripts/rerun_chen_nl_run.py nl-el-h15 mode=el h=15
+07|nl-el-h10|2.5|4|c07nl|-|.venv/bin/python scripts/rerun_chen_nl_run.py nl-el-h10 mode=el h=10 supports=1
+07|nl-el-h10-k10|2.5|4|c07nl|-|.venv/bin/python scripts/rerun_chen_nl_run.py nl-el-h10-k10 mode=el h=10 supports=1 kc=100 kpin=1e6
+07|nl-ve-h15|1.0|4|c07nl|-|.venv/bin/python scripts/rerun_chen_nl_run.py nl-ve-h15 mode=ve h=15
+07|nl-ve-h10|2.0|4|c07nl|-|.venv/bin/python scripts/rerun_chen_nl_run.py nl-ve-h10 mode=ve h=10
+07|nl-ve-h10-c120|2.5|4|c07nl|-|.venv/bin/python scripts/rerun_chen_nl_run.py nl-ve-h10-c120 mode=ve h=10 ncool=120
+07|lin-el-h10|1.5|4|c07lin|-|.venv/bin/python scripts/rerun_chen_nl_run.py lin-el-h10 mode=el h=10 linear=1 imp=0
+07|lin-ve-h10|2.5|4|c07lin|-|.venv/bin/python scripts/rerun_chen_nl_run.py lin-ve-h10 mode=ve h=10 linear=1 imp=0
+07|verify-disc-h15|1.0|4|c07v|-|.venv/bin/python scripts/chen_nl_verify.py {out}/verify-disc-h15.json 15
+07|verify-disc-h10|1.0|4|c07v|-|.venv/bin/python scripts/chen_nl_verify.py {out}/verify-disc-h10.json 10
+07|verify-disc-h7.5|2.5|4|c07v|-|.venv/bin/python scripts/chen_nl_verify.py {out}/verify-disc-h7.5.json 7.5
+07|verify-disc-h5|7.0|4|c07v|-|.venv/bin/python scripts/chen_nl_verify.py {out}/verify-disc-h5.json 5
+07|fig-shape|2|4|c07f|-|.venv/bin/python scripts/chen_nl_fig10.py {out}/fig-shape.json
+07|nl-el-h5|8.5|4|c07nl|-|.venv/bin/python scripts/rerun_chen_nl_run.py nl-el-h5 mode=el h=5

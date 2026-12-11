@@ -1,0 +1,13 @@
+T2=   25 s=0.0e+00 N=12 nz=1: kappa_B fit +2.6551791288e-03 closed +2.6551776675e-03 rel +5.50e-07
+T2=   25 s=0.0e+00 N=12 nz=2: kappa_B fit +2.6551785577e-03 closed +2.6551776675e-03 rel +3.35e-07
+T2=   25 s=0.0e+00 N=24 nz=1: kappa_B fit +2.6551775977e-03 closed +2.6551776675e-03 rel -2.63e-08
+T2=   25 s=3.0e-04 N=12 nz=1: kappa_B fit +2.1012492994e-03 closed +2.1012482492e-03 rel +5.00e-07
+T2=   25 s=3.0e-04 N=12 nz=2: kappa_B fit +2.1012488227e-03 closed +2.1012482492e-03 rel +2.73e-07
+T2=   25 s=3.0e-04 N=24 nz=1: kappa_B fit +2.1012481359e-03 closed +2.1012482492e-03 rel -5.39e-08
+T2=  100 s=3.0e-04 N=12 nz=1: kappa_B fit +1.4531596885e-03 closed +1.4531585065e-03 rel +8.13e-07
+T2=  100 s=3.0e-04 N=12 nz=2: kappa_B fit +1.4531592711e-03 closed +1.4531585065e-03 rel +5.26e-07
+T2=  100 s=3.0e-04 N=24 nz=1: kappa_B fit +1.4531585396e-03 closed +1.4531585065e-03 rel +2.28e-08
+T2=  150 s=3.0e-04 N=12 nz=1: kappa_B fit +1.0210999479e-03 closed +1.0210986779e-03 rel +1.24e-06
+T2=  150 s=3.0e-04 N=12 nz=2: kappa_B fit +1.0210995701e-03 closed +1.0210986779e-03 rel +8.74e-07
+T2=  150 s=3.0e-04 N=24 nz=1: kappa_B fit +1.0210988087e-03 closed +1.0210986779e-03 rel +1.28e-07
+PLATE CLOSED FORM -> PASS

@@ -1,0 +1,19 @@
+06|nl-q-h5|6.5|4|c06h5|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-q-h5.json h=5 supports=1 supsteps=5 eig=0
+06|nl-q-h10|2|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-q-h10.json h=10 supports=1 save=results-rerun/06/nl-q-h10.npz
+06|nl-full-h20-eig|2.5|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-full-h20-eig.json h=20 full=1 eigstep=1
+06|nl-q-h10-kc10-all|2|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-q-h10-kc10-all.json h=10 supports=1 kc=10 eig=0
+06|nl-q-h10-kc10|2|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-q-h10-kc10.json h=10 supports=1 kc=10 supsteps=5 eig=0
+06|nl-full-h20-imp|2.5|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-full-h20-imp.json h=20 full=1 imp=0.001 save=results-rerun/06/nl-full-h20-imp.npz
+06|nl-full-h20-sup|2.5|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-full-h20-sup.json h=20 full=1 supports=1 supsteps=45 eig=0
+06|nl-full-h20|2.5|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-full-h20.json h=20 full=1 save=results-rerun/06/nl-full-h20.npz
+06|nl-q-h20|1|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-q-h20.json h=20 supports=1
+06|nl-q-h40|1|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-q-h40.json h=40 supports=1 save=results-rerun/06/nl-q-h40.npz
+06|nl-P-q-h25-alpha1e-3|1|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-P-q-h25-alpha1e-3.json h=25 alpha=1e-3 eig=0
+06|nl-P-q-h25-alpha1e-4|1|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-P-q-h25-alpha1e-4.json h=25 alpha=1e-4 eig=0
+06|lin-P-q-h25|1|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/lin-P-q-h25.json h=25 linear=1 eig=0
+06|lin-Pwhole-nu03-q-h25|1|4|c06|-|.venv/bin/python scripts/hu_nl_run.py path {out}/lin-Pwhole-nu03-q-h25.json h=25 linear=1 whole=1 nu=0.3 eig=0
+06|laminate|1|4|c06|-|.venv/bin/python scripts/hu_nl_laminate_table.py {out}/laminate.json
+06|selftest|1|4|c06|-|.venv/bin/python scripts/hu_nl_selftest.py {out}/selftest.json
+06|verify-square|3|4|c06|-|.venv/bin/python scripts/hu_nl_verify.py {out}/verify-square.json
+06|nl-branches-h10|2|4|c06|laminate|.venv/bin/python scripts/rerun_hu_nl_branches.py {out}/nl-branches-h10.json h=10
+06|nl-export-render|2.5|4|c06|-|.venv/bin/python scripts/hu_nl_export_render.py results-rerun/06/viz/hu-nl-render.npz h=10

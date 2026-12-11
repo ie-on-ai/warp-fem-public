@@ -1,0 +1,27 @@
+00: files 6, numbers compared 63, reproduced 63, timing/memory differences 0, other differences 0, keys only in re-run 0
+01: files 12, numbers compared 2055, reproduced 2042, timing/memory differences 13, other differences 0, keys only in re-run 0
+02: files 4, numbers compared 1019, reproduced 971, timing/memory differences 48, other differences 0, keys only in re-run 0
+03: files 21, numbers compared 1817, reproduced 1801, timing/memory differences 16, other differences 0, keys only in re-run 0
+04: files 27, numbers compared 5765, reproduced 5765, timing/memory differences 1, other differences 0, keys only in re-run 0
+05: files 81, numbers compared 11081, reproduced 11009, timing/memory differences 72, other differences 0, keys only in re-run 108
+06: files 19, numbers compared 55367, reproduced 55351, timing/memory differences 0, other differences 16, keys only in re-run 132
+    nl-q-h10-kc10.json .stats.newton_its 4173 4193
+    nl-q-h10-kc10.json .stats.solves 4173 4193
+    nl-q-h5.json .stats.newton_its 3447 3438
+    nl-q-h5.json .stats.solves 3447 3438
+    nl-full-h20.json .options.save results/06/nl-full-h20.npz results-rerun/06/nl-full-h20.npz
+    nl-q-h10.json .options.save results/06/nl-q-h10.npz results-rerun/06/nl-q-h10.npz
+    nl-q-h10.json .stats.newton_its 6532 6588
+    nl-q-h10.json .stats.solves 6532 6588
+    nl-full-h20-imp.json .options.save results/06/nl-full-h20-imp.npz results-rerun/06/nl-full-h20-imp.npz
+    nl-q-h10-kc10-all.json .stats.newton_its 8088 7965
+    nl-q-h10-kc10-all.json .stats.solves 8088 7965
+    nl-q-h20.json .stats.newton_its 6005 6014
+    nl-q-h20.json .stats.solves 6005 6014
+    nl-q-h40.json .options.save results/06/nl-q-h40.npz results-rerun/06/nl-q-h40.npz
+    nl-full-h20-sup.json .stats.newton_its 3856 3947
+    nl-full-h20-sup.json .stats.solves 3856 3947
+07: files 21, numbers compared 14526, reproduced 14511, timing/memory differences 15, other differences 3, keys only in re-run 0
+    summary.json .cost.lin-el-h15 present MISSING
+    summary.json .cost.small-el-h10-imp1um present MISSING
+    summary.json .cost.test-sup-el-h15 present MISSING

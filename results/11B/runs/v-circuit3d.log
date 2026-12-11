@@ -1,0 +1,5 @@
+circuit3d p=0.2 h=0.0075 nodes 41616: 3-D vs 2-D q_up 1.16e-02 dT_floor 2.76e-02; water vs slab 2.7e-08; fp 15 cg 1911 1s
+circuit3d p=0.2 h=0.0050 nodes 123220: 3-D vs 2-D q_up 3.42e-03 dT_floor 2.00e-02; water vs slab 2.6e-08; fp 15 cg 2788 3s
+circuit3d p=0.2 h=0.0033 nodes 429293: 3-D vs 2-D q_up 4.66e-03 dT_floor 2.11e-02; water vs slab 2.6e-08; fp 15 cg 4233 16s
+circuit3d GCI q_up 0.010196338510134925 dT_floor 1.3524869470724923e-05
+done circuit3d 21s

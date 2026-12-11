@@ -1,0 +1,24 @@
+{
+ "rejected": [
+  "nominal",
+  "end-Rp-hi",
+  "end-Rp-hi",
+  "end-Rp-lo",
+  "end-Rp-hi",
+  "corner",
+  "check",
+  "end-zc_rel-lo",
+  "end-nonexistent-hi",
+  "vertex",
+  "sc-bogus",
+  "whatever"
+ ],
+ "accepted": [
+  "nominal",
+  "end-Rp-hi",
+  "end-Rp-lo",
+  "corner",
+  "check"
+ ],
+ "job_files_asserted": 102
+}

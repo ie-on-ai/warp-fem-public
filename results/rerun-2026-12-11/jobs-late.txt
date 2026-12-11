@@ -1,0 +1,4 @@
+04|P-h17.678|7|4|c04b|-|.venv/bin/python scripts/hu_run.py forward P 17.678 results-rerun/04/runs/P-h17.678.json nzg=1 degree=2 thin_et=1
+04|mem-P-h17.678|7|4|c04b|-|.venv/bin/python scripts/hu_run.py forward P 17.678 results-rerun/04/runs/mem-P-h17.678.json nzg=1 degree=2 thin_et=1
+06|verify-square-n60|3|4|c06v|-|.venv/bin/python scripts/hu_nl_verify.py {out}/verify-square-n60.json n=60
+06|nl-q-h20-eig0|1|4|c06v|-|.venv/bin/python scripts/hu_nl_run.py path {out}/nl-q-h20-eig0.json h=20 supports=1 eig=0

@@ -1,0 +1,152 @@
+# 06 summary (reporting run nl-q-h10; protocol results/06-protocol.md)
+
+## Mesh study (quarter), step-5 values (um); free and supports
+| run | h | dofs | free L | free S | free D | flat-up D | flat-down D | pins-up D | pins-down D | wall (s) | peak RSS |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| nl-q-h40 | 40.0 | 1440 | +189.5 | +7446.9 | +8962.5 | +4140.0 | +2084.3 | +21356.3 | +408.3 | 48 | 0.21 GB |
+| nl-q-h20 | 20.0 | 3876 | +189.5 | +7447.0 | +8962.7 | +4139.8 | +2089.3 | +21356.4 | +408.2 | 303 | 0.35 GB |
+| nl-q-h10 | 10.0 | 13392 | +189.5 | +7447.0 | +8962.7 | +4139.8 | +2097.9 | +21356.4 | +408.2 | 1613 | 1.38 GB |
+| nl-q-h5 | 5.0 | 52704 | +189.5 | +7447.0 | +8962.7 | +4139.9 | +2100.1 | +21356.4 | +408.2 | 5176 | 5.16 GB |
+| nl-q-h10-kc10 | 10.0 | 13392 | +189.5 | +7447.0 | +8962.7 | +4139.8 | +2048.4 | +21356.4 | +408.2 | 877 | 1.18 GB |
+| nl-q-h10-kc10-all | 10.0 | 13392 | +189.5 | +7447.0 | +8962.7 | +4139.8 | +2048.4 | +21356.4 | +408.2 | 1581 | 1.25 GB |
+largest change of a step-5 value (|value| > 5 um) from h = 10 to h = 5 mm: 0.10 % (converged (< 1 %))
+penalty k = 1 -> 10 N/mm3, flat cases, largest step-5 change: 2.42 % (k = 10 values to be reported)
+flat-up and flat-down below: values of nl-q-h10-kc10-all (k = 10 N/mm3, all steps), per the protocol
+
+## Quarter vs full panel (free case), every step (um)
+
+nl-full-h20 (h = 20.0) against nl-q-h20:
+| step | quarter L / S / D | full L / S / D (mean) | full D spread (4 corners) | max rel diff | switches |
+|---|---|---|---|---|---|
+| 1 | -90.7 / -123.5 / -214.4 | -90.7 / -123.5 / -214.4 | -214.4 .. -214.4 | 0.00 % | 0 |
+| 2 | +878.7 / +1239.1 / +2241.2 | +878.7 / +1239.1 / +2241.2 | +2241.2 .. +2241.2 | 0.00 % | 0 |
+| 3 | +747.2 / +3125.2 / +4485.0 | +747.2 / +3125.2 / +4485.0 | +4485.0 .. +4485.0 | 0.00 % | 0 |
+| 4 | +368.1 / +5356.0 / +6714.3 | +368.1 / +5356.0 / +6714.3 | +6714.3 .. +6714.3 | 0.00 % | 0 |
+| 5 | +189.5 / +7447.0 / +8962.7 | +189.5 / +7447.0 / +8962.7 | +8962.7 .. +8962.7 | 0.00 % | 0 |
+largest difference 0.00 %; negative pivots at stage ends: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; switches logged: 0
+
+nl-full-h20-imp (h = 20.0) against nl-q-h20:
+| step | quarter L / S / D | full L / S / D (mean) | full D spread (4 corners) | max rel diff | switches |
+|---|---|---|---|---|---|
+| 1 | -90.7 / -123.5 / -214.4 | -90.5 / -123.7 / -214.4 | -214.8 .. -213.6 | 0.22 % | 0 |
+| 2 | +878.7 / +1239.1 / +2241.2 | +879.0 / +1238.7 / +2241.2 | +2240.5 .. +2242.1 | 0.04 % | 0 |
+| 3 | +747.2 / +3125.2 / +4485.0 | +747.6 / +3124.4 / +4484.6 | +4481.7 .. +4487.5 | 0.05 % | 0 |
+| 4 | +368.1 / +5356.0 / +6714.3 | +368.2 / +5355.7 / +6714.1 | +6710.7 .. +6717.4 | 0.02 % | 0 |
+| 5 | +189.5 / +7447.0 / +8962.7 | +189.6 / +7446.7 / +8962.5 | +8959.0 .. +8966.0 | 0.01 % | 0 |
+largest difference 0.22 %; negative pivots at stage ends: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; switches logged: 0
+
+# Comparison with the 15 measured values (reporting run nl-q-h10, h = 10.0 mm)
+
+## Case free (no gravity)
+| Step | Dir | model (um, signed) | measured (um) | ratio | agrees (+-25 %) | linear P (um) |
+|---|---|---|---|---|---|---|
+| 1 | L | -90.7 | 30.9 | 2.94 | no | -91.1 |
+| 1 | S | -123.5 | 47.8 | 2.58 | no | -124.0 |
+| 1 | D | -214.4 | 45.41 | 4.72 | no | -215.0 |
+| 2 | L | +878.7 | 26.2 | 33.54 | no | +1206.9 |
+| 2 | S | +1239.1 | 30.9 | 40.10 | no | +1642.7 |
+| 2 | D | +2241.2 | 41.83 | 53.58 | no | +2849.5 |
+| 3 | L | +747.2 | 39.8 | 18.77 | no | +2790.1 |
+| 3 | S | +3125.2 | 28.3 | 110.43 | no | +3803.7 |
+| 3 | D | +4485.0 | 30.36 | 147.73 | no | +6631.0 |
+| 4 | L | +368.1 | 213.9 | 1.72 | no | +4041.4 |
+| 4 | S | +5356.0 | 98.1 | 54.60 | no | +5508.6 |
+| 4 | D | +6714.3 | 161.73 | 41.52 | no | +9598.0 |
+| 5 | L | +189.5 | 434.2 | 0.44 | no | +5335.4 |
+| 5 | S | +7447.0 | 251.3 | 29.63 | no | +7271.1 |
+| 5 | D | +8962.7 | 459.75 | 19.49 | no | +12661.9 |
+agree 0/15, step-5 D agrees: False, MARE 3653 %, gap closed at step-5 D: f = 0.104; step-5 shape |L|/|D| = 0.02, |S|/|D| = 0.83 (measured 0.94, 0.55)
+VERDICT (protocol): does not reproduce the measurements
+
+## Case flat-up (assumed support)
+| Step | Dir | model (um, signed) | measured (um) | ratio | agrees (+-25 %) | linear P (um) |
+|---|---|---|---|---|---|---|
+| 1 | L | -0.1 | 30.9 | 0.00 | no | -91.1 |
+| 1 | S | -0.1 | 47.8 | 0.00 | no | -124.0 |
+| 1 | D | -0.2 | 45.41 | 0.00 | no | -215.0 |
+| 2 | L | +164.7 | 26.2 | 6.29 | no | +1206.9 |
+| 2 | S | +155.0 | 30.9 | 5.02 | no | +1642.7 |
+| 2 | D | +381.8 | 41.83 | 9.13 | no | +2849.5 |
+| 3 | L | +744.8 | 39.8 | 18.71 | no | +2790.1 |
+| 3 | S | +669.4 | 28.3 | 23.65 | no | +3803.7 |
+| 3 | D | +1873.4 | 30.36 | 61.70 | no | +6631.0 |
+| 4 | L | +1269.0 | 213.9 | 5.93 | no | +4041.4 |
+| 4 | S | +1074.3 | 98.1 | 10.95 | no | +5508.6 |
+| 4 | D | +3095.5 | 161.73 | 19.14 | no | +9598.0 |
+| 5 | L | +1847.3 | 434.2 | 4.25 | no | +5335.4 |
+| 5 | S | +1271.2 | 251.3 | 5.06 | no | +7271.1 |
+| 5 | D | +4139.8 | 459.75 | 9.00 | no | +12661.9 |
+agree 0/15, step-5 D agrees: False, MARE 1132 %, gap closed at step-5 D: f = 0.337; step-5 shape |L|/|D| = 0.45, |S|/|D| = 0.31 (measured 0.94, 0.55)
+VERDICT (protocol): does not reproduce the measurements
+
+## Case flat-down (assumed support)
+| Step | Dir | model (um, signed) | measured (um) | ratio | agrees (+-25 %) | linear P (um) |
+|---|---|---|---|---|---|---|
+| 1 | L | -1.1 | 30.9 | 0.03 | no | -91.1 |
+| 1 | S | -1.1 | 47.8 | 0.02 | no | -124.0 |
+| 1 | D | -2.2 | 45.41 | 0.05 | no | -215.0 |
+| 2 | L | +1.1 | 26.2 | 0.04 | no | +1206.9 |
+| 2 | S | +1.0 | 30.9 | 0.03 | no | +1642.7 |
+| 2 | D | +4.5 | 41.83 | 0.11 | no | +2849.5 |
+| 3 | L | +300.2 | 39.8 | 7.54 | no | +2790.1 |
+| 3 | S | +299.6 | 28.3 | 10.59 | no | +3803.7 |
+| 3 | D | +310.3 | 30.36 | 10.22 | no | +6631.0 |
+| 4 | L | +1253.5 | 213.9 | 5.86 | no | +4041.4 |
+| 4 | S | +1251.7 | 98.1 | 12.76 | no | +5508.6 |
+| 4 | D | +1268.8 | 161.73 | 7.85 | no | +9598.0 |
+| 5 | L | +2027.3 | 434.2 | 4.67 | no | +5335.4 |
+| 5 | S | +2024.8 | 251.3 | 8.06 | no | +7271.1 |
+| 5 | D | +2048.4 | 459.75 | 4.46 | no | +12661.9 |
+agree 0/15, step-5 D agrees: False, MARE 458 %, gap closed at step-5 D: f = 0.549; step-5 shape |L|/|D| = 0.99, |S|/|D| = 0.99 (measured 0.94, 0.55)
+VERDICT (protocol): does not reproduce the measurements
+
+## Case pins-up (assumed support)
+| Step | Dir | model (um, signed) | measured (um) | ratio | agrees (+-25 %) | linear P (um) |
+|---|---|---|---|---|---|---|
+| 1 | L | -99.7 | 30.9 | 3.23 | no | -91.1 |
+| 1 | S | +6492.7 | 47.8 | 135.83 | no | -124.0 |
+| 1 | D | +11768.2 | 45.41 | 259.15 | no | -215.0 |
+| 2 | L | -206.5 | 26.2 | 7.88 | no | +1206.9 |
+| 2 | S | +8266.6 | 30.9 | 267.53 | no | +1642.7 |
+| 2 | D | +14073.5 | 41.83 | 336.45 | no | +2849.5 |
+| 3 | L | -298.1 | 39.8 | 7.49 | no | +2790.1 |
+| 3 | S | +10427.6 | 28.3 | 368.47 | no | +3803.7 |
+| 3 | D | +16893.6 | 30.36 | 556.44 | no | +6631.0 |
+| 4 | L | -355.8 | 213.9 | 1.66 | no | +4041.4 |
+| 4 | S | +12146.6 | 98.1 | 123.82 | no | +5508.6 |
+| 4 | D | +19094.4 | 161.73 | 118.06 | no | +9598.0 |
+| 5 | L | -397.5 | 434.2 | 0.92 | yes | +5335.4 |
+| 5 | S | +13936.8 | 251.3 | 55.46 | no | +7271.1 |
+| 5 | D | +21356.4 | 459.75 | 46.45 | no | +12661.9 |
+agree 1/15, step-5 D agrees: False, MARE 15160 %, gap closed at step-5 D: f = -0.158; step-5 shape |L|/|D| = 0.02, |S|/|D| = 0.65 (measured 0.94, 0.55)
+VERDICT (protocol): does not reproduce the measurements
+
+## Case pins-down (assumed support)
+| Step | Dir | model (um, signed) | measured (um) | ratio | agrees (+-25 %) | linear P (um) |
+|---|---|---|---|---|---|---|
+| 1 | L | +115.2 | 30.9 | 3.73 | no | -91.1 |
+| 1 | S | -6736.7 | 47.8 | 140.93 | no | -124.0 |
+| 1 | D | -12086.5 | 45.41 | 266.16 | no | -215.0 |
+| 2 | L | +8.8 | 26.2 | 0.34 | no | +1206.9 |
+| 2 | S | -5048.6 | 30.9 | 163.38 | no | +1642.7 |
+| 2 | D | -9858.4 | 41.83 | 235.68 | no | +2849.5 |
+| 3 | L | -27.3 | 39.8 | 0.69 | no | +2790.1 |
+| 3 | S | -3110.6 | 28.3 | 109.91 | no | +3803.7 |
+| 3 | D | -7037.1 | 30.36 | 231.79 | no | +6631.0 |
+| 4 | L | +352.7 | 213.9 | 1.65 | no | +4041.4 |
+| 4 | S | -1472.0 | 98.1 | 15.00 | no | +5508.6 |
+| 4 | D | -4338.7 | 161.73 | 26.83 | no | +9598.0 |
+| 5 | L | +2746.6 | 434.2 | 6.33 | no | +5335.4 |
+| 5 | S | +1524.9 | 251.3 | 6.07 | no | +7271.1 |
+| 5 | D | +408.2 | 459.75 | 0.89 | yes | +12661.9 |
+agree 1/15, step-5 D agrees: True, MARE 7977 %, gap closed at step-5 D: f = 1.036; step-5 shape |L|/|D| = 6.73, |S|/|D| = 3.74 (measured 0.94, 0.55)
+VERDICT (protocol): matches the final value only
+
+## Gap split at step-5 D (log scale; 1 = closes the 27.5x gap)
+linear P 12661.9 um -> free nonlinear 8962.7 um: f_NL = 0.104
+flat-up   : D    4139.8 um, ratio to measured   9.00, f_support +0.233, total f +0.337, agree 0/15
+flat-down : D    2048.4 um, ratio to measured   4.46, f_support +0.445, total f +0.549, agree 0/15
+pins-up   : D   21356.4 um, ratio to measured  46.45, f_support -0.262, total f -0.158, agree 1/15
+pins-down : D     408.2 um, ratio to measured   0.89, f_support +0.932, total f +1.036, agree 1/15
+
+VERDICT (protocol): neither explains the gap; matches the final value only: pins-down. Closest step-5 D: pins-down (408.2 um).

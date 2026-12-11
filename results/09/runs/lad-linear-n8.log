@@ -1,0 +1,8 @@
+T=25 cte=1.2 s=4.0e-04: direct -13.3153606579 linear -13.3153606579 rel +1.07e-12
+T=25 cte=0.8 s=5.5e-04: direct 86.0780748739 linear 86.0780748739 rel -6.67e-14
+T=100 cte=1.2 s=4.0e-04: direct -51.5885824199 linear -51.5885824199 rel -4.48e-14
+T=100 cte=0.8 s=5.5e-04: direct 11.1494609680 linear 11.1494609680 rel +4.97e-13
+T=150 cte=1.2 s=4.0e-04: direct -1.9807177679 linear -1.9807177679 rel +1.09e-12
+T=150 cte=0.8 s=5.5e-04: direct 13.7965425557 linear 13.7965425557 rel +3.58e-14
+25 C equivalence: E25=2.941250e-03; W(cte 1.1) 53.8950323655  W(s=0.1*E25) 53.8950323655 rel +0.00e+00
+LINEARITY worst 1.09e-12 (accept 1e-08) -> PASS

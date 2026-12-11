@@ -1,0 +1,46 @@
+Warp 1.19.0 initialized:
+   CUDA not enabled in this build
+   Devices:
+     "cpu"      : "arm"
+   Kernel cache:
+     ~/Library/Caches/warp/1.19.0
+Step 0
+Module warp._src.fem.space.restriction.dyn.fill_element_node_indices_3edd88d1 37edbc9 load on device 'cpu' took 1.20 ms  (cached)
+Module warp.fem.utils 72d338f load on device 'cpu' took 0.15 ms  (cached)
+Module warp.fem.space.restriction c8c4e6f load on device 'cpu' took 0.10 ms  (cached)
+Module warp._src.fem.space.restriction.dyn.fill_element_node_indices_96ca3c70 d93a437 load on device 'cpu' took 0.48 ms  (cached)
+Module warp._src.fem.space.restriction.dyn.fill_element_node_indices_f6622507 cdfe03c load on device 'cpu' took 0.10 ms  (cached)
+Module __main__.symmetric_grad_form_b307ae62 9c54fe6 load on device 'cpu' took 0.45 ms  (cached)
+Module warp._src.fem.field.virtual.dyn.dispatch_bilinear_kernel_fn_8de50587 911433a load on device 'cpu' took 0.40 ms  (cached)
+Module _bsr_accumulate_triplet_values_89c51218 435d473 load on device 'cpu' took 0.10 ms  (cached)
+Module __main__.tensor_mass_form_07d7532d 98c2ec9 load on device 'cpu' took 0.39 ms  (cached)
+Module warp.examples.fem.utils 5b96848 load on device 'cpu' took 0.34 ms  (cached)
+Module __main__.stress_form_f922fe3c 5a5ec21 load on device 'cpu' took 0.35 ms  (cached)
+Module make_bsr_mm_count_coeffs__locals__bsr_mm_count_coeffs_65a0dbd4 663e62b load on device 'cpu' took 0.45 ms  (cached)
+Module warp.sparse 28a4ccb load on device 'cpu' took 0.46 ms  (cached)
+Module _bsr_mm_compute_values_e9110762 9f61b2b load on device 'cpu' took 0.36 ms  (cached)
+Module _bsr_transpose_values_1d188087 6fb1a7a load on device 'cpu' took 0.10 ms  (cached)
+Module _bsr_mm_compute_values_e9110762 e63e639 load on device 'cpu' took 0.39 ms  (cached)
+Module __main__.gravity_form_347b683e 3ec8ca8 load on device 'cpu' took 0.32 ms  (cached)
+Module warp._src.fem.field.virtual.dyn.dispatch_linear_kernel_fn_68c9fa85 8857e1c load on device 'cpu' took 0.40 ms  (cached)
+Module __main__.boundary_stress_form_df47e0a0 fc7bd7d load on device 'cpu' took 0.36 ms  (cached)
+Module warp._src.fem.field.virtual.dyn.dispatch_linear_kernel_fn_8147f97a bc2a94e load on device 'cpu' took 0.42 ms  (cached)
+Module __main__.bottom_boundary_projector_form_bf3e268a a8f9ea7 load on device 'cpu' took 0.34 ms  (cached)
+Module __main__.bottom_boundary_projector_form_a3db29f3 334d980 load on device 'cpu' took 0.51 ms  (cached)
+Module warp.fem.dirichlet 5555c48 load on device 'cpu' took 0.10 ms  (cached)
+Module make_bsr_mv_kernel__locals__bsr_mv_kernel_38b1241f 8e61ec7 load on device 'cpu' took 0.09 ms  (cached)
+Module warp.fem.linalg aec3dd1 load on device 'cpu' took 0.08 ms  (cached)
+Module _bsr_assign_copy_blocks_25808539 67ad333 load on device 'cpu' took 0.08 ms  (cached)
+Module _bsr_axpy_add_block_afd50a07 dd4d7a8 load on device 'cpu' took 0.09 ms  (cached)
+Module _bsr_mm_compute_values_e9110762 51a869f load on device 'cpu' took 0.34 ms  (cached)
+Module _bsr_get_diag_kernel_5fe2732f fe204cc load on device 'cpu' took 0.10 ms  (cached)
+Module _extract_inverse_diagonal_blocked_5f616e6e f1e10d4 load on device 'cpu' took 0.08 ms  (cached)
+Module _create_tiled_dot_kernels__locals__block_dot_kernel_ade8352a f777f27 load on device 'cpu' took 0.09 ms  (cached)
+Module _create_tiled_dot_kernels__locals__block_sum_kernel_04a92477 9b58765 load on device 'cpu' took 0.08 ms  (cached)
+Module warp.optim.linear 547bb1a load on device 'cpu' took 0.12 ms  (cached)
+Module _diag_mv_kernel_55845888 59230c5 load on device 'cpu' took 0.07 ms  (cached)
+Module warp.optim.linear 1c89ad0 load on device 'cpu' took 0.13 ms  (cached)
+Module warp.optim.linear ee6b711 load on device 'cpu' took 0.10 ms  (cached)
+Module warp.utils 0c999a3 load on device 'cpu' took 4.85 ms  (cached)
+Module warp.fem.linalg 2b502c7 load on device 'cpu' took 2.88 ms  (cached)
+Step 1

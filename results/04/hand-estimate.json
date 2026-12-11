@@ -1,0 +1,81 @@
+[
+ {
+  "model": "P",
+  "step": 1,
+  "kappa_stoney_per_m": -0.002032444174737292,
+  "kappa_laminate_per_m": -0.002023582829740042,
+  "D_stoney_um": -215.94719356583724,
+  "D_laminate_um": -215.00567565987944,
+  "R_laminate_m": 494.17300112615806,
+  "N_total_N_per_m": -40.46214182911825,
+  "film_stress_MPa": {
+   "WAL": -44.431578947368415,
+   "release": -0.018849350649350467
+  },
+  "FE_D_um": -215.03,
+  "FE_source": "P h=12.5 (regions; step 1 has no RM)"
+ },
+ {
+  "model": "P",
+  "step": 5,
+  "kappa_stoney_per_m": 0.11473250373192798,
+  "kappa_laminate_per_m": 0.11543032243105816,
+  "D_stoney_um": 12190.328521517346,
+  "D_laminate_um": 12264.471758299927,
+  "R_laminate_m": 8.663234919033162,
+  "N_total_N_per_m": 2284.1084129708815,
+  "film_stress_MPa": {
+   "WAL": -44.431578947368415,
+   "release": -0.018849350649350467,
+   "RP1": 62.73,
+   "RM1-Cu": 0.0,
+   "RM1-fill": 46.04382,
+   "RP2": 62.73,
+   "RM2-Cu": 0.0,
+   "RM2-fill": 56.187261,
+   "RP3": 62.73,
+   "RM3-Cu": 0.0,
+   "RM3-fill": 59.34885299999999,
+   "RP4": 62.73
+  },
+  "FE_D_um": 12314.9,
+  "FE_source": "P-whole h=25"
+ },
+ {
+  "model": "paper-actual",
+  "step": 1,
+  "kappa_stoney_per_m": -0.0008120946301844557,
+  "kappa_laminate_per_m": -0.0008097221310068583,
+  "D_stoney_um": -86.28505445709841,
+  "D_laminate_um": -86.03297641947869,
+  "R_laminate_m": 1234.991562792706,
+  "N_total_N_per_m": -16.167277071428572,
+  "film_stress_MPa": {
+   "WAL+release eq": -6.545456304222093
+  },
+  "FE_D_um": -86.0,
+  "FE_source": "paper-actual h=12.5"
+ },
+ {
+  "model": "paper-actual",
+  "step": 5,
+  "kappa_stoney_per_m": 0.2709311748539057,
+  "kappa_laminate_per_m": 0.2719190978486614,
+  "D_stoney_um": 28786.43732822748,
+  "D_laminate_um": 28891.40414642027,
+  "R_laminate_m": 3.67756442232887,
+  "N_total_N_per_m": 5393.730248106493,
+  "film_stress_MPa": {
+   "WAL+release eq": -6.545456304222093,
+   "RP1": 62.73,
+   "RM1": 308.59045614035085,
+   "RP2": 62.73,
+   "RM2": 152.75749279538906,
+   "RP3": 62.73,
+   "RM3": 96.6541176470588,
+   "RP4": 62.73
+  },
+  "FE_D_um": 28890.1,
+  "FE_source": "paper-actual-whole h=25"
+ }
+]

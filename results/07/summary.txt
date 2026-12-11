@@ -1,0 +1,26 @@
+(a) small-load el: step1 1.00000 step2 1.00007 step3 1.00004
+(a) small-load ve: step1 1.00000 step2 1.00006 step3 1.00003
+(b) linear plate el: step1 0.1600 vs 0.1600 (-6.53e-08) step2 1.7613 vs 1.7596 (+9.45e-04) step3 1.1596 vs 1.1587 (+7.46e-04)
+(b) linear plate ve: step1 0.1284 vs 0.1284 (-1.07e-04) step2 1.4937 vs 1.4927 (+6.34e-04) step3 1.0062 vs 1.0058 (+4.22e-04)
+== el h=7.5 (05 linear: 0.1600 / 1.7596 / 1.1587)
+  free       step1 W=+0.1587 x0.99 AGREE f=-58.737 K2/K1=0.996  step2 W=+1.3371 x1.51 - f=0.401 K2/K1=0.999  step3 W=+0.9482 x1.53 - f=0.321 K2/K1=0.999
+  chuck      step1 W=+0.0546 x0.34 - f=-7603.316 K2/K1=0.998  step2 W=+1.3017 x1.47 - f=0.44 K2/K1=1.0  step3 W=+0.8989 x1.45 - f=0.406 K2/K1=1.0
+  pins       step1 W=+0.1289 x0.81 AGREE f=-1527.096 K2/K1=0.989  step2 W=+1.3620 x1.54 - f=0.374 K2/K1=0.999  step3 W=+0.9651 x1.56 - f=0.292 K2/K1=0.999
+  chuck_flip step1 W=+0.0536 x0.33 - f=-7735.547 K2/K1=0.984  step2 W=+1.2824 x1.45 - f=0.462 K2/K1=0.999  step3 W=+0.8725 x1.41 - f=0.454 K2/K1=0.999
+  verdict el: neither explains the gap
+== ve h=7.5 (05 linear: 0.1284 / 1.4927 / 1.0058)
+  free       step1 W=+0.1280 x0.80 AGREE f=-0.017 K2/K1=0.996  step2 W=+1.1923 x1.34 - f=0.432 K2/K1=0.999  step3 W=+0.8507 x1.37 - f=0.346 K2/K1=0.999
+  chuck      step1 W=+0.0233 x0.15 - f=-7.773 K2/K1=0.984  step2 W=+1.1530 x1.30 - f=0.496 K2/K1=1.0  step3 W=+0.7972 x1.29 - f=0.48 K2/K1=1.0
+  pins       step1 W=+0.1280 x0.80 AGREE f=-0.017 K2/K1=0.972  step2 W=+1.2093 x1.36 - f=0.405 K2/K1=0.999  step3 W=+0.8613 x1.39 - f=0.321 K2/K1=0.999
+  chuck_flip step1 W=+0.0356 x0.22 - f=-5.84 K2/K1=0.969  step2 W=+1.1324 x1.28 - f=0.531 K2/K1=0.999  step3 W=+0.7692 x1.24 AGREE f=0.554 K2/K1=0.999
+  verdict ve: neither explains the gap
+  mesh el h=15: step1 +0.15865 step2 +1.33647 step3 +0.94795  K2/K1 0.9990 rss 0.613613568 wall 48.52
+  mesh el h=10: step1 +0.15866 step2 +1.33535 step3 +0.94722  K2/K1 0.9990 rss 1.77053696 wall 217.71
+  mesh el h=7.5: step1 +0.15865 step2 +1.33705 step3 +0.94824  K2/K1 0.9990 rss 3.372875776 wall 463.19
+  mesh el h=5: step1 +0.15865 step2 +1.33542 step3 +0.94725  K2/K1 0.9990 rss 6.524944384 wall 692.52
+  mesh ve h=15: step1 +0.12795 step2 +1.19176 step3 +0.85044  K2/K1 0.9991 rss 0.838877184 wall 47.09
+  mesh ve h=10: step1 +0.12795 step2 +1.19061 step3 +0.84985  K2/K1 0.9991 rss 1.555218432 wall 119.51
+  mesh ve h=7.5: step1 +0.12795 step2 +1.19226 step3 +0.85071  K2/K1 0.9991 rss 3.833102336 wall 472.57
+  check nl-ve-h10-c120 vs nl-ve-h10: step1 +1.04e-04 step2 +2.59e-04 step3 +2.26e-04
+  check nl-el-h10-k10 vs nl-el-h10: step1 +0.00e+00 step2 +0.00e+00 step3 +0.00e+00 step1/chuck -5.51e-03 step1/pins +2.66e-15 step1/chuck_flip -5.82e-04 step2/chuck +3.01e-04 step2/pins -4.44e-16 step2/chuck_flip -2.05e-04 step3/chuck -9.07e-05 step3/pins +2.00e-15 step3/chuck_flip -4.23e-04
+  largest peak RSS 6.52 GB

@@ -1,0 +1,1 @@
+bend check: (a) order equal True, (b) window ok True -> agrees True

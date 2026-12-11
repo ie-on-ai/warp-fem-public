@@ -1,0 +1,9 @@
+== TV1 aligned:24:1: W = 91.945873 um (ptp 91.945873), dofs 180075; AD total 255.9 s (forward only 242.0 s), FD 7 params x 2 runs: 
+   param           AD dW/dth   S (norm.)
+   emc_cte   -2.87758787e+02    -3.1297
+   emc_E     -9.35761685e+01    -1.0177
+   pp_cte    +4.44097487e+01    +0.4830
+   pp_E      -6.48802595e+00    -0.0706
+   sm_cte    +1.28472001e+01    +0.1397
+   phi       +2.28214003e+01    +0.0372
+   T_bond    +1.74693935e+00    +3.6479

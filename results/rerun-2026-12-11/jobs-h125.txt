@@ -1,0 +1,11 @@
+04|P-h12.5|18|6|h125|-|.venv/bin/python scripts/hu_run.py forward P 12.5 results-rerun/04/runs/P-h12.5.json nzg=1 degree=2 thin_et=1 save=results-rerun/04/viz/hu-field-P-h12.5.npz
+04|paper-actual-h12.5|18|6|h125|P-h12.5|.venv/bin/python scripts/hu_run.py forward paper-actual 12.5 results-rerun/04/runs/paper-actual-h12.5.json nzg=1 degree=2 thin_et=1
+04|paper-eqref-h12.5|18|6|h125|paper-actual-h12.5|.venv/bin/python scripts/hu_run.py forward paper-eqref 12.5 results-rerun/04/runs/paper-eqref-h12.5.json nzg=1 degree=2 thin_et=1
+04|paper-avgref-h12.5|18|6|h125|paper-eqref-h12.5|.venv/bin/python scripts/hu_run.py forward paper-avgref 12.5 results-rerun/04/runs/paper-avgref-h12.5.json nzg=1 degree=2 thin_et=1
+04|P-h12.5-dielcte0|18|6|h125|paper-avgref-h12.5|.venv/bin/python scripts/hu_run.py forward P 12.5 results-rerun/04/runs/P-h12.5-dielcte0.json nzg=1 degree=2 thin_et=1 diel_cte=0
+04|hu-compare|2|4|c04|P-h12.5-dielcte0|.venv/bin/python scripts/rerun_hu_compare.py
+06|hu-nl-compare|2|4|c06|P-h12.5-dielcte0|.venv/bin/python scripts/rerun_hu_nl_compare.py nl-q-h10 nl-full-h20 nl-full-h20-imp
+04|hu-export-render|3|4|cr|P-h12.5-dielcte0|.venv/bin/python scripts/rerun_hu_export_render.py
+04|render-hu-still|9|4|cr|hu-export-render|/opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_hu.py -- still {out}/viz/hu-still.png step5
+04|render-hu-frames|9|4|cr|render-hu-still|/opt/homebrew/bin/blender -b -P scripts/rerun_render_blender_hu.py -- frames {out}/viz/hu-frames 12 24
+04|encode-hu|1|4|cr|render-hu-frames|/opt/local/bin/ffmpeg -y -loglevel error -framerate 24 -i {out}/viz/hu-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 {out}/viz/hu-process.mp4

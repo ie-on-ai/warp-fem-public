@@ -1,0 +1,16 @@
+ends03 written
+ends04 written
+{"workers": 3, "threads": 4, "jobs": 74, "rc": [0, 0, 0]}
+{"workers": 3, "threads": 4, "jobs": 32, "rc": [0, 0, 0]}
+10 corner jobs written
+{"workers": 3, "threads": 4, "jobs": 10, "rc": [0, 0, 0]}
+{"workers": 3, "threads": 4, "jobs": 83, "rc": [0, 0, 0]}
+30 corner jobs written
+{"workers": 3, "threads": 4, "jobs": 30, "rc": [0, 0, 0]}
+ends04A1 written
+{"workers": 2, "threads": 4, "jobs": 2, "rc": [0, 0]}
+30 corner jobs written
+{"workers": 3, "threads": 4, "jobs": 30, "rc": [0, 0, 0]}
+report 03 written
+report 04 written
+report 04 written

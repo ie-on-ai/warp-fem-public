@@ -1,0 +1,3 @@
+{"n": 12, "phi": 0.15, "s": 0.0003, "tv": "TV1", "ptp": 73.4971385134813, "W": 73.32726402709717, "wall_s": 70.89186899998458}
+s=0.0003: ptp warp 73.497125 skfem 73.497139 rel -1.78e-07; W warp 73.327248 skfem 73.327264 rel -2.23e-07; max |du| 1.63e-05 um
+SHRINKAGE CROSSCHECK worst rel 2.23e-07 (accept 1e-05) -> PASS

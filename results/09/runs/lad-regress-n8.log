@@ -1,0 +1,7 @@
+TV1 baseline: W03 93.6179057324 Wtwin 93.6179057324 rel +0.00e+00  max|du|/max|u| 0.00e+00
+TV1 truth_s0: W03 67.8613817059 Wtwin 67.8613817059 rel +0.00e+00  max|du|/max|u| 0.00e+00
+TV2 baseline: W03 79.8406555974 Wtwin 79.8406555974 rel +0.00e+00  max|du|/max|u| 0.00e+00
+TV2 truth_s0: W03 53.7287050315 Wtwin 53.7287050315 rel +0.00e+00  max|du|/max|u| 0.00e+00
+TV3 baseline: W03 67.8901260780 Wtwin 67.8901260780 rel +0.00e+00  max|du|/max|u| 0.00e+00
+TV3 truth_s0: W03 38.7160913419 Wtwin 38.7160913419 rel +0.00e+00  max|du|/max|u| 0.00e+00
+REGRESSION worst 0.00e+00 (accept 1e-09) -> PASS

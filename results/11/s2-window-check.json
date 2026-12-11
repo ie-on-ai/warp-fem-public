@@ -1,0 +1,617 @@
+{
+ "note": "Campaign 11, post-hoc check: item S2 (setpoint steps) with the down-step window as the hashed protocol defines it.",
+ "protocol_lines": "results/11-protocol.md:168-169",
+ "code_line": "scripts/floor_compare.py:165",
+ "rule_step_ratio": [
+  0.7,
+  1.4
+ ],
+ "settings": {
+  "primary": {
+   "protocol": {
+    "model_up_W": 1578.5521290839101,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -791.0685366986983,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8777474327651045,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8557599109168145,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1578.5521290839101,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -800.9963784614927,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8777474327651045,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.848015827466558,
+    "S2d_ok": true
+   }
+  },
+  "Rtop-lo": {
+   "protocol": {
+    "model_up_W": 1623.1847703607114,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -816.03542323731,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.9025652297680918,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8827685196643147,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1623.1847703607114,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -826.2207878786401,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.9025652297680918,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.874720939998182,
+    "S2d_ok": true
+   }
+  },
+  "Rtop-hi": {
+   "protocol": {
+    "model_up_W": 1520.4899681291886,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -760.8157844298323,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8454622064619495,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8230331731114734,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1520.4899681291886,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -770.4276662891328,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8454622064619495,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8156526951922003,
+    "S2d_ok": true
+   }
+  },
+  "Rbot-lo": {
+   "protocol": {
+    "model_up_W": 1578.9031531231412,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -791.2157257666437,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8779426182414641,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8559191366954032,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1578.9031531231412,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -801.1449609468352,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8779426182414641,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8481731319221621,
+    "S2d_ok": true
+   }
+  },
+  "zc-hi": {
+   "protocol": {
+    "model_up_W": 1611.8417383821657,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -809.9770180078301,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8962579833899067,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8762146749859333,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1611.8417383821657,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -820.0404462561537,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8962579833899067,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8681778049030079,
+    "S2d_ok": true
+   }
+  },
+  "Rp-lo": {
+   "protocol": {
+    "model_up_W": 1618.9160058004893,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -814.4319398925132,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.9001916007540232,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8810339079326607,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1618.9160058004893,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -824.4928778461378,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.9001916007540232,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8728915995724306,
+    "S2d_ok": true
+   }
+  },
+  "Rp-hi": {
+   "protocol": {
+    "model_up_W": 1476.0656034383805,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -733.8312990503226,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8207602207998056,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.7938419719282304,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1476.0656034383805,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -743.3856548163515,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8207602207998056,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.7870232851822606,
+    "S2d_ok": true
+   }
+  },
+  "L-hi": {
+   "protocol": {
+    "model_up_W": 1648.4968084532836,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -831.479959139736,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.916639884665109,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8994760665516782,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1648.4968084532836,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -841.7813638223085,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.916639884665109,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8911949404300836,
+    "S2d_ok": true
+   }
+  },
+  "lev-lo": {
+   "protocol": {
+    "model_up_W": 1580.638839971902,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -792.7387826620645,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8789077397902013,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8575667449274103,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1580.638839971902,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -802.684284871237,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8789077397902013,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8498028160088716,
+    "S2d_ok": true
+   }
+  },
+  "lev-hi": {
+   "protocol": {
+    "model_up_W": 1578.0791218209415,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -790.7002916721316,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8774844190178227,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8553615518410694,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1578.0791218209415,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -800.6242285154885,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8774844190178227,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8476218318719605,
+    "S2d_ok": true
+   }
+  },
+  "lamscr-lo": {
+   "protocol": {
+    "model_up_W": 1534.702549283363,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -766.2707406819964,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8533650538821876,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8289342204415671,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1534.702549283363,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -775.9769294547377,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8533650538821876,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8215277067674697,
+    "S2d_ok": true
+   }
+  },
+  "lamscr-hi": {
+   "protocol": {
+    "model_up_W": 1612.0716612972794,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -810.6070984130909,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.896385831083218,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8768962816059191,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1612.0716612972794,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -820.6974815765427,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.896385831083218,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.868873408985469,
+    "S2d_ok": true
+   }
+  },
+  "cell-lo": {
+   "protocol": {
+    "model_up_W": 1582.6576374695724,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -792.8057273072839,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8800302838533367,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8576391641186327,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1582.6576374695724,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -802.7534038622729,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8800302838533367,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8498759923676581,
+    "S2d_ok": true
+   }
+  },
+  "cell-hi": {
+   "protocol": {
+    "model_up_W": 1574.4466206982481,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -789.3313460901127,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8754645816768722,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8538806577149962,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1574.4466206982481,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -799.2393530607121,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8754645816768722,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8461556625654575,
+    "S2d_ok": true
+   }
+  },
+  "room-lo": {
+   "protocol": {
+    "model_up_W": 1621.4414621474505,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -809.2165806453851,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.9015958703909035,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.875392051181099,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1621.4414621474505,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -819.3516320710942,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.9015958703909035,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8674485564983697,
+    "S2d_ok": true
+   }
+  },
+  "room-hi": {
+   "protocol": {
+    "model_up_W": 1537.6123111596219,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -773.7454038404974,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8549830150313872,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8370201406645431,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1537.6123111596219,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -783.4754545614185,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8549830150313872,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8294664042998285,
+    "S2d_ok": true
+   }
+  },
+  "delay": {
+   "protocol": {
+    "model_up_W": 1511.5579607943325,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -784.3432525266907,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8404956004416853,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8484846517996395,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1511.5579607943325,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -793.8621927839395,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8404956004416853,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8404628565252028,
+    "S2d_ok": true
+   }
+  },
+  "fscale-lo": {
+   "protocol": {
+    "model_up_W": 1541.9064499933918,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -775.8490149719621,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8573707533061224,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.839295779235606,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1541.9064499933918,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -785.5064297975465,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8573707533061224,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8316166002204858,
+    "S2d_ok": true
+   }
+  },
+  "fscale-hi": {
+   "protocol": {
+    "model_up_W": 1612.695003031922,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -805.170516592848,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.896732437696479,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.87101511131744,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1612.695003031922,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -815.3546995081045,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.896732437696479,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8632169991956489,
+    "S2d_ok": true
+   }
+  },
+  "dTsup-lo": {
+   "protocol": {
+    "model_up_W": 1558.2358760142647,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -782.4719876921256,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8664506636266431,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8464603601563238,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1558.2358760142647,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -792.3016762860651,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8664506636266431,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8388107358355165,
+    "S2d_ok": true
+   }
+  },
+  "dTsup-hi": {
+   "protocol": {
+    "model_up_W": 1598.868382153556,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -799.6650857052712,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8890442019035659,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8650594616773054,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1598.868382153556,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -809.69108063692,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8890442019035659,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8572209190975992,
+    "S2d_ok": true
+   }
+  },
+  "cal": {
+   "protocol": {
+    "model_up_W": 1554.0232861202262,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -778.0106046549755,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8641082703051566,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8416341376821369,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1554.0232861202262,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -787.8026132391661,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.8641082703051566,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.8340475723866774,
+    "S2d_ok": true
+   }
+  },
+  "baseline": {
+   "protocol": {
+    "model_up_W": 1321.401544504143,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -668.6716930969358,
+    "measured_down_W": -924.404761904762,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.734759905593654,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.7233537954944314,
+    "S2d_ok": true
+   },
+   "code": {
+    "model_up_W": 1321.401544504143,
+    "measured_up_W": 1798.4126984126985,
+    "model_down_W": -675.3938363427711,
+    "measured_down_W": -944.5535714285716,
+    "S2a_up_sign": true,
+    "S2b_up_ratio": 0.734759905593654,
+    "S2b_ok": true,
+    "S2c_down_sign": true,
+    "S2d_down_ratio": 0.7150402653406783,
+    "S2d_ok": true
+   }
+  }
+ },
+ "protocol_window_all_settings": {
+  "S2c_all": true,
+  "S2d_all": true,
+  "S2d_ratio_range": [
+   0.7938419719282304,
+   0.8994760665516782
+  ]
+ }
+}

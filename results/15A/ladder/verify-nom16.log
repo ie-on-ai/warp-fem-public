@@ -1,0 +1,4 @@
+PASS nominal-n16 step1 vs stored P-ve-n16           got +1.2843703241e-01 ref +1.2843703241e-01 rel 0.00e+00 (tol 1e-06)
+PASS nominal-n16 step2 vs stored P-ve-n16           got +1.4927276388e+00 ref +1.4927276388e+00 rel 0.00e+00 (tol 1e-06)
+PASS nominal-n16 step3 vs stored P-ve-n16           got +1.0057858995e+00 ref +1.0057858995e+00 rel 0.00e+00 (tol 1e-06)
+nom16: ALL PASS (3 checks, 371 s)

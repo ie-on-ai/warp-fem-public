@@ -1,0 +1,11 @@
+{"id": "16-TV3-primary", "protocol": "16-hashed", "tv": "TV3", "setting": "primary", "n": 12, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+{"id": "16-TV3-E0A-TrA-tc-lo", "protocol": "16-hashed", "tv": "TV3", "setting": "E0A-TrA-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 146.35294117647058, "t_cool": 600.0}}
+{"id": "16-TV3-E0A-TrA-tc-hi", "protocol": "16-hashed", "tv": "TV3", "setting": "E0A-TrA-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 146.35294117647058, "t_cool": 21600.0}}
+{"id": "16-TV3-E0A-TrB-tc-lo", "protocol": "16-hashed", "tv": "TV3", "setting": "E0A-TrB-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 149.175, "t_cool": 600.0}}
+{"id": "16-TV3-E0A-TrB-tc-hi", "protocol": "16-hashed", "tv": "TV3", "setting": "E0A-TrB-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18394.802513762294, "Tr": 149.175, "t_cool": 21600.0}}
+{"id": "16-TV3-E0B-TrA-tc-lo", "protocol": "16-hashed", "tv": "TV3", "setting": "E0B-TrA-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 146.35294117647058, "t_cool": 600.0}}
+{"id": "16-TV3-E0B-TrA-tc-hi", "protocol": "16-hashed", "tv": "TV3", "setting": "E0B-TrA-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 146.35294117647058, "t_cool": 21600.0}}
+{"id": "16-TV3-E0B-TrB-tc-lo", "protocol": "16-hashed", "tv": "TV3", "setting": "E0B-TrB-tc-lo", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 149.175, "t_cool": 600.0}}
+{"id": "16-TV3-E0B-TrB-tc-hi", "protocol": "16-hashed", "tv": "TV3", "setting": "E0B-TrB-tc-hi", "n": 12, "n_steps": 120, "expect": {"E0": 18299.725416322162, "Tr": 149.175, "t_cool": 21600.0}}
+{"id": "16-TV3-scn-E0-25C", "protocol": "16-hashed", "tv": "TV3", "setting": "scn-E0-25C", "n": 12, "n_steps": 120, "expect": {"E0": 20700.0, "Tr": 147.76397058823528, "t_cool": 3600.0}}
+{"id": "16-TV3-scn-Tr-onset", "protocol": "16-hashed", "tv": "TV3", "setting": "scn-Tr-onset", "n": 12, "n_steps": 120, "expect": {"E0": 18347.263965042228, "Tr": 141.10484692951584, "t_cool": 3600.0}}

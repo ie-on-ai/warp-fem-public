@@ -1,0 +1,47 @@
+{
+ "seed": 1000,
+ "rows": [
+  {
+   "step": 1,
+   "chosen_live": 21,
+   "chosen_emulator_run": 21,
+   "J_rel_diff_emulator_vs_live": 0.0002678618297812909,
+   "s": 154.99606979102828
+  },
+  {
+   "step": 2,
+   "chosen_live": 17,
+   "chosen_emulator_run": 17,
+   "J_rel_diff_emulator_vs_live": 0.00026875960278809747,
+   "s": 160.67048324999632
+  },
+  {
+   "step": 3,
+   "chosen_live": 16,
+   "chosen_emulator_run": 16,
+   "J_rel_diff_emulator_vs_live": 0.00026267770929137103,
+   "s": 157.49699666595552
+  },
+  {
+   "step": 4,
+   "chosen_live": 15,
+   "chosen_emulator_run": 15,
+   "J_rel_diff_emulator_vs_live": 0.0002392697539680861,
+   "s": 147.12953379098326
+  },
+  {
+   "step": 5,
+   "chosen_live": 0,
+   "chosen_emulator_run": 0,
+   "J_rel_diff_emulator_vs_live": 0.00026825039005725455,
+   "s": 147.2796352909645
+  },
+  {
+   "step": 6,
+   "chosen_live": 23,
+   "chosen_emulator_run": 23,
+   "J_rel_diff_emulator_vs_live": 0.0002548594287511463,
+   "s": 147.12188424996566
+  }
+ ]
+}

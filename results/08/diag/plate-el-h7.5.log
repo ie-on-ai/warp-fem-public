@@ -1,0 +1,11 @@
+  pi_hot    T= 120.0  W -0.2451 mm (edge -0.2446, rim -0.2451..-0.2441)  K1 -0.02157 K2 -0.02152 1/m  ratio 0.998  neg 0  eig ['4.71e-05', '4.71e-05', '1.65e-04']
+   DIAG pi_hot: 4.715e-05 mixed  4.715e-05 mixed  1.654e-04 round  3.116e-04 sin2  3.122e-04 cos2  6.024e-04 sin2
+  step1     T=  25.0  W +0.1587 mm (edge +0.1582, rim +0.1577..+0.1587)  K1 +0.01403 K2 +0.01398 1/m  ratio 0.996  neg 0  eig ['4.71e-05', '4.71e-05', '1.59e-04']
+   DIAG step1: 4.708e-05 mixed  4.708e-05 mixed  1.591e-04 round  3.188e-04 sin2  3.194e-04 cos2  6.028e-04 sin2
+  mould_hot T= 125.0  W -0.2650 mm (edge -0.2645, rim -0.2650..-0.2640)  K1 -0.02329 K2 -0.02323 1/m  ratio 0.998  neg 0  eig ['4.72e-05', '4.72e-05', '1.67e-04']
+   DIAG mould_hot: 4.724e-05 mixed  4.724e-05 mixed  1.674e-04 round  3.100e-04 sin2  3.105e-04 cos2  6.027e-04 sin2
+  step2     T=  25.0  W +1.3371 mm (edge +1.3354, rim +1.3334..+1.3371)  K1 +0.10475 K2 +0.10464 1/m  ratio 0.999  neg 0  eig ['1.14e-04', '1.14e-04', '3.98e-04']
+   DIAG step2: 1.143e-04 mixed  1.143e-04 mixed  3.981e-04 sin2  3.989e-04 cos2  6.720e-04 round  7.368e-04 sin2
+  step3     T=  25.0  W +0.9482 mm (edge +0.9471, rim +0.9460..+0.9482)  K1 +0.07705 K2 +0.07697 1/m  ratio 0.999  neg 0  eig ['7.96e-05', '7.96e-05', '3.49e-04']
+   DIAG step3: 7.964e-05 mixed  7.965e-05 mixed  3.486e-04 sin2  3.493e-04 cos2  4.083e-04 round  6.820e-04 sin2
+done {'pi_hot': (-0.24507, -0.24507), 'step1': (0.158654, 0.158654), 'mould_hot': (-0.264963, -0.264963), 'step2': (1.337052, 1.337052), 'step3': (0.948244, 0.948244)}

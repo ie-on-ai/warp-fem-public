@@ -1,0 +1,4 @@
+lad-mesh-n16 7.5 .venv/bin/python scripts/twin_lad_mesh.py results/09/runs/lad-mesh-n16.json 16
+emu-check-n8 1.5 .venv/bin/python scripts/twin_emu_check.py results/09/runs/emu-check-n8.json 8
+lad-zero-noise 0.5 .venv/bin/python scripts/twin_lad_zero_noise.py results/09/runs/lad-zero-noise.json
+info-rank 0.5 .venv/bin/python scripts/twin_info_rank.py results/09/runs/info-rank.json

@@ -1,0 +1,8 @@
+ends written
+rv written
+{"workers": 3, "threads": 4, "jobs": 103, "rc": [0, 0, 0]}
+{"workers": 3, "threads": 4, "jobs": 16, "rc": [0, 0, 0]}
+6 corner jobs written
+{"workers": 3, "threads": 4, "jobs": 6, "rc": [0, 0, 0]}
+4 nonlinear corner jobs written
+{"workers": 3, "threads": 4, "jobs": 4, "rc": [1, 1, 0]}

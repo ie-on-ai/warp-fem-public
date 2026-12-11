@@ -1,0 +1,4 @@
+PASS step 5 L FD d/ddiel_cte vs stored adjoint      got +8.8887721014e+01 ref +8.8887648323e+01 rel 8.18e-07 (tol 1e-06)
+PASS step 5 S FD d/ddiel_cte vs stored adjoint      got +1.2113436519e+02 ref +1.2113432594e+02 rel 3.24e-07 (tol 1e-06)
+PASS step 5 D FD d/ddiel_cte vs stored adjoint      got +2.1090095791e+02 ref +2.1090088622e+02 rel 3.40e-07 (tol 1e-06)
+04-fd: ALL PASS (3 checks, 133 s)

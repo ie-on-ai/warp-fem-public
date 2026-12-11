@@ -1,0 +1,1 @@
+done evaluate cmp-lamscr-lo {'P1_heat': True, 'P2_return': False, 'P3_flux': False, 'S1_order': True, 'S2a_up_sign': True, 'S2b_up_ratio': True, 'S2c_down_sign': True, 'S2d_down_ratio': True}

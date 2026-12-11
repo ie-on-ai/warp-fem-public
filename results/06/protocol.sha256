@@ -1,0 +1,3 @@
+ea875512253507bad7a060cea06c94e6c6a5f271935a48b079a16559398fad54  results/06-protocol.md
+The only edit since the original hash (c4d327d65589ba15f5781ecf4c95e6699b3b647fe88d6d08e8bab30b4b5c7845) is the removal of the written date and time in the line "Written ...", which changes the hash; the protocol text is otherwise unchanged.
+Applied unchanged by the re-run of 2026-12-11, whose own protocol (results/rerun-2026-12-11/protocol.md) was hashed at 13:25 KST, before the first run at 13:28.

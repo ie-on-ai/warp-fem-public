@@ -1,0 +1,47 @@
+{
+ "source": "viz/cheng-field.npz (scripts/cheng_export_render.py), aligned mesh N = 12, TV1",
+ "measured_TV1_um": 49.4,
+ "measured_source": "results/03-cheng2023-warp.md l.374",
+ "magnification": {
+  "displacement": 10,
+  "thickness": 5
+ },
+ "stages": [
+  {
+   "name": "S0",
+   "T": 25.0,
+   "W": 25.10779836848648,
+   "W_shown_um": "25.1",
+   "T_shown_C": "25"
+  },
+  {
+   "name": "S1",
+   "T": 217.0,
+   "W": 3.4567389148016563,
+   "W_shown_um": "3.5",
+   "T_shown_C": "217"
+  },
+  {
+   "name": "S2",
+   "T": 25.0,
+   "W": 341.146231760773,
+   "W_shown_um": "341.1",
+   "T_shown_C": "25"
+  },
+  {
+   "name": "S3",
+   "T": 175.0,
+   "W": 72.74861452485901,
+   "W_shown_um": "72.7",
+   "T_shown_C": "175"
+  },
+  {
+   "name": "S4",
+   "T": 25.0,
+   "W": 92.7561106846038,
+   "W_shown_um": "92.8",
+   "T_shown_C": "25"
+  }
+ ],
+ "note": "Values shown in the site clip cheng-process (rounded to 0.1 um); between stages the motion is a drawing aid. 217 C is an assumed effective die-attach temperature (results/03-cheng2023-warp.md l.57-58)."
+}

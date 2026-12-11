@@ -1,0 +1,6 @@
+PASS TV1 FD dW/demc_E vs wrapper adjoint            got -9.3718652316e+01 ref -9.3718669799e+01 rel 1.87e-07 (tol 0.0001)
+PASS TV1 FD dW/demc_E vs stored adjoint of 03       got -9.3718652316e+01 ref -9.3718669557e+01 rel 1.84e-07 (tol 0.0001)
+PASS TV1 FD dW/dE_si vs wrapper adjoint             got +1.1916292361e-01 ref +1.1916264995e-01 rel 2.30e-06 (tol 0.0001)
+PASS TV1 FD dW/dsm_E vs wrapper adjoint             got +1.2778117985e+01 ref +1.2777999498e+01 rel 9.27e-06 (tol 0.0001)
+PASS TV1 one-sided FD dW/drho_cu vs wrapper adjoint got +6.1674749682e+01 ref +6.1650222236e+01 rel 3.98e-04 (tol 0.002)
+03-fd: ALL PASS (5 checks, 133 s)
