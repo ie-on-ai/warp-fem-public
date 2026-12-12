@@ -451,3 +451,6 @@
 19:46:42 start encode-hu free=69% est=1.0GB workers=1 :: /opt/local/bin/ffmpeg -y -loglevel error -framerate 24 -i results-rerun/04/viz/hu-frames/f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 results-rerun/04/viz/hu-process.mp4
 19:46:57 done encode-hu rc=0 rss=1.18GB est=1.0GB wall=15s :: 
 19:47:12 sched jobs-h125.txt finished; failed=[]
+09:16:14 start mesh-aligned-12-2 free=74% est=14.0GB workers=1 :: .venv/bin/python scripts/cheng_mesh_study.py results-rerun/03/mesh-aligned-12-2.json TV1 aligned:12:2
+09:17:59 done mesh-aligned-12-2 rc=0 rss=12.77GB est=14.0GB wall=105s :: {"spec": "aligned:12:2", "dofs": 91875, "W": 92.7562, "stages": {"S0": 25.1078, "S1": 3.4567, "S2": 341.1485, "S3": 72.7496, "S4": 92.7562}, "s": 91.8, "factor_s": 79.6}
+09:18:14 sched jobs-12-2.txt finished; failed=[]

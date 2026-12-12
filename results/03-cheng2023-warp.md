@@ -201,9 +201,9 @@ in 1/mm (`results/03/staged-check.{log,json}`).
 
 TV1, baseline inputs, aligned meshes (`results/03/mesh-study-a.{log,json}`,
 `results/03/mesh-summary.txt`). Rows marked * are from the first run of campaign 03 and were not re-run
-(N = 24 and N = 32: extrapolated peak memory about 33 GB and about 73 GB, above the 30 GB limit; N = 12
-with 2 elements per slab: estimated about 12.6 GB, above the 12 GB per-solve budget); they are in
-`results/03/first-run/`.
+(N = 24 and N = 32: extrapolated peak memory about 33 GB and about 73 GB, above the 30 GB limit); they are in
+`results/03/first-run/`. N = 12 with 2 elements per slab was re-run on 2026-12-12, alone (peak 12.77 GB),
+and reproduced the first run exactly.
 
 | Mesh | dofs | max cell (mm) | S0 | S2 | S3 | **W (S4)** | change | wall (s) |
 |---|---|---|---|---|---|---|---|---|
@@ -212,7 +212,7 @@ with 2 elements per slab: estimated about 12.6 GB, above the 12 GB per-solve bud
 | aligned N = 16 | 81,675 | 0.486 | 25.111 | 340.07 | 72.34 | **92.309** | −0.447 | 90.2 |
 | aligned N = 24 * | 180,075 | 0.320 | 25.123 | 339.19 | 71.98 | **91.946** | −0.364 | 357.9 |
 | aligned N = 32 (S1, S3, S4 only) * | 316,875 | 0.241 | | | 71.80 | **91.776** | −0.170 | 519.9 |
-| aligned N = 12, 2 elements per slab * | 91,875 | 0.680 | 25.108 | 341.15 | 72.75 | **92.756** | +0.0001 vs 1 | 95.3 |
+| aligned N = 12, 2 elements per slab | 91,875 | 0.680 | 25.108 | 341.15 | 72.75 | **92.756** | +0.0001 vs 1 | 91.8 |
 | compat N = 12 (die 8.75 × 8.75 mm) | 46,875 | 0.625 | 25.109 | 355.43 | 76.29 | **102.042** | | 28.8 |
 
 - **The final warpage converges, slowly.** The three finest levels (N = 16, 24, 32; the last two are the first run, not re-run, above 30 GB) give an observed order of
@@ -221,7 +221,7 @@ with 2 elements per slab: estimated about 12.6 GB, above the 12 GB per-solve bud
   limit the rate. The order rests on three points with unequal size ratios (the graded grids).
   Assuming an order between 1 and 2, extrapolating from the two finest meshes gives
   91.26 to 91.55 µm. The N = 8 to N = 16 rows were re-run and reproduced.
-- **Through the thickness it is converged.** Two elements per slab change W by 1e-4 µm (first run; the 2-element row is not re-run).
+- **Through the thickness it is converged.** Two elements per slab change W by 1e-4 µm.
 - **The die-edge rounding of the earlier mesh was a 10 % effect.** It moves W by +9.3 µm, about
   six times the discretisation error at N = 12. The earlier 102 / 87 / 75 µm become
   92.76 / 78.99 / 66.99 µm (N = 12) and 91.95 / 78.19 / 66.14 µm (N = 24, first run, not re-run) with the die at its real

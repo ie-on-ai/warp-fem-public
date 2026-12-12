@@ -168,10 +168,51 @@
     "adjoint_solve": 0.0,
     "total": 90.23372533288784
    }
+  },
+  {
+   "spec": "aligned:12:2",
+   "mode": "aligned",
+   "n": 12,
+   "nz": 2,
+   "cells_xy": [
+    12,
+    12
+   ],
+   "cells": 3456,
+   "dofs": 91875,
+   "die_quarter_mm": [
+    4.3,
+    4.1
+   ],
+   "h_max_xy": 0.6800000000000006,
+   "stages": {
+    "S0": 25.107793587707153,
+    "S1": 3.4567385213987722,
+    "S2": 341.1484720620357,
+    "S3": 72.7496025218366,
+    "S4": 92.75624110246564
+   },
+   "W": 92.75624110246564,
+   "rel_residual": {
+    "S0": 6.852622689593762e-13,
+    "S1": 2.4634449896718504e-13,
+    "S2": 1.0586235949112741e-11,
+    "S3": 9.000394315615777e-12,
+    "S4": 3.4883458550972115e-12
+   },
+   "setup_s": 0.06277841702103615,
+   "timings": {
+    "assemble_K": 8.925543874967843,
+    "residual": 2.554334833053872,
+    "factor": 79.60492033418268,
+    "solve": 0.40015937597490847,
+    "to_scipy": 0.2761651671025902,
+    "adjoint_solve": 0.0,
+    "total": 91.79593604197726
+   }
   }
  ],
  "not_rerun": {
-  "aligned:12:2": "not run in the re-run of 2026-12-11: estimated about 12.6 GB, above the 12 GB per-solve budget",
   "aligned:24:1": "not run: extrapolated about 33 GB, above the 30 GB limit",
   "aligned:32:1:w": "not run: extrapolated about 73 GB, above the 30 GB limit"
  }

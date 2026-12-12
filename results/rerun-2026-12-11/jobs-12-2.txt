@@ -1,0 +1,1 @@
+03|mesh-aligned-12-2|14|6|h125x|-|.venv/bin/python scripts/cheng_mesh_study.py {out}/mesh-aligned-12-2.json TV1 aligned:12:2

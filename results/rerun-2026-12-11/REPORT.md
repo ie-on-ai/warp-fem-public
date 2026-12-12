@@ -12,7 +12,7 @@ Planned = jobs in `plan.md` / `jobs-*.txt`. A job is "done" when it ended with r
 | 00 | 7 | 7 | 0 | 1 (50-step contact example, stored run was killed with no result) | 0.16 GB | 6.5 min |
 | 01 | 12 | 12 | 0 | 0 | 0.80 GB | 4.3 min |
 | 02 | 9 (+2 re-runs) | 11 | 0 | 0 | 0.88 GB | 4.3 min |
-| 03 | 23 | 23 | 0 | n=24 and n=32 solves (see 5) | 12.79 GB (skfem-ref-n12) | 85 min |
+| 03 | 24 (23 + aligned 12:2 run later) | 24 | 0 | n=24 and n=32 solves (see 5) | 12.79 GB (skfem-ref-n12) | 85 min + 1.8 min |
 | 04 | 26 (21 + 5 h=12.5) + 2 compare + 3 render | 26 solves/checks, all rc=0 | 0 | 2 staged-check variants (see 5) | 14.96 GB (h=12.5 runs: 14.48, 14.96, 13.98, 14.96, 14.96) | 43 min + 36 min |
 | 05 | 84 | 84 | 0 | 0 | 10.21 GB (P-ve-n24) | 250 min |
 | 06 | 22 (+2 re-runs) | 24 | 0 | 0 | 5.16 GB | 231 min |
@@ -29,7 +29,7 @@ Compared with `scripts/rerun_compare.py` (timing, memory, wall-time keys exclude
 | 00 | 6 | 63 | 63 | 0 | 0 | 0 |
 | 01 | 12 | 2055 | 2042 | 13 | 0 | 0 |
 | 02 | 4 | 1019 | 971 | 48 | 0 | 0 |
-| 03 | 21 | 1817 | 1801 | 16 | 0 | 0 |
+| 03 | 22 | 1839 | 1823 | 16 | 0 | 0 |
 | 04 | 27 | 5765 | 5765 | 1 | 0 | 0 |
 | 05 | 81 | 11081 | 11009 | 72 | 0 | 108 |
 | 06 | 19 | 55367 | 55351 | 0 | 16 | 132 |
@@ -92,9 +92,11 @@ No verdict changed. The 04 reporting-mesh table and the 04-06 trend are now re-e
 
 The first phase did not run the five 04 h=12.5 runs (stored peak 14.96 GB, above the 12 GB budget). The author decided on 2026-12-11 (relayed by the main session) that they may run alone at an estimated peak up to 30 GB. They ran 19:11 to 19:45 (estimate 18 GB, 6 threads, one at a time): P-h12.5 555 s, 14.48 GB; paper-actual 300 s, 14.96 GB; paper-eqref 315 s, 13.98 GB; paper-avgref 330 s, 14.96 GB; P-h12.5-dielcte0 540 s, 14.96 GB; all rc=0, none above 30 GB, no guard kill. `protocol.md` does not name these runs and is unchanged. Then `rerun_hu_compare.py`, `rerun_hu_nl_compare.py`, the 04 export and the Blender still, frames and encode ran (Blender only after the last solve).
 
+Aligned 12:2 (added after the first report): run 2026-12-12 09:16 to 09:18 (queue.log `mesh-aligned-12-2`, `jobs-12-2.txt`), alone, 6 threads, estimate 14 GB, 74 % free at start, rc=0, peak 12.77 GB, wall 105 s (solve 91.8 s). Compared with the stored row of commit 3fcf829: W = 92.75624110246564 in both, all five stage values, dofs, cells and h_max equal, 22 of 22 numbers reproduced under rule 2. The row goes into the re-run `results/03/mesh-study-a.{json,log}` and report 03 as a re-run row. The comparison table in section 2 includes it (03: 22 files, 1839 numbers, 1823 reproduced).
+
 Not run:
 
-- 03: n=24 and n=32 solves (mesh-study aligned 24 and anything finer); still not run after the author's later 30 GB decision, because both extrapolations are above 30 GB. Probes: n=8 1.63 GB, n=16 10.7 GB; RSS grows about as dofs^1.42, giving about 33 GB for n=24 and 73 GB for n=32, far above the 12 GB budget. Not started. The n=24 row of the mesh table is therefore not reproduced (the n=8, 12, 16 and compat-12 rows reproduced).
+- 03: n=24 and n=32 solves (mesh-study aligned 24 and 32); still not run after the author's later 30 GB decision, because both extrapolations are above 30 GB. Probes: n=8 1.63 GB, n=16 10.7 GB; RSS grows about as dofs^1.42, giving about 33 GB for n=24 and 73 GB for n=32, far above the 12 GB budget. Not started. The n=24 row of the mesh table is therefore not reproduced (the n=8, 12, 16 and compat-12 rows reproduced).
 - 04: `staged-check-scaledLU` and `staged-check-solid-films`: `hu_staged_check.py` has no option for them (the stored run used code that is not in the commit). Not run, not worked around.
 - 00: default 50-step contact example (stored run killed after 10 minutes with no result).
 - 07: `lin-el-h15`, `small-el-h10-imp1um`, `small-ve-h10-killed`, `test-sup-el-h15`: set aside in the stored report, not in any table.
@@ -120,6 +122,6 @@ No visual defect found.
 
 - Outputs: every tracked output in `results/00`-`07`, `results/run-*.log` and the tracked stills, clips and fields in `viz/` (chen, chen-nl, cheng, cheng-large, hu, hu-nl) was replaced by its re-run counterpart of the same name; path strings `results-rerun/NN` were rewritten to `results/NN`. Mapping exceptions: `02-fd-step-sweep.log` and `02-cold-compile.log` from the `-c` re-runs; `06/verify-square.*` from `verify-square-n60`; `06/nl-q-h20.*` from `nl-q-h20-eig0`; `04/crosscheck-export.log` from `crosscheck-export-h50.log`; the Blender logs from the `render-hu-*` logs; per-run `.log`/`.time` of the 04, 05 and 07 runs from `results-rerun/NN/` (or `runs/`). `results/02-check-log-quiet.log` was kept: its three summary lines reproduced (stdout 7, 7 and 0 lines).
 - `results/06/summary.txt` and `summary.json` were rebuilt from the `nl-q-h20-eig0` run (the stored configuration): the first re-run `summary.*` in `results-rerun/06` used the eig=1 run for the h = 20 row, which differs only in its time and memory columns (253 s, 0.40 GB against 303 s, 0.35 GB).
-- `results/03/mesh-study-a.{json,log}` and `mesh-summary.txt` hold the re-run rows (aligned N = 8, 12, 16 and compat N = 12) with a note on the rows not re-run (aligned 12/2, N = 24, N = 32). Removed (no re-run counterpart): `03/forward-n24-*`, `03/gradients-n24-*`, `03/mesh-study-b.*`, `03/*-aborted.log`, `03/rerender.log`, `03/footguard-rerender.log`, `04/staged-check-scaledLU.*`, `04/staged-check-solid-films.*`, `04/memguard.log`, `04/queue2.log`, `04/runs/RERUN-NOTE.txt`, all original `queue.log` and `queues/*`, `05/STATUS.txt`, and the 07 runs `lin-el-h15`, `small-el-h10-imp1um`, `small-ve-h10-killed`, `test-sup-el-h15`.
+- `results/03/mesh-study-a.{json,log}` and `mesh-summary.txt` hold the re-run rows (aligned N = 8, 12, 16 and compat N = 12) with a note on the rows not re-run (N = 24, N = 32); the aligned 12/2 row was added later (section 5). Removed (no re-run counterpart): `03/forward-n24-*`, `03/gradients-n24-*`, `03/mesh-study-b.*`, `03/*-aborted.log`, `03/rerender.log`, `03/footguard-rerender.log`, `04/staged-check-scaledLU.*`, `04/staged-check-solid-films.*`, `04/memguard.log`, `04/queue2.log`, `04/runs/RERUN-NOTE.txt`, all original `queue.log` and `queues/*`, `05/STATUS.txt`, and the 07 runs `lin-el-h15`, `small-el-h10-imp1um`, `small-ve-h10-killed`, `test-sup-el-h15`.
 - Reports: header dates, timings, memory and removed values changed as described in the lists above; protocols lost their written dates and `protocol.sha256` carries the new hashes and a note; the source-access dates were refreshed after re-opening the sources (the Hu et al. HTML at nature.com, quotes (a) to (c), Table 3 densities and the absence of support, orientation and sample statements; the US 6,781,702 B2 text on Google Patents, all quoted sentences, and the equation images 40 and 47 to 50).
-- The mesh-study N = 12/2 run (aligned:12:2, estimated 12.6 GB) was not run in the re-run; it is listed with the other not-run items.
+- The mesh-study N = 12/2 run (aligned:12:2, estimated 12.6 GB) was first not run (above the 12 GB per-solve budget). It ran afterwards, alone, under the author's 30 GB decision (see 5): the row reproduced.
